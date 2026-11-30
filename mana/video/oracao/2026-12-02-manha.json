@@ -1,0 +1,397 @@
+{
+ "voz": "oracao/2026-12-02-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 30.25,
+ "clipes": [
+  "oracao/banco-manha/8298066.mp4",
+  "oracao/banco-manha/12008400.mp4",
+  "oracao/banco-manha/15499818.mp4",
+  "oracao/banco-manha/12157798.mp4",
+  "oracao/banco-manha/14235938.mp4",
+  "oracao/banco-manha/15725823.mp4",
+  "oracao/banco-manha/7218286.mp4",
+  "oracao/banco-manha/18675414.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.63,
+  8.02,
+  11.74,
+  16.01,
+  20.18,
+  22.98,
+  25.86
+ ],
+ "filtros": [
+  "brightness(0.62) saturate(1.05) contrast(1.06)",
+  "brightness(0.6) saturate(1.05) contrast(1.06)",
+  "brightness(0.68) saturate(1.05) contrast(1.06)",
+  "brightness(0.65) saturate(1.05) contrast(1.06)",
+  null,
+  "brightness(0.65) saturate(1.05) contrast(1.06)",
+  null,
+  "brightness(0.75) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Quarta-feira, 2 de dezembro",
+ "palavras": [
+  {
+   "p": "Acordou",
+   "i": 0.0,
+   "f": 0.439
+  },
+  {
+   "p": "achando",
+   "i": 0.439,
+   "f": 0.878
+  },
+  {
+   "p": "que",
+   "i": 0.878,
+   "f": 1.055
+  },
+  {
+   "p": "hoje",
+   "i": 1.055,
+   "f": 1.363
+  },
+  {
+   "p": "vai",
+   "i": 1.363,
+   "f": 1.54
+  },
+  {
+   "p": "ser",
+   "i": 1.54,
+   "f": 1.717
+  },
+  {
+   "p": "igual",
+   "i": 1.717,
+   "f": 2.025
+  },
+  {
+   "p": "a",
+   "i": 2.025,
+   "f": 2.202
+  },
+  {
+   "p": "ontem?",
+   "i": 2.202,
+   "f": 2.51
+  },
+  {
+   "p": "Olha",
+   "i": 3.07,
+   "f": 3.4
+  },
+  {
+   "p": "o",
+   "i": 3.4,
+   "f": 3.59
+  },
+  {
+   "p": "que",
+   "i": 3.59,
+   "f": 3.78
+  },
+  {
+   "p": "o",
+   "i": 3.78,
+   "f": 3.97
+  },
+  {
+   "p": "salmo",
+   "i": 3.97,
+   "f": 4.3
+  },
+  {
+   "p": "diz:",
+   "i": 4.3,
+   "f": 4.49
+  },
+  {
+   "p": "Este",
+   "i": 5.1,
+   "f": 5.5
+  },
+  {
+   "p": "é",
+   "i": 5.5,
+   "f": 5.73
+  },
+  {
+   "p": "o",
+   "i": 5.73,
+   "f": 5.96
+  },
+  {
+   "p": "dia",
+   "i": 5.96,
+   "f": 6.19
+  },
+  {
+   "p": "em",
+   "i": 6.19,
+   "f": 6.42
+  },
+  {
+   "p": "que",
+   "i": 6.42,
+   "f": 6.65
+  },
+  {
+   "p": "o",
+   "i": 6.65,
+   "f": 6.88
+  },
+  {
+   "p": "Senhor",
+   "i": 6.88,
+   "f": 7.28,
+   "t": "SENHOR"
+  },
+  {
+   "p": "agiu;",
+   "i": 7.28,
+   "f": 7.68
+  },
+  {
+   "p": "alegremos",
+   "i": 8.17,
+   "f": 8.954
+  },
+  {
+   "p": "e",
+   "i": 8.954,
+   "f": 9.197
+  },
+  {
+   "p": "enchamos",
+   "i": 9.197,
+   "f": 9.8
+  },
+  {
+   "p": "de",
+   "i": 9.8,
+   "f": 10.043
+  },
+  {
+   "p": "alegria",
+   "i": 10.043,
+   "f": 10.647
+  },
+  {
+   "p": "nele.",
+   "i": 10.647,
+   "f": 11.07
+  },
+  {
+   "p": "Deus",
+   "i": 11.89,
+   "f": 12.137
+  },
+  {
+   "p": "age",
+   "i": 12.137,
+   "f": 12.567
+  },
+  {
+   "p": "no",
+   "i": 12.567,
+   "f": 12.814
+  },
+  {
+   "p": "dia",
+   "i": 12.814,
+   "f": 13.06
+  },
+  {
+   "p": "comum",
+   "i": 13.06,
+   "f": 13.49
+  },
+  {
+   "p": "também.",
+   "i": 13.49,
+   "f": 13.92
+  },
+  {
+   "p": "Presta",
+   "i": 14.44,
+   "f": 14.811
+  },
+  {
+   "p": "atenção",
+   "i": 14.811,
+   "f": 15.339
+  },
+  {
+   "p": "hoje.",
+   "i": 15.339,
+   "f": 15.71
+  },
+  {
+   "p": "Senhor,",
+   "i": 16.16,
+   "f": 16.68
+  },
+  {
+   "p": "abre",
+   "i": 17.07,
+   "f": 17.432
+  },
+  {
+   "p": "meus",
+   "i": 17.432,
+   "f": 17.64
+  },
+  {
+   "p": "olhos",
+   "i": 17.64,
+   "f": 18.003
+  },
+  {
+   "p": "pro",
+   "i": 18.003,
+   "f": 18.211
+  },
+  {
+   "p": "que",
+   "i": 18.211,
+   "f": 18.419
+  },
+  {
+   "p": "tu",
+   "i": 18.419,
+   "f": 18.627
+  },
+  {
+   "p": "vais",
+   "i": 18.627,
+   "f": 18.835
+  },
+  {
+   "p": "fazer",
+   "i": 18.835,
+   "f": 19.198
+  },
+  {
+   "p": "hoje.",
+   "i": 19.198,
+   "f": 19.56
+  },
+  {
+   "p": "Bom",
+   "i": 20.33,
+   "f": 20.66
+  },
+  {
+   "p": "dia.",
+   "i": 20.66,
+   "f": 20.99
+  },
+  {
+   "p": "Se",
+   "i": 21.74,
+   "f": 22.007
+  },
+  {
+   "p": "você",
+   "i": 22.007,
+   "f": 22.471
+  },
+  {
+   "p": "recebe,",
+   "i": 22.471,
+   "f": 23.133
+  },
+  {
+   "p": "escreve",
+   "i": 23.133,
+   "f": 23.796
+  },
+  {
+   "p": "amém.",
+   "i": 23.796,
+   "f": 24.26
+  },
+  {
+   "p": "E",
+   "i": 24.48,
+   "f": 24.608
+  },
+  {
+   "p": "manda",
+   "i": 24.608,
+   "f": 24.83
+  },
+  {
+   "p": "esse",
+   "i": 24.83,
+   "f": 25.052
+  },
+  {
+   "p": "bom",
+   "i": 25.052,
+   "f": 25.18
+  },
+  {
+   "p": "dia",
+   "i": 25.18,
+   "f": 25.308
+  },
+  {
+   "p": "pra",
+   "i": 25.308,
+   "f": 25.435
+  },
+  {
+   "p": "alguém",
+   "i": 25.435,
+   "f": 25.658
+  },
+  {
+   "p": "que",
+   "i": 25.658,
+   "f": 25.785
+  },
+  {
+   "p": "você",
+   "i": 25.785,
+   "f": 26.008
+  },
+  {
+   "p": "ama.",
+   "i": 26.008,
+   "f": 26.23,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 15,
+  "ate": 30,
+  "referencia": "Salmos 118:24"
+ },
+ "fecho": {
+  "inicio": 26.85,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Este é o dia em que o SENHOR agiu; alegremos e enchamos de alegria nele.",
+   "referencia": "Salmos 118:24"
+  }
+ ],
+ "roteiro": "Acordou achando que hoje vai ser igual a ontem? Olha o que o salmo diz: Este é o dia em que o Senhor agiu; alegremos e enchamos de alegria nele. Deus age no dia comum também. Presta atenção hoje. Senhor, abre meus olhos pro que tu vais fazer hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que você ama.",
+ "gancho": {
+  "palavras": 9
+ }
+}

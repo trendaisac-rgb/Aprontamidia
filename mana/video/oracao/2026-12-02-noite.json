@@ -1,0 +1,411 @@
+{
+ "voz": "oracao/2026-12-02-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 37.77,
+ "clipes": [
+  "oracao/banco-noite/16839840.mp4",
+  "oracao/banco-noite/15859889.mp4",
+  "oracao/banco-noite/20393311.mp4",
+  "oracao/banco-noite/12335094.mp4",
+  "oracao/banco-noite/10489477.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/6173759.mp4",
+  "oracao/banco-noite/7593903.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.13,
+  10.38,
+  16.91,
+  21.96,
+  26.56,
+  29.51,
+  32.69
+ ],
+ "filtros": [
+  null,
+  null,
+  "brightness(0.72) saturate(1.05) contrast(1.06)",
+  "brightness(0.75) saturate(1.05) contrast(1.06)",
+  "brightness(0.72) saturate(1.05) contrast(1.06)",
+  "brightness(0.72) saturate(1.05) contrast(1.06)",
+  "brightness(0.75) saturate(1.05) contrast(1.06)",
+  "brightness(0.68) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Quarta-feira, 2 de dezembro",
+ "palavras": [
+  {
+   "p": "Trabalhou",
+   "i": 0.0,
+   "f": 0.55
+  },
+  {
+   "p": "até",
+   "i": 0.75,
+   "f": 1.143
+  },
+  {
+   "p": "agora",
+   "i": 1.143,
+   "f": 1.703
+  },
+  {
+   "p": "e",
+   "i": 1.703,
+   "f": 1.929
+  },
+  {
+   "p": "ainda",
+   "i": 1.929,
+   "f": 2.322
+  },
+  {
+   "p": "acha",
+   "i": 2.322,
+   "f": 2.715
+  },
+  {
+   "p": "que",
+   "i": 2.715,
+   "f": 2.941
+  },
+  {
+   "p": "foi",
+   "i": 2.941,
+   "f": 3.167
+  },
+  {
+   "p": "pouco?",
+   "i": 3.167,
+   "f": 3.56
+  },
+  {
+   "p": "A",
+   "i": 4.28,
+   "f": 4.577
+  },
+  {
+   "p": "Bíblia",
+   "i": 4.577,
+   "f": 5.093
+  },
+  {
+   "p": "diz:",
+   "i": 5.093,
+   "f": 5.39
+  },
+  {
+   "p": "Inutilmente",
+   "i": 5.79,
+   "f": 6.726
+  },
+  {
+   "p": "levantais",
+   "i": 6.726,
+   "f": 7.312
+  },
+  {
+   "p": "de",
+   "i": 7.312,
+   "f": 7.549
+  },
+  {
+   "p": "madrugada",
+   "i": 7.549,
+   "f": 8.31
+  },
+  {
+   "p": "e",
+   "i": 8.57,
+   "f": 8.8
+  },
+  {
+   "p": "descansais",
+   "i": 8.8,
+   "f": 9.37
+  },
+  {
+   "p": "tarde,",
+   "i": 9.37,
+   "f": 9.77
+  },
+  {
+   "p": "para",
+   "i": 10.48,
+   "f": 10.861
+  },
+  {
+   "p": "comerdes",
+   "i": 10.861,
+   "f": 11.403
+  },
+  {
+   "p": "o",
+   "i": 11.403,
+   "f": 11.622
+  },
+  {
+   "p": "pão",
+   "i": 11.622,
+   "f": 11.841
+  },
+  {
+   "p": "de",
+   "i": 11.841,
+   "f": 12.059
+  },
+  {
+   "p": "dores;",
+   "i": 12.059,
+   "f": 12.44
+  },
+  {
+   "p": "porque",
+   "i": 13.04,
+   "f": 13.415
+  },
+  {
+   "p": "assim",
+   "i": 13.415,
+   "f": 13.79
+  },
+  {
+   "p": "ele",
+   "i": 14.08,
+   "f": 14.426
+  },
+  {
+   "p": "dá",
+   "i": 14.426,
+   "f": 14.625
+  },
+  {
+   "p": "sono",
+   "i": 14.625,
+   "f": 14.971
+  },
+  {
+   "p": "a",
+   "i": 14.971,
+   "f": 15.169
+  },
+  {
+   "p": "quem",
+   "i": 15.169,
+   "f": 15.368
+  },
+  {
+   "p": "ele",
+   "i": 15.368,
+   "f": 15.714
+  },
+  {
+   "p": "ama.",
+   "i": 15.714,
+   "f": 16.06
+  },
+  {
+   "p": "Você",
+   "i": 17.06,
+   "f": 17.39
+  },
+  {
+   "p": "fez",
+   "i": 17.39,
+   "f": 17.58
+  },
+  {
+   "p": "a",
+   "i": 17.58,
+   "f": 17.77
+  },
+  {
+   "p": "sua",
+   "i": 17.77,
+   "f": 17.959
+  },
+  {
+   "p": "parte",
+   "i": 17.959,
+   "f": 18.29
+  },
+  {
+   "p": "hoje.",
+   "i": 18.29,
+   "f": 18.62
+  },
+  {
+   "p": "O",
+   "i": 19.14,
+   "f": 19.388
+  },
+  {
+   "p": "resto...",
+   "i": 19.388,
+   "f": 19.82
+  },
+  {
+   "p": "fica",
+   "i": 20.3,
+   "f": 20.587
+  },
+  {
+   "p": "com",
+   "i": 20.587,
+   "f": 20.753
+  },
+  {
+   "p": "ele.",
+   "i": 20.753,
+   "f": 21.04
+  },
+  {
+   "p": "Senhor,",
+   "i": 22.11,
+   "f": 22.56
+  },
+  {
+   "p": "eu",
+   "i": 22.95,
+   "f": 23.182
+  },
+  {
+   "p": "paro",
+   "i": 23.182,
+   "f": 23.585
+  },
+  {
+   "p": "agora",
+   "i": 23.585,
+   "f": 24.16
+  },
+  {
+   "p": "e",
+   "i": 24.49,
+   "f": 24.694
+  },
+  {
+   "p": "descanso",
+   "i": 24.694,
+   "f": 25.201
+  },
+  {
+   "p": "em",
+   "i": 25.201,
+   "f": 25.406
+  },
+  {
+   "p": "ti.",
+   "i": 25.406,
+   "f": 25.61,
+   "j": true
+  },
+  {
+   "p": "Boa",
+   "i": 26.71,
+   "f": 26.922
+  },
+  {
+   "p": "noite.",
+   "i": 26.922,
+   "f": 27.29
+  },
+  {
+   "p": "Se",
+   "i": 28.13,
+   "f": 28.312
+  },
+  {
+   "p": "você",
+   "i": 28.312,
+   "f": 28.629
+  },
+  {
+   "p": "recebe,",
+   "i": 28.629,
+   "f": 29.08
+  },
+  {
+   "p": "escreve",
+   "i": 29.66,
+   "f": 30.29
+  },
+  {
+   "p": "amém.",
+   "i": 30.56,
+   "f": 30.93
+  },
+  {
+   "p": "E",
+   "i": 31.54,
+   "f": 31.714
+  },
+  {
+   "p": "manda",
+   "i": 31.714,
+   "f": 32.017
+  },
+  {
+   "p": "pra",
+   "i": 32.017,
+   "f": 32.191
+  },
+  {
+   "p": "alguém",
+   "i": 32.191,
+   "f": 32.494
+  },
+  {
+   "p": "que",
+   "i": 32.494,
+   "f": 32.668
+  },
+  {
+   "p": "não",
+   "i": 32.668,
+   "f": 32.842
+  },
+  {
+   "p": "para",
+   "i": 32.842,
+   "f": 33.144
+  },
+  {
+   "p": "de",
+   "i": 33.144,
+   "f": 33.318
+  },
+  {
+   "p": "trabalhar.",
+   "i": 33.318,
+   "f": 33.75
+  }
+ ],
+ "versiculo": {
+  "de": 12,
+  "ate": 34,
+  "referencia": "Salmos 127:2"
+ },
+ "fecho": {
+  "inicio": 34.37,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Inutilmente levantais de madrugada e descansais tarde, para comerdes o pão de dores; porque assim ele dá sono a quem ele ama.",
+   "referencia": "Salmos 127:2"
+  }
+ ],
+ "roteiro": "Trabalhou até agora e ainda acha que foi pouco? A Bíblia diz: Inutilmente levantais de madrugada e descansais tarde, para comerdes o pão de dores; porque assim ele dá sono a quem ele ama. Você fez a sua parte hoje. O resto... fica com ele. Senhor, eu paro agora e descanso em ti. Boa noite. Se você recebe, escreve amém. E manda pra alguém que não para de trabalhar.",
+ "gancho": {
+  "palavras": 9
+ }
+}

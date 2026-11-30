@@ -1,0 +1,383 @@
+{
+ "voz": "oracao/2026-11-30-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 34.49,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/13203979.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/6718232.mp4",
+  "oracao/banco-noite/15215243.mp4",
+  "oracao/banco-noite/14813142.mp4",
+  "oracao/banco-noite/16998437.mp4",
+  "oracao/banco-noite/12456660.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.17,
+  8.15,
+  14.04,
+  18.78,
+  23.84,
+  26.8,
+  29.74
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Segunda-feira, 30 de novembro",
+ "palavras": [
+  {
+   "p": "Deitou",
+   "i": 0.0,
+   "f": 0.72
+  },
+  {
+   "p": "e",
+   "i": 1.09,
+   "f": 1.283
+  },
+  {
+   "p": "o",
+   "i": 1.283,
+   "f": 1.475
+  },
+  {
+   "p": "medo",
+   "i": 1.475,
+   "f": 1.811
+  },
+  {
+   "p": "do",
+   "i": 1.811,
+   "f": 2.004
+  },
+  {
+   "p": "amanhã",
+   "i": 2.004,
+   "f": 2.482
+  },
+  {
+   "p": "veio",
+   "i": 2.482,
+   "f": 2.675
+  },
+  {
+   "p": "junto?",
+   "i": 2.675,
+   "f": 3.01
+  },
+  {
+   "p": "A",
+   "i": 3.56,
+   "f": 3.765
+  },
+  {
+   "p": "Bíblia",
+   "i": 3.765,
+   "f": 4.121
+  },
+  {
+   "p": "tem",
+   "i": 4.121,
+   "f": 4.325
+  },
+  {
+   "p": "uma",
+   "i": 4.325,
+   "f": 4.682
+  },
+  {
+   "p": "promessa",
+   "i": 4.682,
+   "f": 5.189
+  },
+  {
+   "p": "pra",
+   "i": 5.189,
+   "f": 5.394
+  },
+  {
+   "p": "você:",
+   "i": 5.394,
+   "f": 5.75,
+   "j": true
+  },
+  {
+   "p": "Quando",
+   "i": 6.19,
+   "f": 6.8
+  },
+  {
+   "p": "te",
+   "i": 6.8,
+   "f": 7.15
+  },
+  {
+   "p": "deitares,",
+   "i": 7.15,
+   "f": 8.02
+  },
+  {
+   "p": "não",
+   "i": 8.25,
+   "f": 8.513
+  },
+  {
+   "p": "terás",
+   "i": 8.513,
+   "f": 8.972
+  },
+  {
+   "p": "medo;",
+   "i": 8.972,
+   "f": 9.43
+  },
+  {
+   "p": "tu",
+   "i": 9.82,
+   "f": 10.104
+  },
+  {
+   "p": "deitarás,",
+   "i": 10.104,
+   "f": 10.81
+  },
+  {
+   "p": "e",
+   "i": 11.14,
+   "f": 11.398
+  },
+  {
+   "p": "teu",
+   "i": 11.398,
+   "f": 11.655
+  },
+  {
+   "p": "sono",
+   "i": 11.655,
+   "f": 12.103
+  },
+  {
+   "p": "será",
+   "i": 12.103,
+   "f": 12.552
+  },
+  {
+   "p": "suave.",
+   "i": 12.552,
+   "f": 13.0
+  },
+  {
+   "p": "Amanhã",
+   "i": 14.19,
+   "f": 14.707
+  },
+  {
+   "p": "ainda",
+   "i": 14.707,
+   "f": 15.069
+  },
+  {
+   "p": "não",
+   "i": 15.069,
+   "f": 15.277
+  },
+  {
+   "p": "chegou...",
+   "i": 15.277,
+   "f": 15.64,
+   "j": true
+  },
+  {
+   "p": "e",
+   "i": 16.07,
+   "f": 16.342
+  },
+  {
+   "p": "Deus",
+   "i": 16.342,
+   "f": 16.613
+  },
+  {
+   "p": "já",
+   "i": 16.613,
+   "f": 16.885
+  },
+  {
+   "p": "está",
+   "i": 16.885,
+   "f": 17.358,
+   "j": true
+  },
+  {
+   "p": "lá.",
+   "i": 17.358,
+   "f": 17.63,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 18.93,
+   "f": 19.54
+  },
+  {
+   "p": "eu",
+   "i": 19.89,
+   "f": 20.19
+  },
+  {
+   "p": "deito",
+   "i": 20.19,
+   "f": 20.711
+  },
+  {
+   "p": "em",
+   "i": 20.711,
+   "f": 21.01
+  },
+  {
+   "p": "paz",
+   "i": 21.01,
+   "f": 21.31,
+   "j": true
+  },
+  {
+   "p": "e",
+   "i": 21.56,
+   "f": 21.74,
+   "q": true
+  },
+  {
+   "p": "deixo",
+   "i": 21.74,
+   "f": 22.054
+  },
+  {
+   "p": "o",
+   "i": 22.054,
+   "f": 22.235
+  },
+  {
+   "p": "amanhã",
+   "i": 22.235,
+   "f": 22.682,
+   "j": true
+  },
+  {
+   "p": "contigo.",
+   "i": 22.682,
+   "f": 23.13,
+   "j": true
+  },
+  {
+   "p": "Boa",
+   "i": 23.99,
+   "f": 24.231
+  },
+  {
+   "p": "noite.",
+   "i": 24.231,
+   "f": 24.65
+  },
+  {
+   "p": "Se",
+   "i": 25.59,
+   "f": 25.795
+  },
+  {
+   "p": "você",
+   "i": 25.795,
+   "f": 26.152
+  },
+  {
+   "p": "recebe,",
+   "i": 26.152,
+   "f": 26.66
+  },
+  {
+   "p": "escreve",
+   "i": 26.95,
+   "f": 27.596
+  },
+  {
+   "p": "amém.",
+   "i": 27.596,
+   "f": 28.05
+  },
+  {
+   "p": "E",
+   "i": 28.53,
+   "f": 28.696
+  },
+  {
+   "p": "manda",
+   "i": 28.696,
+   "f": 28.984
+  },
+  {
+   "p": "pra",
+   "i": 28.984,
+   "f": 29.15
+  },
+  {
+   "p": "alguém",
+   "i": 29.15,
+   "f": 29.439
+  },
+  {
+   "p": "que",
+   "i": 29.439,
+   "f": 29.604
+  },
+  {
+   "p": "anda",
+   "i": 29.604,
+   "f": 29.893
+  },
+  {
+   "p": "dormindo",
+   "i": 29.893,
+   "f": 30.304
+  },
+  {
+   "p": "mal.",
+   "i": 30.304,
+   "f": 30.47
+  }
+ ],
+ "versiculo": {
+  "de": 15,
+  "ate": 28,
+  "referencia": "Provérbios 3:24"
+ },
+ "fecho": {
+  "inicio": 31.09,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Quando te deitares, não terás medo; tu deitarás, e teu sono será suave.",
+   "referencia": "Provérbios 3:24"
+  }
+ ],
+ "roteiro": "Deitou e o medo do amanhã veio junto? A Bíblia tem uma promessa pra você: Quando te deitares, não terás medo; tu deitarás, e teu sono será suave. Amanhã ainda não chegou... e Deus já está lá. Senhor, eu deito em paz e deixo o amanhã contigo. Boa noite. Se você recebe, escreve amém. E manda pra alguém que anda dormindo mal.",
+ "gancho": {
+  "palavras": 8
+ }
+}
