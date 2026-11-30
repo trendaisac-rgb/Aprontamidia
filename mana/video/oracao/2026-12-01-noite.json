@@ -1,0 +1,349 @@
+{
+ "voz": "oracao/2026-12-01-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 35.57,
+ "clipes": [
+  "oracao/banco-noite/6598883.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/17119564.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/10879862.mp4",
+  "oracao/banco-noite/15634329.mp4",
+  "oracao/banco-noite/6173759.mp4",
+  "oracao/banco-noite/8343577.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.8,
+  9.27,
+  13.26,
+  16.62,
+  21.72,
+  26.04,
+  30.9
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "brightness(0.68) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Terça-feira, 1º de dezembro",
+ "palavras": [
+  {
+   "p": "Antes",
+   "i": 0.0,
+   "f": 0.461
+  },
+  {
+   "p": "de",
+   "i": 0.461,
+   "f": 0.725
+  },
+  {
+   "p": "dormir...",
+   "i": 0.725,
+   "f": 1.186
+  },
+  {
+   "p": "lembra",
+   "i": 1.768,
+   "f": 2.202
+  },
+  {
+   "p": "quem",
+   "i": 2.202,
+   "f": 2.451
+  },
+  {
+   "p": "te",
+   "i": 2.451,
+   "f": 2.7
+  },
+  {
+   "p": "acordou",
+   "i": 2.7,
+   "f": 3.318,
+   "j": true
+  },
+  {
+   "p": "hoje.",
+   "i": 3.318,
+   "f": 3.751,
+   "j": true
+  },
+  {
+   "p": "Davi",
+   "i": 4.951,
+   "f": 5.408
+  },
+  {
+   "p": "escreveu:",
+   "i": 5.408,
+   "f": 6.06
+  },
+  {
+   "p": "Eu",
+   "i": 6.593,
+   "f": 6.841
+  },
+  {
+   "p": "me",
+   "i": 6.841,
+   "f": 7.089
+  },
+  {
+   "p": "deitei,",
+   "i": 7.089,
+   "f": 7.52
+  },
+  {
+   "p": "e",
+   "i": 7.955,
+   "f": 8.169
+  },
+  {
+   "p": "dormi;",
+   "i": 8.169,
+   "f": 8.543
+  },
+  {
+   "p": "acordei,",
+   "i": 9.371,
+   "f": 10.284
+  },
+  {
+   "p": "porque",
+   "i": 10.5,
+   "f": 10.908
+  },
+  {
+   "p": "o",
+   "i": 10.908,
+   "f": 11.142
+  },
+  {
+   "p": "Senhor",
+   "i": 11.142,
+   "f": 11.55,
+   "t": "SENHOR"
+  },
+  {
+   "p": "me",
+   "i": 11.55,
+   "f": 11.784
+  },
+  {
+   "p": "sustentava.",
+   "i": 11.784,
+   "f": 12.538
+  },
+  {
+   "p": "O",
+   "i": 13.412,
+   "f": 13.676
+  },
+  {
+   "p": "mesmo",
+   "i": 13.676,
+   "f": 14.135
+  },
+  {
+   "p": "Deus",
+   "i": 14.135,
+   "f": 14.398
+  },
+  {
+   "p": "que",
+   "i": 14.398,
+   "f": 14.662
+  },
+  {
+   "p": "te",
+   "i": 14.662,
+   "f": 14.925
+  },
+  {
+   "p": "sustentou",
+   "i": 14.925,
+   "f": 15.579
+  },
+  {
+   "p": "ontem...",
+   "i": 15.579,
+   "f": 16.038,
+   "j": true
+  },
+  {
+   "p": "vai",
+   "i": 16.768,
+   "f": 16.996
+  },
+  {
+   "p": "te",
+   "i": 16.996,
+   "f": 17.225
+  },
+  {
+   "p": "sustentar",
+   "i": 17.225,
+   "f": 17.791
+  },
+  {
+   "p": "esta",
+   "i": 18.022,
+   "f": 18.473,
+   "j": true
+  },
+  {
+   "p": "noite.",
+   "i": 18.473,
+   "f": 18.924,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 19.699,
+   "f": 20.314
+  },
+  {
+   "p": "eu",
+   "i": 20.836,
+   "f": 21.14
+  },
+  {
+   "p": "durmo",
+   "i": 21.14,
+   "f": 21.67
+  },
+  {
+   "p": "e",
+   "i": 21.872,
+   "f": 22.178,
+   "q": true
+  },
+  {
+   "p": "acordo",
+   "i": 22.178,
+   "f": 22.937
+  },
+  {
+   "p": "nas",
+   "i": 22.937,
+   "f": 23.243
+  },
+  {
+   "p": "tuas",
+   "i": 23.243,
+   "f": 23.549,
+   "j": true
+  },
+  {
+   "p": "mãos.",
+   "i": 23.549,
+   "f": 23.855,
+   "j": true
+  },
+  {
+   "p": "Boa",
+   "i": 24.686,
+   "f": 24.955
+  },
+  {
+   "p": "noite.",
+   "i": 24.955,
+   "f": 25.422
+  },
+  {
+   "p": "Se",
+   "i": 26.185,
+   "f": 26.402
+  },
+  {
+   "p": "você",
+   "i": 26.402,
+   "f": 26.781
+  },
+  {
+   "p": "recebe,",
+   "i": 26.781,
+   "f": 27.32
+  },
+  {
+   "p": "escreve",
+   "i": 27.8,
+   "f": 28.302
+  },
+  {
+   "p": "amém.",
+   "i": 28.302,
+   "f": 28.654
+  },
+  {
+   "p": "E",
+   "i": 29.246,
+   "f": 29.448
+  },
+  {
+   "p": "manda",
+   "i": 29.448,
+   "f": 29.799
+  },
+  {
+   "p": "pra",
+   "i": 29.799,
+   "f": 30.0
+  },
+  {
+   "p": "alguém",
+   "i": 30.0,
+   "f": 30.351
+  },
+  {
+   "p": "que",
+   "i": 30.351,
+   "f": 30.552
+  },
+  {
+   "p": "precisa",
+   "i": 30.552,
+   "f": 31.052
+  },
+  {
+   "p": "descansar.",
+   "i": 31.052,
+   "f": 31.552
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 21,
+  "referencia": "Salmos 3:5"
+ },
+ "fecho": {
+  "inicio": 32.17,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Eu me deitei, e dormi; acordei, porque o SENHOR me sustentava.",
+   "referencia": "Salmos 3:5"
+  }
+ ],
+ "roteiro": "Antes de dormir... lembra quem te acordou hoje. Davi escreveu: Eu me deitei, e dormi; acordei, porque o Senhor me sustentava. O mesmo Deus que te sustentou ontem... vai te sustentar esta noite. Senhor, eu durmo e acordo nas tuas mãos. Boa noite. Se você recebe, escreve amém. E manda pra alguém que precisa descansar.",
+ "gancho": {
+  "palavras": 8
+ }
+}
