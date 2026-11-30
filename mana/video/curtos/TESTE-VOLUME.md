@@ -27,3 +27,9 @@ Os 4 de sempre continuam: 06:00 oração narrada, 07:10 carrossel, 19:30 mensage
 - A partir do post das 15h de 23/11 (o quinto do dia), TODO post novo ficou entre 0 e 9 views, inclusive os narrados e os carrosséis de sempre. São uns 20 seguidos. Leitura: o TikTok segurou a distribuição da conta por frequência alta (conta pequena, 8 por dia pela API).
 - Decisão em 26/11: os 16 extras de 26 a 29/11 viraram rascunho no Metricool (nada apagado). O TikTok volta pros 4 de sempre. Se em 2 ou 3 dias os posts novos continuarem perto de zero, baixar pra 2 por dia até voltar.
 - Aprendizado: em conta nova e pequena, subir de 4 pra 8 posts por dia de uma vez derruba o alcance em menos de 1 dia. Volume tem que subir aos poucos (1 post a mais por vez, esperando 3 a 4 dias), ou ir pra conta nova separada.
+
+## Recuperação (lida em 30/11, 08:40)
+- Posts do TikTok desde 27/11, já com 4 por dia: 210 (Salmos 143:8, narrado), 81, 77, 76, 74, 73, 67, 56. A conta voltou para a faixa de antes do teste em uns 3 dias.
+- TKEV12 (views do dia na conta): 26/11 228, 27/11 434, 28/11 429.
+- Decisão: manter 4 por dia. Não baixar para 2.
+- Falha à parte: os narrados de 28/11, 29/11 e 30/11 de manhã não saíram (estoque acabou em 27/11). Nesses dias só os carrosséis foram ao ar.
