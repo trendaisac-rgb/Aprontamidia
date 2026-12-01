@@ -1,0 +1,385 @@
+{
+ "voz": "oracao/2026-12-04-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 31.02,
+ "clipes": [
+  "oracao/banco-manha/6693824.mp4",
+  "oracao/banco-manha/11272939.mp4",
+  "oracao/banco-manha/12212769.mp4",
+  "oracao/banco-manha/15365448.mp4",
+  "oracao/banco-manha/16399682.mp4",
+  "oracao/banco-manha/6860760.mp4",
+  "oracao/banco-manha/13988729.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.64,
+  10.74,
+  13.99,
+  18.14,
+  22.28,
+  26.59
+ ],
+ "filtros": [
+  "brightness(0.6) saturate(1.05) contrast(1.06)",
+  "brightness(0.65) saturate(1.05) contrast(1.06)",
+  "brightness(0.65) saturate(1.05) contrast(1.06)",
+  "brightness(0.8) saturate(1.05) contrast(1.06)",
+  "brightness(0.7) saturate(1.05) contrast(1.06)",
+  null,
+  "brightness(0.68) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Sexta-feira, 4 de dezembro",
+ "palavras": [
+  {
+   "p": "Sente",
+   "i": 0.0,
+   "f": 0.36
+  },
+  {
+   "p": "que",
+   "i": 0.36,
+   "f": 0.566
+  },
+  {
+   "p": "ainda",
+   "i": 0.566,
+   "f": 0.926
+  },
+  {
+   "p": "está",
+   "i": 0.926,
+   "f": 1.286
+  },
+  {
+   "p": "longe",
+   "i": 1.286,
+   "f": 1.645
+  },
+  {
+   "p": "de",
+   "i": 1.645,
+   "f": 1.852
+  },
+  {
+   "p": "quem",
+   "i": 1.852,
+   "f": 2.058
+  },
+  {
+   "p": "queria",
+   "i": 2.058,
+   "f": 2.418
+  },
+  {
+   "p": "ser?",
+   "i": 2.418,
+   "f": 2.625
+  },
+  {
+   "p": "Paulo",
+   "i": 3.453,
+   "f": 3.899
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.899,
+   "f": 4.536
+  },
+  {
+   "p": "E",
+   "i": 4.789,
+   "f": 5.007
+  },
+  {
+   "p": "disto",
+   "i": 5.007,
+   "f": 5.388
+  },
+  {
+   "p": "tenho",
+   "i": 5.388,
+   "f": 5.768
+  },
+  {
+   "p": "certeza:",
+   "i": 5.768,
+   "f": 6.31
+  },
+  {
+   "p": "aquele",
+   "i": 6.716,
+   "f": 7.266
+  },
+  {
+   "p": "que",
+   "i": 7.266,
+   "f": 7.488
+  },
+  {
+   "p": "começou",
+   "i": 7.488,
+   "f": 8.038
+  },
+  {
+   "p": "a",
+   "i": 8.038,
+   "f": 8.26
+  },
+  {
+   "p": "boa",
+   "i": 8.26,
+   "f": 8.481
+  },
+  {
+   "p": "obra",
+   "i": 8.481,
+   "f": 8.867
+  },
+  {
+   "p": "em",
+   "i": 8.867,
+   "f": 9.089
+  },
+  {
+   "p": "vós",
+   "i": 9.089,
+   "f": 9.31
+  },
+  {
+   "p": "irá",
+   "i": 9.614,
+   "f": 9.987
+  },
+  {
+   "p": "completá-la",
+   "i": 9.987,
+   "f": 10.678
+  },
+  {
+   "p": "até",
+   "i": 10.889,
+   "f": 11.258
+  },
+  {
+   "p": "o",
+   "i": 11.258,
+   "f": 11.47
+  },
+  {
+   "p": "dia",
+   "i": 11.47,
+   "f": 11.683
+  },
+  {
+   "p": "de",
+   "i": 11.683,
+   "f": 11.895
+  },
+  {
+   "p": "Jesus",
+   "i": 11.895,
+   "f": 12.264
+  },
+  {
+   "p": "Cristo.",
+   "i": 12.264,
+   "f": 12.634
+  },
+  {
+   "p": "Deus",
+   "i": 13.376,
+   "f": 13.579
+  },
+  {
+   "p": "não",
+   "i": 13.579,
+   "f": 13.782
+  },
+  {
+   "p": "larga",
+   "i": 13.782,
+   "f": 14.136
+  },
+  {
+   "p": "nada",
+   "i": 14.136,
+   "f": 14.489
+  },
+  {
+   "p": "pela",
+   "i": 14.489,
+   "f": 14.843
+  },
+  {
+   "p": "metade...",
+   "i": 14.843,
+   "f": 15.347
+  },
+  {
+   "p": "nem",
+   "i": 15.972,
+   "f": 16.165
+  },
+  {
+   "p": "você.",
+   "i": 16.165,
+   "f": 16.501
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.562,
+   "f": 17.982
+  },
+  {
+   "p": "continua",
+   "i": 18.286,
+   "f": 18.75
+  },
+  {
+   "p": "a",
+   "i": 18.75,
+   "f": 18.937
+  },
+  {
+   "p": "tua",
+   "i": 18.937,
+   "f": 19.124
+  },
+  {
+   "p": "obra",
+   "i": 19.124,
+   "f": 19.449,
+   "j": true
+  },
+  {
+   "p": "em",
+   "i": 19.449,
+   "f": 19.636
+  },
+  {
+   "p": "mim",
+   "i": 19.636,
+   "f": 19.823
+  },
+  {
+   "p": "hoje.",
+   "i": 19.823,
+   "f": 20.149,
+   "j": true
+  },
+  {
+   "p": "Bom",
+   "i": 21.016,
+   "f": 21.327
+  },
+  {
+   "p": "dia.",
+   "i": 21.327,
+   "f": 21.638
+  },
+  {
+   "p": "Se",
+   "i": 22.43,
+   "f": 22.64
+  },
+  {
+   "p": "você",
+   "i": 22.64,
+   "f": 23.006
+  },
+  {
+   "p": "recebe,",
+   "i": 23.006,
+   "f": 23.527
+  },
+  {
+   "p": "escreve",
+   "i": 23.527,
+   "f": 24.049
+  },
+  {
+   "p": "amém.",
+   "i": 24.049,
+   "f": 24.415
+  },
+  {
+   "p": "E",
+   "i": 24.953,
+   "f": 25.102
+  },
+  {
+   "p": "manda",
+   "i": 25.102,
+   "f": 25.363
+  },
+  {
+   "p": "esse",
+   "i": 25.363,
+   "f": 25.623
+  },
+  {
+   "p": "bom",
+   "i": 25.623,
+   "f": 25.773
+  },
+  {
+   "p": "dia",
+   "i": 25.773,
+   "f": 25.922
+  },
+  {
+   "p": "pra",
+   "i": 25.922,
+   "f": 26.072
+  },
+  {
+   "p": "alguém",
+   "i": 26.072,
+   "f": 26.332
+  },
+  {
+   "p": "que",
+   "i": 26.332,
+   "f": 26.482
+  },
+  {
+   "p": "você",
+   "i": 26.482,
+   "f": 26.742
+  },
+  {
+   "p": "ama.",
+   "i": 26.742,
+   "f": 27.003,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 11,
+  "ate": 31,
+  "referencia": "Filipenses 1:6"
+ },
+ "fecho": {
+  "inicio": 27.62,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "E disto tenho certeza: aquele que começou a boa obra em vós irá completá-la até o dia de Jesus Cristo.",
+   "referencia": "Filipenses 1:6"
+  }
+ ],
+ "roteiro": "Sente que ainda está longe de quem queria ser? Paulo escreveu: E disto tenho certeza: aquele que começou a boa obra em vós irá completá-la até o dia de Jesus Cristo. Deus não larga nada pela metade... nem você. Senhor, continua a tua obra em mim hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que você ama.",
+ "gancho": {
+  "palavras": 9
+ }
+}
