@@ -1,0 +1,363 @@
+{
+ "voz": "oracao/2026-12-03-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 29.4,
+ "clipes": [
+  "oracao/banco-manha/5974539.mp4",
+  "oracao/banco-manha/13265115.mp4",
+  "oracao/banco-manha/14453759.mp4",
+  "oracao/banco-manha/5199836.mp4",
+  "oracao/banco-manha/12814510.mp4",
+  "oracao/banco-manha/8297921.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.95,
+  9.55,
+  13.95,
+  18.25,
+  22.65
+ ],
+ "filtros": [
+  "brightness(0.7) saturate(1.05) contrast(1.06)",
+  "brightness(0.7) saturate(1.05) contrast(1.06)",
+  "brightness(0.65) saturate(1.05) contrast(1.06)",
+  null,
+  "brightness(0.7) saturate(1.05) contrast(1.06)",
+  "brightness(0.7) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Quinta-feira, 3 de dezembro",
+ "palavras": [
+  {
+   "p": "Muita",
+   "i": 0.0,
+   "f": 0.418
+  },
+  {
+   "p": "coisa",
+   "i": 0.418,
+   "f": 0.836
+  },
+  {
+   "p": "pra",
+   "i": 0.836,
+   "f": 1.076
+  },
+  {
+   "p": "resolver",
+   "i": 1.076,
+   "f": 1.672,
+   "j": true
+  },
+  {
+   "p": "hoje?",
+   "i": 1.672,
+   "f": 2.09,
+   "j": true
+  },
+  {
+   "p": "A",
+   "i": 2.91,
+   "f": 3.235
+  },
+  {
+   "p": "Bíblia",
+   "i": 3.235,
+   "f": 3.8
+  },
+  {
+   "p": "diz:",
+   "i": 3.8,
+   "f": 4.125
+  },
+  {
+   "p": "Confia",
+   "i": 4.125,
+   "f": 4.69
+  },
+  {
+   "p": "tuas",
+   "i": 4.69,
+   "f": 5.015
+  },
+  {
+   "p": "obras",
+   "i": 5.015,
+   "f": 5.58
+  },
+  {
+   "p": "ao",
+   "i": 5.58,
+   "f": 5.905
+  },
+  {
+   "p": "Senhor,",
+   "i": 5.905,
+   "f": 6.47,
+   "t": "SENHOR,"
+  },
+  {
+   "p": "e",
+   "i": 6.9,
+   "f": 7.126
+  },
+  {
+   "p": "teus",
+   "i": 7.126,
+   "f": 7.351
+  },
+  {
+   "p": "pensamentos",
+   "i": 7.351,
+   "f": 8.078
+  },
+  {
+   "p": "serão",
+   "i": 8.078,
+   "f": 8.47
+  },
+  {
+   "p": "firmados.",
+   "i": 8.47,
+   "f": 9.03
+  },
+  {
+   "p": "Entrega",
+   "i": 9.67,
+   "f": 10.23
+  },
+  {
+   "p": "pra",
+   "i": 10.23,
+   "f": 10.455
+  },
+  {
+   "p": "ele",
+   "i": 10.455,
+   "f": 10.848
+  },
+  {
+   "p": "cada",
+   "i": 10.848,
+   "f": 11.24,
+   "j": true
+  },
+  {
+   "p": "tarefa...",
+   "i": 11.24,
+   "f": 11.8,
+   "j": true
+  },
+  {
+   "p": "e",
+   "i": 12.1,
+   "f": 12.266
+  },
+  {
+   "p": "a",
+   "i": 12.266,
+   "f": 12.431
+  },
+  {
+   "p": "mente",
+   "i": 12.431,
+   "f": 12.72
+  },
+  {
+   "p": "fica",
+   "i": 12.72,
+   "f": 13.009,
+   "j": true
+  },
+  {
+   "p": "em",
+   "i": 13.009,
+   "f": 13.174,
+   "j": true
+  },
+  {
+   "p": "paz.",
+   "i": 13.174,
+   "f": 13.34,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 14.11,
+   "f": 14.612
+  },
+  {
+   "p": "eu",
+   "i": 14.612,
+   "f": 14.901
+  },
+  {
+   "p": "confio",
+   "i": 14.901,
+   "f": 15.403
+  },
+  {
+   "p": "a",
+   "i": 15.403,
+   "f": 15.691
+  },
+  {
+   "p": "ti",
+   "i": 15.691,
+   "f": 15.98,
+   "j": true
+  },
+  {
+   "p": "tudo",
+   "i": 16.21,
+   "f": 16.455,
+   "q": true
+  },
+  {
+   "p": "o",
+   "i": 16.455,
+   "f": 16.595
+  },
+  {
+   "p": "que",
+   "i": 16.595,
+   "f": 16.736
+  },
+  {
+   "p": "tenho",
+   "i": 16.736,
+   "f": 16.98,
+   "j": true
+  },
+  {
+   "p": "pra",
+   "i": 16.98,
+   "f": 17.121,
+   "q": true
+  },
+  {
+   "p": "fazer",
+   "i": 17.121,
+   "f": 17.365
+  },
+  {
+   "p": "hoje.",
+   "i": 17.365,
+   "f": 17.61,
+   "j": true
+  },
+  {
+   "p": "Bom",
+   "i": 18.41,
+   "f": 18.705
+  },
+  {
+   "p": "dia.",
+   "i": 18.705,
+   "f": 19.0
+  },
+  {
+   "p": "Se",
+   "i": 19.75,
+   "f": 20.0
+  },
+  {
+   "p": "você",
+   "i": 20.0,
+   "f": 20.435
+  },
+  {
+   "p": "recebe,",
+   "i": 20.435,
+   "f": 21.055
+  },
+  {
+   "p": "escreve",
+   "i": 21.055,
+   "f": 21.675
+  },
+  {
+   "p": "amém.",
+   "i": 21.675,
+   "f": 22.11
+  },
+  {
+   "p": "E",
+   "i": 22.8,
+   "f": 22.955
+  },
+  {
+   "p": "manda",
+   "i": 22.955,
+   "f": 23.224
+  },
+  {
+   "p": "esse",
+   "i": 23.224,
+   "f": 23.494
+  },
+  {
+   "p": "bom",
+   "i": 23.494,
+   "f": 23.649
+  },
+  {
+   "p": "dia",
+   "i": 23.649,
+   "f": 23.803
+  },
+  {
+   "p": "pra",
+   "i": 23.803,
+   "f": 23.958
+  },
+  {
+   "p": "alguém",
+   "i": 23.958,
+   "f": 24.228
+  },
+  {
+   "p": "que",
+   "i": 24.228,
+   "f": 24.382
+  },
+  {
+   "p": "está",
+   "i": 24.382,
+   "f": 24.652
+  },
+  {
+   "p": "sobrecarregado.",
+   "i": 24.652,
+   "f": 25.38,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 8,
+  "ate": 18,
+  "referencia": "Provérbios 16:3"
+ },
+ "fecho": {
+  "inicio": 26.0,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Confia tuas obras ao SENHOR, e teus pensamentos serão firmados.",
+   "referencia": "Provérbios 16:3"
+  }
+ ],
+ "roteiro": "Muita coisa pra resolver hoje? A Bíblia diz: Confia tuas obras ao Senhor, e teus pensamentos serão firmados. Entrega pra ele cada tarefa... e a mente fica em paz. Senhor, eu confio a ti tudo o que tenho pra fazer hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que está sobrecarregado.",
+ "gancho": {
+  "palavras": 5
+ }
+}
