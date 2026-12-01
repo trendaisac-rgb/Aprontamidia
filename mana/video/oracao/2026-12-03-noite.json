@@ -1,0 +1,315 @@
+{
+ "voz": "oracao/2026-12-03-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 32.2,
+ "clipes": [
+  "oracao/banco-noite/6297714.mp4",
+  "oracao/banco-noite/12216344.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/15859889.mp4",
+  "oracao/banco-noite/7593903.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.95,
+  9.6,
+  12.35,
+  16.95,
+  21.35,
+  26.05
+ ],
+ "filtros": [
+  "brightness(0.75) saturate(1.05) contrast(1.06)",
+  "brightness(0.7) saturate(1.05) contrast(1.06)",
+  null,
+  "brightness(0.72) saturate(1.05) contrast(1.06)",
+  null,
+  null,
+  "brightness(0.68) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Quinta-feira, 3 de dezembro",
+ "palavras": [
+  {
+   "p": "Cansado",
+   "i": 0.0,
+   "f": 0.551
+  },
+  {
+   "p": "de",
+   "i": 0.551,
+   "f": 0.773
+  },
+  {
+   "p": "carregar",
+   "i": 0.773,
+   "f": 1.323
+  },
+  {
+   "p": "tudo",
+   "i": 1.323,
+   "f": 1.709
+  },
+  {
+   "p": "sozinho?",
+   "i": 1.709,
+   "f": 2.26
+  },
+  {
+   "p": "Moisés",
+   "i": 3.28,
+   "f": 3.715
+  },
+  {
+   "p": "pediu",
+   "i": 3.715,
+   "f": 4.15
+  },
+  {
+   "p": "que",
+   "i": 4.15,
+   "f": 4.4,
+   "q": true
+  },
+  {
+   "p": "Deus",
+   "i": 4.4,
+   "f": 4.65,
+   "j": true
+  },
+  {
+   "p": "fosse",
+   "i": 4.65,
+   "f": 5.085,
+   "j": true
+  },
+  {
+   "p": "junto.",
+   "i": 5.085,
+   "f": 5.52,
+   "j": true
+  },
+  {
+   "p": "E",
+   "i": 6.12,
+   "f": 6.31
+  },
+  {
+   "p": "ele",
+   "i": 6.31,
+   "f": 6.64
+  },
+  {
+   "p": "disse:",
+   "i": 6.64,
+   "f": 6.97
+  },
+  {
+   "p": "Meu",
+   "i": 7.58,
+   "f": 7.813
+  },
+  {
+   "p": "rosto",
+   "i": 7.813,
+   "f": 8.218
+  },
+  {
+   "p": "irá",
+   "i": 8.218,
+   "f": 8.623
+  },
+  {
+   "p": "contigo,",
+   "i": 8.623,
+   "f": 9.2
+  },
+  {
+   "p": "e",
+   "i": 9.75,
+   "f": 9.944
+  },
+  {
+   "p": "te",
+   "i": 9.944,
+   "f": 10.139
+  },
+  {
+   "p": "farei",
+   "i": 10.139,
+   "f": 10.477
+  },
+  {
+   "p": "descansar.",
+   "i": 10.477,
+   "f": 10.96
+  },
+  {
+   "p": "Você",
+   "i": 12.47,
+   "f": 12.863
+  },
+  {
+   "p": "não",
+   "i": 12.863,
+   "f": 13.088
+  },
+  {
+   "p": "está",
+   "i": 13.088,
+   "f": 13.48
+  },
+  {
+   "p": "sozinho...",
+   "i": 13.48,
+   "f": 14.04,
+   "j": true
+  },
+  {
+   "p": "nem",
+   "i": 14.83,
+   "f": 15.082
+  },
+  {
+   "p": "esta",
+   "i": 15.082,
+   "f": 15.521
+  },
+  {
+   "p": "noite.",
+   "i": 15.521,
+   "f": 15.96
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.14,
+   "f": 17.682
+  },
+  {
+   "p": "eu",
+   "i": 17.682,
+   "f": 17.993
+  },
+  {
+   "p": "descanso",
+   "i": 17.993,
+   "f": 18.765
+  },
+  {
+   "p": "na",
+   "i": 18.765,
+   "f": 19.076
+  },
+  {
+   "p": "tua",
+   "i": 19.076,
+   "f": 19.388,
+   "j": true
+  },
+  {
+   "p": "presença.",
+   "i": 19.388,
+   "f": 20.16,
+   "j": true
+  },
+  {
+   "p": "Boa",
+   "i": 21.54,
+   "f": 21.781
+  },
+  {
+   "p": "noite.",
+   "i": 21.781,
+   "f": 22.2
+  },
+  {
+   "p": "Se",
+   "i": 23.48,
+   "f": 23.685
+  },
+  {
+   "p": "você",
+   "i": 23.685,
+   "f": 24.043
+  },
+  {
+   "p": "recebe,",
+   "i": 24.043,
+   "f": 24.553
+  },
+  {
+   "p": "escreve",
+   "i": 24.553,
+   "f": 25.062
+  },
+  {
+   "p": "amém.",
+   "i": 25.062,
+   "f": 25.42
+  },
+  {
+   "p": "E",
+   "i": 26.17,
+   "f": 26.358
+  },
+  {
+   "p": "manda",
+   "i": 26.358,
+   "f": 26.685
+  },
+  {
+   "p": "pra",
+   "i": 26.685,
+   "f": 26.872
+  },
+  {
+   "p": "alguém",
+   "i": 26.872,
+   "f": 27.199
+  },
+  {
+   "p": "que",
+   "i": 27.199,
+   "f": 27.387
+  },
+  {
+   "p": "anda",
+   "i": 27.387,
+   "f": 27.714
+  },
+  {
+   "p": "cansado.",
+   "i": 27.714,
+   "f": 28.18,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 11,
+  "ate": 22,
+  "referencia": "Êxodo 33:14"
+ },
+ "fecho": {
+  "inicio": 28.8,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "E ele disse: Meu rosto irá contigo, e te farei descansar.",
+   "referencia": "Êxodo 33:14"
+  }
+ ],
+ "roteiro": "Cansado de carregar tudo sozinho? Moisés pediu que Deus fosse junto. E ele disse: Meu rosto irá contigo, e te farei descansar. Você não está sozinho... nem esta noite. Senhor, eu descanso na tua presença. Boa noite. Se você recebe, escreve amém. E manda pra alguém que anda cansado.",
+ "gancho": {
+  "palavras": 5
+ }
+}
