@@ -1,0 +1,352 @@
+{
+ "voz": "oracao/2026-12-04-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 35.51,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/6718232.mp4",
+  "oracao/banco-noite/16998437.mp4",
+  "oracao/banco-noite/14813142.mp4",
+  "oracao/banco-noite/15215243.mp4",
+  "oracao/banco-noite/13203979.mp4",
+  "oracao/banco-noite/8343577.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.71,
+  9.67,
+  14.57,
+  18.82,
+  22.59,
+  27.04,
+  30.59
+ ],
+ "filtros": [
+  null,
+  null,
+  "brightness(0.72) saturate(1.05) contrast(1.06)",
+  null,
+  null,
+  null,
+  null,
+  "brightness(0.68) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Sexta-feira, 4 de dezembro",
+ "palavras": [
+  {
+   "p": "A",
+   "i": 0.0,
+   "f": 0.222
+  },
+  {
+   "p": "cabeça",
+   "i": 0.222,
+   "f": 0.774
+  },
+  {
+   "p": "não",
+   "i": 0.774,
+   "f": 0.997
+  },
+  {
+   "p": "desliga",
+   "i": 0.997,
+   "f": 1.549
+  },
+  {
+   "p": "quando",
+   "i": 1.549,
+   "f": 1.936
+  },
+  {
+   "p": "você",
+   "i": 1.936,
+   "f": 2.323
+  },
+  {
+   "p": "deita?",
+   "i": 2.323,
+   "f": 2.71,
+   "j": true
+  },
+  {
+   "p": "Davi",
+   "i": 3.86,
+   "f": 4.207
+  },
+  {
+   "p": "orava",
+   "i": 4.207,
+   "f": 4.703
+  },
+  {
+   "p": "assim:",
+   "i": 4.703,
+   "f": 5.05
+  },
+  {
+   "p": "Quando",
+   "i": 6.0,
+   "f": 6.433
+  },
+  {
+   "p": "eu",
+   "i": 6.433,
+   "f": 6.681
+  },
+  {
+   "p": "me",
+   "i": 6.681,
+   "f": 6.93
+  },
+  {
+   "p": "lembrar",
+   "i": 6.93,
+   "f": 7.363
+  },
+  {
+   "p": "de",
+   "i": 7.363,
+   "f": 7.611
+  },
+  {
+   "p": "ti",
+   "i": 7.611,
+   "f": 7.86
+  },
+  {
+   "p": "em",
+   "i": 8.12,
+   "f": 8.332
+  },
+  {
+   "p": "minha",
+   "i": 8.332,
+   "f": 8.701
+  },
+  {
+   "p": "cama;",
+   "i": 8.701,
+   "f": 9.07
+  },
+  {
+   "p": "nas",
+   "i": 9.82,
+   "f": 10.059
+  },
+  {
+   "p": "vigílias",
+   "i": 10.059,
+   "f": 10.653
+  },
+  {
+   "p": "da",
+   "i": 10.653,
+   "f": 10.892
+  },
+  {
+   "p": "noite",
+   "i": 10.892,
+   "f": 11.308
+  },
+  {
+   "p": "meus",
+   "i": 11.308,
+   "f": 11.547
+  },
+  {
+   "p": "pensamentos",
+   "i": 11.547,
+   "f": 12.318
+  },
+  {
+   "p": "estarão",
+   "i": 12.318,
+   "f": 12.912
+  },
+  {
+   "p": "em",
+   "i": 12.912,
+   "f": 13.151
+  },
+  {
+   "p": "ti.",
+   "i": 13.151,
+   "f": 13.39
+  },
+  {
+   "p": "Troca",
+   "i": 14.72,
+   "f": 15.097
+  },
+  {
+   "p": "a",
+   "i": 15.097,
+   "f": 15.313
+  },
+  {
+   "p": "preocupação",
+   "i": 15.313,
+   "f": 16.01
+  },
+  {
+   "p": "pela",
+   "i": 16.26,
+   "f": 16.59
+  },
+  {
+   "p": "presença",
+   "i": 16.59,
+   "f": 17.06
+  },
+  {
+   "p": "dele.",
+   "i": 17.06,
+   "f": 17.39
+  },
+  {
+   "p": "Senhor,",
+   "i": 18.97,
+   "f": 19.49
+  },
+  {
+   "p": "meus",
+   "i": 20.19,
+   "f": 20.434
+  },
+  {
+   "p": "últimos",
+   "i": 20.434,
+   "f": 21.039
+  },
+  {
+   "p": "pensamentos",
+   "i": 21.039,
+   "f": 21.824
+  },
+  {
+   "p": "de",
+   "i": 21.824,
+   "f": 22.068
+  },
+  {
+   "p": "hoje",
+   "i": 22.068,
+   "f": 22.492
+  },
+  {
+   "p": "são",
+   "i": 22.492,
+   "f": 22.736
+  },
+  {
+   "p": "teus.",
+   "i": 22.736,
+   "f": 22.98,
+   "j": true
+  },
+  {
+   "p": "Boa",
+   "i": 23.93,
+   "f": 24.164
+  },
+  {
+   "p": "noite.",
+   "i": 24.164,
+   "f": 24.57
+  },
+  {
+   "p": "Se",
+   "i": 25.73,
+   "f": 25.933
+  },
+  {
+   "p": "você",
+   "i": 25.933,
+   "f": 26.286
+  },
+  {
+   "p": "recebe,",
+   "i": 26.286,
+   "f": 26.79
+  },
+  {
+   "p": "escreve",
+   "i": 27.19,
+   "f": 27.72
+  },
+  {
+   "p": "amém.",
+   "i": 28.01,
+   "f": 28.47
+  },
+  {
+   "p": "E",
+   "i": 29.42,
+   "f": 29.597
+  },
+  {
+   "p": "manda",
+   "i": 29.597,
+   "f": 29.905
+  },
+  {
+   "p": "pra",
+   "i": 29.905,
+   "f": 30.082
+  },
+  {
+   "p": "alguém",
+   "i": 30.082,
+   "f": 30.389
+  },
+  {
+   "p": "que",
+   "i": 30.389,
+   "f": 30.566
+  },
+  {
+   "p": "não",
+   "i": 30.566,
+   "f": 30.743
+  },
+  {
+   "p": "consegue",
+   "i": 30.743,
+   "f": 31.182
+  },
+  {
+   "p": "dormir.",
+   "i": 31.182,
+   "f": 31.49
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 28,
+  "referencia": "Salmos 63:6"
+ },
+ "fecho": {
+  "inicio": 32.11,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Quando eu me lembrar de ti em minha cama; nas vigílias da noite meus pensamentos estarão em ti.",
+   "referencia": "Salmos 63:6"
+  }
+ ],
+ "roteiro": "A cabeça não desliga quando você deita? Davi orava assim: Quando eu me lembrar de ti em minha cama; nas vigílias da noite meus pensamentos estarão em ti. Troca a preocupação pela presença dele. Senhor, meus últimos pensamentos de hoje são teus. Boa noite. Se você recebe, escreve amém. E manda pra alguém que não consegue dormir.",
+ "gancho": {
+  "palavras": 7
+ }
+}
