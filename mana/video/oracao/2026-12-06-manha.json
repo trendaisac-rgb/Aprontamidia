@@ -1,0 +1,348 @@
+{
+ "voz": "oracao/2026-12-06-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 27.88,
+ "clipes": [
+  "oracao/banco-manha/7597968.mp4",
+  "oracao/banco-manha/18675414.mp4",
+  "oracao/banco-manha/6860448.mp4",
+  "oracao/banco-manha/6646056.mp4",
+  "oracao/banco-manha/6860999.mp4",
+  "oracao/banco-manha/8297921.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.33,
+  9.53,
+  13.69,
+  18.17,
+  22.95
+ ],
+ "filtros": [
+  "brightness(0.7) saturate(1.05) contrast(1.06)",
+  "brightness(0.7) saturate(1.05) contrast(1.06)",
+  "brightness(0.7) saturate(1.05) contrast(1.06)",
+  "brightness(0.72) saturate(1.05) contrast(1.06)",
+  "brightness(0.68) saturate(1.05) contrast(1.06)",
+  "brightness(0.7) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Domingo, 6 de dezembro",
+ "palavras": [
+  {
+   "p": "Domingo",
+   "i": 0.0,
+   "f": 0.617
+  },
+  {
+   "p": "chegou...",
+   "i": 0.617,
+   "f": 1.05
+  },
+  {
+   "p": "e",
+   "i": 1.6,
+   "f": 1.774
+  },
+  {
+   "p": "tem",
+   "i": 1.774,
+   "f": 1.948
+  },
+  {
+   "p": "um",
+   "i": 1.948,
+   "f": 2.122
+  },
+  {
+   "p": "convite",
+   "i": 2.122,
+   "f": 2.553,
+   "j": true
+  },
+  {
+   "p": "pra",
+   "i": 2.553,
+   "f": 2.727,
+   "j": true
+  },
+  {
+   "p": "você.",
+   "i": 2.727,
+   "f": 3.03,
+   "j": true
+  },
+  {
+   "p": "O",
+   "i": 3.45,
+   "f": 3.725
+  },
+  {
+   "p": "salmo",
+   "i": 3.725,
+   "f": 4.204
+  },
+  {
+   "p": "diz:",
+   "i": 4.204,
+   "f": 4.479
+  },
+  {
+   "p": "Alegro-me",
+   "i": 4.479,
+   "f": 5.365
+  },
+  {
+   "p": "com",
+   "i": 5.365,
+   "f": 5.64
+  },
+  {
+   "p": "os",
+   "i": 5.64,
+   "f": 5.915
+  },
+  {
+   "p": "que",
+   "i": 5.915,
+   "f": 6.19
+  },
+  {
+   "p": "me",
+   "i": 6.19,
+   "f": 6.465
+  },
+  {
+   "p": "dizem:",
+   "i": 6.465,
+   "f": 6.944
+  },
+  {
+   "p": "Vamos",
+   "i": 6.944,
+   "f": 7.422
+  },
+  {
+   "p": "à",
+   "i": 7.422,
+   "f": 7.698
+  },
+  {
+   "p": "casa",
+   "i": 7.698,
+   "f": 8.176
+  },
+  {
+   "p": "do",
+   "i": 8.176,
+   "f": 8.451
+  },
+  {
+   "p": "Senhor.",
+   "i": 8.451,
+   "f": 8.93,
+   "t": "SENHOR."
+  },
+  {
+   "p": "Chama",
+   "i": 9.68,
+   "f": 9.965
+  },
+  {
+   "p": "alguém",
+   "i": 9.965,
+   "f": 10.251
+  },
+  {
+   "p": "pra",
+   "i": 10.251,
+   "f": 10.415
+  },
+  {
+   "p": "ir",
+   "i": 10.415,
+   "f": 10.579
+  },
+  {
+   "p": "junto",
+   "i": 10.579,
+   "f": 10.865
+  },
+  {
+   "p": "hoje.",
+   "i": 10.865,
+   "f": 11.15
+  },
+  {
+   "p": "Senhor,",
+   "i": 12.25,
+   "f": 12.73
+  },
+  {
+   "p": "que",
+   "i": 13.22,
+   "f": 13.425
+  },
+  {
+   "p": "o",
+   "i": 13.425,
+   "f": 13.63
+  },
+  {
+   "p": "meu",
+   "i": 13.63,
+   "f": 13.835
+  },
+  {
+   "p": "coração",
+   "i": 13.835,
+   "f": 14.344
+  },
+  {
+   "p": "se",
+   "i": 14.344,
+   "f": 14.55
+  },
+  {
+   "p": "alegre",
+   "i": 14.55,
+   "f": 15.059
+  },
+  {
+   "p": "em",
+   "i": 15.059,
+   "f": 15.264
+  },
+  {
+   "p": "estar",
+   "i": 15.264,
+   "f": 15.621
+  },
+  {
+   "p": "contigo.",
+   "i": 15.621,
+   "f": 16.13
+  },
+  {
+   "p": "Bom",
+   "i": 16.99,
+   "f": 17.22
+  },
+  {
+   "p": "dia.",
+   "i": 17.22,
+   "f": 17.45
+  },
+  {
+   "p": "Se",
+   "i": 18.32,
+   "f": 18.555
+  },
+  {
+   "p": "você",
+   "i": 18.555,
+   "f": 18.964
+  },
+  {
+   "p": "recebe,",
+   "i": 18.964,
+   "f": 19.548
+  },
+  {
+   "p": "escreve",
+   "i": 19.548,
+   "f": 20.131
+  },
+  {
+   "p": "amém.",
+   "i": 20.131,
+   "f": 20.54
+  },
+  {
+   "p": "E",
+   "i": 21.08,
+   "f": 21.249
+  },
+  {
+   "p": "manda",
+   "i": 21.249,
+   "f": 21.543
+  },
+  {
+   "p": "esse",
+   "i": 21.543,
+   "f": 21.838
+  },
+  {
+   "p": "bom",
+   "i": 21.838,
+   "f": 22.007
+  },
+  {
+   "p": "dia",
+   "i": 22.007,
+   "f": 22.176
+  },
+  {
+   "p": "pra",
+   "i": 22.176,
+   "f": 22.345
+  },
+  {
+   "p": "alguém",
+   "i": 22.345,
+   "f": 22.639
+  },
+  {
+   "p": "que",
+   "i": 22.639,
+   "f": 22.808
+  },
+  {
+   "p": "você",
+   "i": 22.808,
+   "f": 23.102
+  },
+  {
+   "p": "quer",
+   "i": 23.102,
+   "f": 23.271
+  },
+  {
+   "p": "levar",
+   "i": 23.271,
+   "f": 23.566
+  },
+  {
+   "p": "junto.",
+   "i": 23.566,
+   "f": 23.86
+  }
+ ],
+ "versiculo": {
+  "de": 11,
+  "ate": 22,
+  "referencia": "Salmos 122:1"
+ },
+ "fecho": {
+  "inicio": 24.48,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Alegro-me com os que me dizem: Vamos à casa do SENHOR.",
+   "referencia": "Salmos 122:1"
+  }
+ ],
+ "roteiro": "Domingo chegou... e tem um convite pra você. O salmo diz: Alegro-me com os que me dizem: Vamos à casa do Senhor. Chama alguém pra ir junto hoje. Senhor, que o meu coração se alegre em estar contigo. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que você quer levar junto.",
+ "gancho": {
+  "palavras": 8
+ }
+}

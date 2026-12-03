@@ -1,0 +1,406 @@
+{
+ "voz": "oracao/2026-12-06-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 37.19,
+ "clipes": [
+  "oracao/banco-noite/16839840.mp4",
+  "oracao/banco-noite/17119564.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/19675280.mp4",
+  "oracao/banco-noite/10489477.mp4",
+  "oracao/banco-noite/7593903.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.66,
+  8.84,
+  12.18,
+  16.63,
+  21.69,
+  27.11,
+  32.57
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  "brightness(0.72) saturate(1.05) contrast(1.06)",
+  null,
+  "brightness(0.72) saturate(1.05) contrast(1.06)",
+  "brightness(0.68) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Domingo, 6 de dezembro",
+ "palavras": [
+  {
+   "p": "Tem",
+   "i": 0.0,
+   "f": 0.248
+  },
+  {
+   "p": "medo",
+   "i": 0.248,
+   "f": 0.68
+  },
+  {
+   "p": "da",
+   "i": 0.9,
+   "f": 1.061
+  },
+  {
+   "p": "semana",
+   "i": 1.061,
+   "f": 1.46,
+   "j": true
+  },
+  {
+   "p": "que",
+   "i": 1.46,
+   "f": 1.621,
+   "q": true
+  },
+  {
+   "p": "começa",
+   "i": 1.621,
+   "f": 2.021
+  },
+  {
+   "p": "amanhã?",
+   "i": 2.021,
+   "f": 2.42,
+   "j": true
+  },
+  {
+   "p": "Davi",
+   "i": 3.54,
+   "f": 3.895
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.895,
+   "f": 4.4
+  },
+  {
+   "p": "Ainda",
+   "i": 4.81,
+   "f": 5.183
+  },
+  {
+   "p": "que",
+   "i": 5.183,
+   "f": 5.397
+  },
+  {
+   "p": "eu",
+   "i": 5.397,
+   "f": 5.611
+  },
+  {
+   "p": "venha",
+   "i": 5.611,
+   "f": 5.984
+  },
+  {
+   "p": "a",
+   "i": 5.984,
+   "f": 6.198
+  },
+  {
+   "p": "andar",
+   "i": 6.198,
+   "f": 6.571
+  },
+  {
+   "p": "pelo",
+   "i": 6.571,
+   "f": 6.943
+  },
+  {
+   "p": "vale",
+   "i": 6.943,
+   "f": 7.316
+  },
+  {
+   "p": "da",
+   "i": 7.316,
+   "f": 7.53
+  },
+  {
+   "p": "sombra",
+   "i": 7.53,
+   "f": 7.903
+  },
+  {
+   "p": "da",
+   "i": 7.903,
+   "f": 8.117
+  },
+  {
+   "p": "morte,",
+   "i": 8.117,
+   "f": 8.49
+  },
+  {
+   "p": "não",
+   "i": 8.94,
+   "f": 9.146
+  },
+  {
+   "p": "temerei",
+   "i": 9.146,
+   "f": 9.656
+  },
+  {
+   "p": "mal",
+   "i": 9.656,
+   "f": 9.862
+  },
+  {
+   "p": "algum,",
+   "i": 9.862,
+   "f": 10.22
+  },
+  {
+   "p": "porque",
+   "i": 10.75,
+   "f": 11.07
+  },
+  {
+   "p": "tu",
+   "i": 11.07,
+   "f": 11.254
+  },
+  {
+   "p": "estás",
+   "i": 11.254,
+   "f": 11.574
+  },
+  {
+   "p": "comigo;",
+   "i": 11.574,
+   "f": 12.03
+  },
+  {
+   "p": "tua",
+   "i": 12.28,
+   "f": 12.557
+  },
+  {
+   "p": "vara",
+   "i": 12.557,
+   "f": 13.038
+  },
+  {
+   "p": "e",
+   "i": 13.038,
+   "f": 13.314
+  },
+  {
+   "p": "teu",
+   "i": 13.314,
+   "f": 13.591
+  },
+  {
+   "p": "cajado",
+   "i": 13.591,
+   "f": 14.277
+  },
+  {
+   "p": "me",
+   "i": 14.277,
+   "f": 14.554
+  },
+  {
+   "p": "consolam.",
+   "i": 14.554,
+   "f": 15.24
+  },
+  {
+   "p": "Qualquer",
+   "i": 16.78,
+   "f": 17.151
+  },
+  {
+   "p": "vale",
+   "i": 17.151,
+   "f": 17.521
+  },
+  {
+   "p": "dessa",
+   "i": 17.521,
+   "f": 17.892
+  },
+  {
+   "p": "semana...",
+   "i": 17.892,
+   "f": 18.42,
+   "j": true
+  },
+  {
+   "p": "ele",
+   "i": 18.99,
+   "f": 19.279
+  },
+  {
+   "p": "atravessa",
+   "i": 19.279,
+   "f": 19.815
+  },
+  {
+   "p": "com",
+   "i": 19.815,
+   "f": 19.981
+  },
+  {
+   "p": "você.",
+   "i": 19.981,
+   "f": 20.27,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 21.84,
+   "f": 22.35
+  },
+  {
+   "p": "eu",
+   "i": 22.78,
+   "f": 22.946
+  },
+  {
+   "p": "começo",
+   "i": 22.946,
+   "f": 23.359
+  },
+  {
+   "p": "a",
+   "i": 23.359,
+   "f": 23.525
+  },
+  {
+   "p": "semana",
+   "i": 23.525,
+   "f": 23.937
+  },
+  {
+   "p": "contigo.",
+   "i": 23.937,
+   "f": 24.35
+  },
+  {
+   "p": "Boa",
+   "i": 25.35,
+   "f": 25.587
+  },
+  {
+   "p": "noite.",
+   "i": 25.587,
+   "f": 26.0
+  },
+  {
+   "p": "Se",
+   "i": 27.26,
+   "f": 27.43
+  },
+  {
+   "p": "você",
+   "i": 27.43,
+   "f": 27.727
+  },
+  {
+   "p": "recebe,",
+   "i": 27.727,
+   "f": 28.15
+  },
+  {
+   "p": "escreve",
+   "i": 28.58,
+   "f": 29.215
+  },
+  {
+   "p": "amém.",
+   "i": 29.215,
+   "f": 29.66
+  },
+  {
+   "p": "E",
+   "i": 30.28,
+   "f": 30.461
+  },
+  {
+   "p": "manda",
+   "i": 30.461,
+   "f": 30.777
+  },
+  {
+   "p": "pra",
+   "i": 30.777,
+   "f": 30.959
+  },
+  {
+   "p": "alguém",
+   "i": 30.959,
+   "f": 31.275
+  },
+  {
+   "p": "que",
+   "i": 31.275,
+   "f": 31.456
+  },
+  {
+   "p": "vai",
+   "i": 31.456,
+   "f": 31.638
+  },
+  {
+   "p": "precisar",
+   "i": 31.638,
+   "f": 32.088
+  },
+  {
+   "p": "de",
+   "i": 32.088,
+   "f": 32.269
+  },
+  {
+   "p": "coragem",
+   "i": 32.269,
+   "f": 32.72
+  },
+  {
+   "p": "amanhã.",
+   "i": 32.72,
+   "f": 33.17,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 9,
+  "ate": 36,
+  "referencia": "Salmos 23:4"
+ },
+ "fecho": {
+  "inicio": 33.79,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Ainda que eu venha a andar pelo vale da sombra da morte, não temerei mal algum, porque tu estás comigo; tua vara e teu cajado me consolam.",
+   "referencia": "Salmos 23:4"
+  }
+ ],
+ "roteiro": "Tem medo da semana que começa amanhã? Davi escreveu: Ainda que eu venha a andar pelo vale da sombra da morte, não temerei mal algum, porque tu estás comigo; tua vara e teu cajado me consolam. Qualquer vale dessa semana... ele atravessa com você. Senhor, eu começo a semana contigo. Boa noite. Se você recebe, escreve amém. E manda pra alguém que vai precisar de coragem amanhã.",
+ "gancho": {
+  "palavras": 7
+ }
+}
