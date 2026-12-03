@@ -1,0 +1,377 @@
+{
+ "voz": "oracao/2026-12-05-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 31.95,
+ "clipes": [
+  "oracao/banco-manha/15725823.mp4",
+  "oracao/banco-manha/14280154.mp4",
+  "oracao/banco-manha/15499822.mp4",
+  "oracao/banco-manha/14227807.mp4",
+  "oracao/banco-manha/7220097.mp4",
+  "oracao/banco-manha/14703275.mp4",
+  "oracao/banco-manha/6503215.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.43,
+  8.95,
+  14.21,
+  18.21,
+  23.18,
+  27.51
+ ],
+ "filtros": [
+  "brightness(0.65) saturate(1.05) contrast(1.06)",
+  "brightness(0.75) saturate(1.05) contrast(1.06)",
+  "brightness(0.68) saturate(1.05) contrast(1.06)",
+  "brightness(0.8) saturate(1.05) contrast(1.06)",
+  null,
+  "brightness(0.8) saturate(1.05) contrast(1.06)",
+  "brightness(0.62) saturate(1.05) contrast(1.06)"
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Sábado, 5 de dezembro",
+ "palavras": [
+  {
+   "p": "Que",
+   "i": 0.0,
+   "f": 0.178
+  },
+  {
+   "p": "tal",
+   "i": 0.178,
+   "f": 0.356
+  },
+  {
+   "p": "começar",
+   "i": 0.356,
+   "f": 0.798
+  },
+  {
+   "p": "o",
+   "i": 0.798,
+   "f": 0.976
+  },
+  {
+   "p": "sábado",
+   "i": 0.976,
+   "f": 1.418
+  },
+  {
+   "p": "agradecendo?",
+   "i": 1.418,
+   "f": 2.124
+  },
+  {
+   "p": "O",
+   "i": 2.65,
+   "f": 2.884
+  },
+  {
+   "p": "salmo",
+   "i": 2.884,
+   "f": 3.292
+  },
+  {
+   "p": "diz:",
+   "i": 3.292,
+   "f": 3.526
+  },
+  {
+   "p": "Bom",
+   "i": 3.787,
+   "f": 4.025
+  },
+  {
+   "p": "é",
+   "i": 4.025,
+   "f": 4.263
+  },
+  {
+   "p": "louvar",
+   "i": 4.263,
+   "f": 4.677
+  },
+  {
+   "p": "ao",
+   "i": 4.677,
+   "f": 4.916
+  },
+  {
+   "p": "Senhor,",
+   "i": 4.916,
+   "f": 5.33,
+   "t": "SENHOR,"
+  },
+  {
+   "p": "e",
+   "i": 5.531,
+   "f": 5.758
+  },
+  {
+   "p": "cantar",
+   "i": 5.758,
+   "f": 6.152
+  },
+  {
+   "p": "louvores",
+   "i": 6.152,
+   "f": 6.714
+  },
+  {
+   "p": "ao",
+   "i": 6.714,
+   "f": 6.94
+  },
+  {
+   "p": "teu",
+   "i": 6.94,
+   "f": 7.167
+  },
+  {
+   "p": "nome,",
+   "i": 7.167,
+   "f": 7.561
+  },
+  {
+   "p": "ó",
+   "i": 7.561,
+   "f": 7.787
+  },
+  {
+   "p": "Altíssimo;",
+   "i": 7.787,
+   "f": 8.516
+  },
+  {
+   "p": "Para",
+   "i": 9.05,
+   "f": 9.43
+  },
+  {
+   "p": "anunciar",
+   "i": 9.43,
+   "f": 9.972
+  },
+  {
+   "p": "tua",
+   "i": 9.972,
+   "f": 10.19
+  },
+  {
+   "p": "bondade",
+   "i": 10.19,
+   "f": 10.731
+  },
+  {
+   "p": "pela",
+   "i": 10.731,
+   "f": 11.111
+  },
+  {
+   "p": "manhã,",
+   "i": 11.111,
+   "f": 11.491
+  },
+  {
+   "p": "e",
+   "i": 11.705,
+   "f": 11.887
+  },
+  {
+   "p": "tua",
+   "i": 11.887,
+   "f": 12.068
+  },
+  {
+   "p": "fidelidade",
+   "i": 12.068,
+   "f": 12.789
+  },
+  {
+   "p": "durante",
+   "i": 12.789,
+   "f": 13.24
+  },
+  {
+   "p": "as",
+   "i": 13.24,
+   "f": 13.421
+  },
+  {
+   "p": "noites.",
+   "i": 13.421,
+   "f": 13.738
+  },
+  {
+   "p": "Antes",
+   "i": 14.365,
+   "f": 14.78
+  },
+  {
+   "p": "de",
+   "i": 14.78,
+   "f": 15.019
+  },
+  {
+   "p": "qualquer",
+   "i": 15.019,
+   "f": 15.434
+  },
+  {
+   "p": "pedido...",
+   "i": 15.434,
+   "f": 16.027,
+   "j": true
+  },
+  {
+   "p": "agradece.",
+   "i": 16.592,
+   "f": 17.338
+  },
+  {
+   "p": "Senhor,",
+   "i": 18.356,
+   "f": 18.788
+  },
+  {
+   "p": "obrigado",
+   "i": 19.364,
+   "f": 20.04
+  },
+  {
+   "p": "por",
+   "i": 20.04,
+   "f": 20.25
+  },
+  {
+   "p": "mais",
+   "i": 20.25,
+   "f": 20.46
+  },
+  {
+   "p": "um",
+   "i": 20.46,
+   "f": 20.669,
+   "j": true
+  },
+  {
+   "p": "dia.",
+   "i": 20.669,
+   "f": 20.879,
+   "j": true
+  },
+  {
+   "p": "Bom",
+   "i": 22.151,
+   "f": 22.425
+  },
+  {
+   "p": "dia.",
+   "i": 22.425,
+   "f": 22.699
+  },
+  {
+   "p": "Se",
+   "i": 23.326,
+   "f": 23.523
+  },
+  {
+   "p": "você",
+   "i": 23.523,
+   "f": 23.866
+  },
+  {
+   "p": "recebe,",
+   "i": 23.866,
+   "f": 24.355
+  },
+  {
+   "p": "escreve",
+   "i": 24.572,
+   "f": 24.978
+  },
+  {
+   "p": "amém.",
+   "i": 24.978,
+   "f": 25.263
+  },
+  {
+   "p": "E",
+   "i": 25.838,
+   "f": 25.991
+  },
+  {
+   "p": "manda",
+   "i": 25.991,
+   "f": 26.256
+  },
+  {
+   "p": "esse",
+   "i": 26.256,
+   "f": 26.521
+  },
+  {
+   "p": "bom",
+   "i": 26.521,
+   "f": 26.674
+  },
+  {
+   "p": "dia",
+   "i": 26.674,
+   "f": 26.826
+  },
+  {
+   "p": "pra",
+   "i": 26.826,
+   "f": 26.979
+  },
+  {
+   "p": "alguém",
+   "i": 26.979,
+   "f": 27.244
+  },
+  {
+   "p": "que",
+   "i": 27.244,
+   "f": 27.396
+  },
+  {
+   "p": "você",
+   "i": 27.396,
+   "f": 27.662
+  },
+  {
+   "p": "ama.",
+   "i": 27.662,
+   "f": 27.927,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 9,
+  "ate": 34,
+  "referencia": "Salmos 92:1-2"
+ },
+ "fecho": {
+  "inicio": 28.55,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Bom é louvar ao SENHOR, e cantar louvores ao teu nome, ó Altíssimo; Para anunciar tua bondade pela manhã, e tua fidelidade durante as noites.",
+   "referencia": "Salmos 92:1-2"
+  }
+ ],
+ "roteiro": "Que tal começar o sábado agradecendo? O salmo diz: Bom é louvar ao Senhor, e cantar louvores ao teu nome, ó Altíssimo; Para anunciar tua bondade pela manhã, e tua fidelidade durante as noites. Antes de qualquer pedido... agradece. Senhor, obrigado por mais um dia. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que você ama.",
+ "gancho": {
+  "palavras": 6
+ }
+}
