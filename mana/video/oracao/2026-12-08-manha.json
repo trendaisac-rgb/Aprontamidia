@@ -1,0 +1,414 @@
+{
+ "voz": "oracao/2026-12-08-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 36.47,
+ "clipes": [
+  "oracao/banco-manha/8298066.mp4",
+  "oracao/banco-manha/13265115.mp4",
+  "oracao/banco-manha/16399682.mp4",
+  "oracao/banco-manha/14453759.mp4",
+  "oracao/banco-manha/12212769.mp4",
+  "oracao/banco-manha/6860760.mp4",
+  "oracao/banco-manha/13988729.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.12,
+  7.93,
+  12.2,
+  17.83,
+  24.54,
+  30.21
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Terça-feira, 8 de dezembro",
+ "palavras": [
+  {
+   "p": "Acordou",
+   "i": 0.0,
+   "f": 0.491
+  },
+  {
+   "p": "ainda",
+   "i": 0.491,
+   "f": 0.836
+  },
+  {
+   "p": "carregando",
+   "i": 0.836,
+   "f": 1.474
+  },
+  {
+   "p": "o",
+   "i": 1.474,
+   "f": 1.672
+  },
+  {
+   "p": "peso",
+   "i": 1.672,
+   "f": 2.017
+  },
+  {
+   "p": "de",
+   "i": 2.017,
+   "f": 2.215
+  },
+  {
+   "p": "ontem?",
+   "i": 2.215,
+   "f": 2.56
+  },
+  {
+   "p": "Davi",
+   "i": 3.5,
+   "f": 3.86
+  },
+  {
+   "p": "orou",
+   "i": 3.86,
+   "f": 4.22
+  },
+  {
+   "p": "assim:",
+   "i": 4.22,
+   "f": 4.58
+  },
+  {
+   "p": "Mas",
+   "i": 5.27,
+   "f": 5.51
+  },
+  {
+   "p": "eu",
+   "i": 5.51,
+   "f": 5.75
+  },
+  {
+   "p": "cantarei",
+   "i": 5.75,
+   "f": 6.345
+  },
+  {
+   "p": "sobre",
+   "i": 6.345,
+   "f": 6.763
+  },
+  {
+   "p": "tua",
+   "i": 6.763,
+   "f": 7.002
+  },
+  {
+   "p": "força;",
+   "i": 7.002,
+   "f": 7.42
+  },
+  {
+   "p": "e",
+   "i": 8.03,
+   "f": 8.251
+  },
+  {
+   "p": "pela",
+   "i": 8.251,
+   "f": 8.635
+  },
+  {
+   "p": "manhã",
+   "i": 8.635,
+   "f": 9.02
+  },
+  {
+   "p": "com",
+   "i": 9.28,
+   "f": 9.525
+  },
+  {
+   "p": "alegria",
+   "i": 9.525,
+   "f": 10.132
+  },
+  {
+   "p": "louvarei",
+   "i": 10.132,
+   "f": 10.738
+  },
+  {
+   "p": "tua",
+   "i": 10.738,
+   "f": 10.983
+  },
+  {
+   "p": "bondade;",
+   "i": 10.983,
+   "f": 11.59
+  },
+  {
+   "p": "porque",
+   "i": 12.3,
+   "f": 12.702
+  },
+  {
+   "p": "tu",
+   "i": 12.702,
+   "f": 12.932
+  },
+  {
+   "p": "tens",
+   "i": 12.932,
+   "f": 13.163
+  },
+  {
+   "p": "sido",
+   "i": 13.163,
+   "f": 13.565
+  },
+  {
+   "p": "meu",
+   "i": 13.565,
+   "f": 13.796
+  },
+  {
+   "p": "alto",
+   "i": 13.796,
+   "f": 14.197
+  },
+  {
+   "p": "refúgio",
+   "i": 14.197,
+   "f": 14.77
+  },
+  {
+   "p": "e",
+   "i": 15.05,
+   "f": 15.242
+  },
+  {
+   "p": "abrigo",
+   "i": 15.242,
+   "f": 15.72
+  },
+  {
+   "p": "no",
+   "i": 15.98,
+   "f": 16.149
+  },
+  {
+   "p": "dia",
+   "i": 16.149,
+   "f": 16.318
+  },
+  {
+   "p": "da",
+   "i": 16.318,
+   "f": 16.487
+  },
+  {
+   "p": "minha",
+   "i": 16.487,
+   "f": 16.781
+  },
+  {
+   "p": "angústia.",
+   "i": 16.781,
+   "f": 17.2
+  },
+  {
+   "p": "A",
+   "i": 17.98,
+   "f": 18.193
+  },
+  {
+   "p": "manhã",
+   "i": 18.193,
+   "f": 18.565
+  },
+  {
+   "p": "é",
+   "i": 18.565,
+   "f": 18.778
+  },
+  {
+   "p": "nova...",
+   "i": 18.778,
+   "f": 19.15,
+   "j": true
+  },
+  {
+   "p": "e",
+   "i": 19.67,
+   "f": 19.875
+  },
+  {
+   "p": "a",
+   "i": 19.875,
+   "f": 20.079
+  },
+  {
+   "p": "bondade",
+   "i": 20.079,
+   "f": 20.587
+  },
+  {
+   "p": "dele",
+   "i": 20.587,
+   "f": 20.944
+  },
+  {
+   "p": "também.",
+   "i": 20.944,
+   "f": 21.3
+  },
+  {
+   "p": "Senhor,",
+   "i": 22.13,
+   "f": 22.63
+  },
+  {
+   "p": "hoje",
+   "i": 23.07,
+   "f": 23.67
+  },
+  {
+   "p": "eu",
+   "i": 23.93,
+   "f": 24.149
+  },
+  {
+   "p": "escolho",
+   "i": 24.149,
+   "f": 24.691
+  },
+  {
+   "p": "te",
+   "i": 24.691,
+   "f": 24.91
+  },
+  {
+   "p": "louvar.",
+   "i": 24.91,
+   "f": 25.29
+  },
+  {
+   "p": "Bom",
+   "i": 26.22,
+   "f": 26.51
+  },
+  {
+   "p": "dia.",
+   "i": 26.51,
+   "f": 26.8
+  },
+  {
+   "p": "Se",
+   "i": 27.52,
+   "f": 27.754
+  },
+  {
+   "p": "você",
+   "i": 27.754,
+   "f": 28.16
+  },
+  {
+   "p": "recebe,",
+   "i": 28.16,
+   "f": 28.74
+  },
+  {
+   "p": "escreve",
+   "i": 29.03,
+   "f": 29.441
+  },
+  {
+   "p": "amém.",
+   "i": 29.441,
+   "f": 29.73
+  },
+  {
+   "p": "E",
+   "i": 30.36,
+   "f": 30.513
+  },
+  {
+   "p": "manda",
+   "i": 30.513,
+   "f": 30.778
+  },
+  {
+   "p": "esse",
+   "i": 30.778,
+   "f": 31.043
+  },
+  {
+   "p": "bom",
+   "i": 31.043,
+   "f": 31.196
+  },
+  {
+   "p": "dia",
+   "i": 31.196,
+   "f": 31.349
+  },
+  {
+   "p": "pra",
+   "i": 31.349,
+   "f": 31.501
+  },
+  {
+   "p": "alguém",
+   "i": 31.501,
+   "f": 31.767
+  },
+  {
+   "p": "que",
+   "i": 31.767,
+   "f": 31.919
+  },
+  {
+   "p": "você",
+   "i": 31.919,
+   "f": 32.185
+  },
+  {
+   "p": "ama.",
+   "i": 32.185,
+   "f": 32.45,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 38,
+  "referencia": "Salmos 59:16"
+ },
+ "fecho": {
+  "inicio": 33.07,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Mas eu cantarei sobre tua força; e pela manhã com alegria louvarei tua bondade; porque tu tens sido meu alto refúgio e abrigo no dia da minha angústia.",
+   "referencia": "Salmos 59:16"
+  }
+ ],
+ "roteiro": "Acordou ainda carregando o peso de ontem? Davi orou assim: Mas eu cantarei sobre tua força; e pela manhã com alegria louvarei tua bondade; porque tu tens sido meu alto refúgio e abrigo no dia da minha angústia. A manhã é nova... e a bondade dele também. Senhor, hoje eu escolho te louvar. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que você ama.",
+ "gancho": {
+  "palavras": 7
+ }
+}

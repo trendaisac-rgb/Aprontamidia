@@ -1,0 +1,407 @@
+{
+ "voz": "oracao/2026-12-07-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 40.2,
+ "clipes": [
+  "oracao/banco-noite/12216344.mp4",
+  "oracao/banco-noite/10879862.mp4",
+  "oracao/banco-noite/15634329.mp4",
+  "oracao/banco-noite/20393311.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/6297714.mp4",
+  "oracao/banco-noite/8343577.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.55,
+  10.94,
+  16.53,
+  21.8,
+  27.89,
+  34.36
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Segunda-feira, 7 de dezembro",
+ "palavras": [
+  {
+   "p": "Está",
+   "i": 0.0,
+   "f": 0.466
+  },
+  {
+   "p": "passando",
+   "i": 0.466,
+   "f": 1.13
+  },
+  {
+   "p": "por",
+   "i": 1.13,
+   "f": 1.398
+  },
+  {
+   "p": "águas",
+   "i": 1.398,
+   "f": 1.864
+  },
+  {
+   "p": "fundas?",
+   "i": 1.864,
+   "f": 2.33
+  },
+  {
+   "p": "Deus",
+   "i": 3.34,
+   "f": 3.633
+  },
+  {
+   "p": "prometeu:",
+   "i": 3.633,
+   "f": 4.36
+  },
+  {
+   "p": "Quando",
+   "i": 4.7,
+   "f": 5.218
+  },
+  {
+   "p": "passares",
+   "i": 5.218,
+   "f": 5.957
+  },
+  {
+   "p": "pelas",
+   "i": 5.957,
+   "f": 6.475
+  },
+  {
+   "p": "águas,",
+   "i": 6.475,
+   "f": 6.993
+  },
+  {
+   "p": "estarei",
+   "i": 6.993,
+   "f": 7.731
+  },
+  {
+   "p": "contigo;",
+   "i": 7.731,
+   "f": 8.47
+  },
+  {
+   "p": "e",
+   "i": 8.75,
+   "f": 9.032
+  },
+  {
+   "p": "ao",
+   "i": 9.032,
+   "f": 9.315
+  },
+  {
+   "p": "passares",
+   "i": 9.315,
+   "f": 10.016
+  },
+  {
+   "p": "pelos",
+   "i": 10.016,
+   "f": 10.508
+  },
+  {
+   "p": "rios,",
+   "i": 10.508,
+   "f": 10.79
+  },
+  {
+   "p": "eles",
+   "i": 11.04,
+   "f": 11.452
+  },
+  {
+   "p": "não",
+   "i": 11.452,
+   "f": 11.689
+  },
+  {
+   "p": "te",
+   "i": 11.689,
+   "f": 11.926
+  },
+  {
+   "p": "submergirão;",
+   "i": 11.926,
+   "f": 12.69
+  },
+  {
+   "p": "quando",
+   "i": 13.45,
+   "f": 13.83
+  },
+  {
+   "p": "passares",
+   "i": 13.83,
+   "f": 14.371
+  },
+  {
+   "p": "pelo",
+   "i": 14.371,
+   "f": 14.75
+  },
+  {
+   "p": "fogo,",
+   "i": 14.75,
+   "f": 15.13
+  },
+  {
+   "p": "não",
+   "i": 15.42,
+   "f": 15.689
+  },
+  {
+   "p": "te",
+   "i": 15.689,
+   "f": 15.958
+  },
+  {
+   "p": "queimarás,",
+   "i": 15.958,
+   "f": 16.626
+  },
+  {
+   "p": "nem",
+   "i": 16.626,
+   "f": 16.896
+  },
+  {
+   "p": "as",
+   "i": 16.896,
+   "f": 17.165
+  },
+  {
+   "p": "chamas",
+   "i": 17.165,
+   "f": 17.634
+  },
+  {
+   "p": "arderão",
+   "i": 17.634,
+   "f": 18.302
+  },
+  {
+   "p": "em",
+   "i": 18.302,
+   "f": 18.571
+  },
+  {
+   "p": "ti.",
+   "i": 18.571,
+   "f": 18.84
+  },
+  {
+   "p": "Ele",
+   "i": 19.92,
+   "f": 20.238
+  },
+  {
+   "p": "não",
+   "i": 20.238,
+   "f": 20.42
+  },
+  {
+   "p": "tira",
+   "i": 20.42,
+   "f": 20.738
+  },
+  {
+   "p": "você",
+   "i": 20.738,
+   "f": 21.055
+  },
+  {
+   "p": "do",
+   "i": 21.055,
+   "f": 21.238
+  },
+  {
+   "p": "rio...",
+   "i": 21.238,
+   "f": 21.42
+  },
+  {
+   "p": "ele",
+   "i": 21.95,
+   "f": 22.295
+  },
+  {
+   "p": "atravessa",
+   "i": 22.295,
+   "f": 22.935
+  },
+  {
+   "p": "junto.",
+   "i": 22.935,
+   "f": 23.28
+  },
+  {
+   "p": "Senhor,",
+   "i": 24.18,
+   "f": 24.85
+  },
+  {
+   "p": "segura",
+   "i": 25.14,
+   "f": 25.639
+  },
+  {
+   "p": "a",
+   "i": 25.639,
+   "f": 25.84
+  },
+  {
+   "p": "minha",
+   "i": 25.84,
+   "f": 26.189
+  },
+  {
+   "p": "mão",
+   "i": 26.189,
+   "f": 26.39
+  },
+  {
+   "p": "esta",
+   "i": 26.39,
+   "f": 26.74
+  },
+  {
+   "p": "noite.",
+   "i": 26.74,
+   "f": 27.09
+  },
+  {
+   "p": "Boa",
+   "i": 28.04,
+   "f": 28.354
+  },
+  {
+   "p": "noite.",
+   "i": 28.354,
+   "f": 28.9
+  },
+  {
+   "p": "Se",
+   "i": 30.07,
+   "f": 30.284
+  },
+  {
+   "p": "você",
+   "i": 30.284,
+   "f": 30.658
+  },
+  {
+   "p": "recebe,",
+   "i": 30.658,
+   "f": 31.19
+  },
+  {
+   "p": "escreve",
+   "i": 31.45,
+   "f": 32.073
+  },
+  {
+   "p": "amém.",
+   "i": 32.073,
+   "f": 32.51
+  },
+  {
+   "p": "E",
+   "i": 33.05,
+   "f": 33.227
+  },
+  {
+   "p": "manda",
+   "i": 33.227,
+   "f": 33.536
+  },
+  {
+   "p": "pra",
+   "i": 33.536,
+   "f": 33.713
+  },
+  {
+   "p": "alguém",
+   "i": 33.713,
+   "f": 34.021
+  },
+  {
+   "p": "que",
+   "i": 34.021,
+   "f": 34.198
+  },
+  {
+   "p": "está",
+   "i": 34.198,
+   "f": 34.507
+  },
+  {
+   "p": "passando",
+   "i": 34.507,
+   "f": 34.946
+  },
+  {
+   "p": "por",
+   "i": 34.946,
+   "f": 35.124
+  },
+  {
+   "p": "uma",
+   "i": 35.124,
+   "f": 35.432
+  },
+  {
+   "p": "fase",
+   "i": 35.432,
+   "f": 35.74
+  },
+  {
+   "p": "difícil.",
+   "i": 35.74,
+   "f": 36.18
+  }
+ ],
+ "versiculo": {
+  "de": 7,
+  "ate": 35,
+  "referencia": "Isaías 43:2"
+ },
+ "fecho": {
+  "inicio": 36.8,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Quando passares pelas águas, estarei contigo; e ao passares pelos rios, eles não te submergirão; quando passares pelo fogo, não te queimarás, nem as chamas arderão em ti.",
+   "referencia": "Isaías 43:2"
+  }
+ ],
+ "roteiro": "Está passando por águas fundas? Deus prometeu: Quando passares pelas águas, estarei contigo; e ao passares pelos rios, eles não te submergirão; quando passares pelo fogo, não te queimarás, nem as chamas arderão em ti. Ele não tira você do rio... ele atravessa junto. Senhor, segura a minha mão esta noite. Boa noite. Se você recebe, escreve amém. E manda pra alguém que está passando por uma fase difícil.",
+ "gancho": {
+  "palavras": 5
+ }
+}
