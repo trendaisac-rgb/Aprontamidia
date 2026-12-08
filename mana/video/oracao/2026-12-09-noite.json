@@ -1,0 +1,400 @@
+{
+ "voz": "oracao/2026-12-09-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 34.31,
+ "clipes": [
+  "oracao/banco-noite/6598883.mp4",
+  "oracao/banco-noite/15634329.mp4",
+  "oracao/banco-noite/10489477.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/15859889.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/6718232.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.03,
+  9.75,
+  14.28,
+  18.29,
+  24.42,
+  28.87
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Quarta-feira, 9 de dezembro",
+ "palavras": [
+  {
+   "p": "Preocupado",
+   "i": 0.0,
+   "f": 0.746
+  },
+  {
+   "p": "com",
+   "i": 0.746,
+   "f": 0.977
+  },
+  {
+   "p": "o",
+   "i": 0.977,
+   "f": 1.209
+  },
+  {
+   "p": "que",
+   "i": 1.209,
+   "f": 1.44
+  },
+  {
+   "p": "ainda",
+   "i": 1.44,
+   "f": 1.843
+  },
+  {
+   "p": "não",
+   "i": 1.843,
+   "f": 2.074
+  },
+  {
+   "p": "aconteceu?",
+   "i": 2.074,
+   "f": 2.82
+  },
+  {
+   "p": "Jesus",
+   "i": 3.52,
+   "f": 4.035
+  },
+  {
+   "p": "disse:",
+   "i": 4.035,
+   "f": 4.55
+  },
+  {
+   "p": "A",
+   "i": 5.18,
+   "f": 5.435
+  },
+  {
+   "p": "paz",
+   "i": 5.435,
+   "f": 5.69
+  },
+  {
+   "p": "vos",
+   "i": 5.69,
+   "f": 5.946
+  },
+  {
+   "p": "deixo,",
+   "i": 5.946,
+   "f": 6.39
+  },
+  {
+   "p": "minha",
+   "i": 6.95,
+   "f": 7.398
+  },
+  {
+   "p": "paz",
+   "i": 7.398,
+   "f": 7.655
+  },
+  {
+   "p": "vos",
+   "i": 7.655,
+   "f": 7.913
+  },
+  {
+   "p": "dou;",
+   "i": 7.913,
+   "f": 8.17
+  },
+  {
+   "p": "vou",
+   "i": 8.83,
+   "f": 9.044
+  },
+  {
+   "p": "dá-la",
+   "i": 9.044,
+   "f": 9.418
+  },
+  {
+   "p": "a",
+   "i": 9.418,
+   "f": 9.632
+  },
+  {
+   "p": "vós,",
+   "i": 9.632,
+   "f": 9.846
+  },
+  {
+   "p": "não",
+   "i": 9.846,
+   "f": 10.061
+  },
+  {
+   "p": "como",
+   "i": 10.061,
+   "f": 10.434
+  },
+  {
+   "p": "o",
+   "i": 10.434,
+   "f": 10.648
+  },
+  {
+   "p": "mundo",
+   "i": 10.648,
+   "f": 11.021
+  },
+  {
+   "p": "a",
+   "i": 11.021,
+   "f": 11.236
+  },
+  {
+   "p": "dá.",
+   "i": 11.236,
+   "f": 11.45
+  },
+  {
+   "p": "Não",
+   "i": 12.4,
+   "f": 12.628
+  },
+  {
+   "p": "se",
+   "i": 12.628,
+   "f": 12.855
+  },
+  {
+   "p": "perturbe",
+   "i": 12.855,
+   "f": 13.421
+  },
+  {
+   "p": "vosso",
+   "i": 13.421,
+   "f": 13.817
+  },
+  {
+   "p": "coração,",
+   "i": 13.817,
+   "f": 14.382
+  },
+  {
+   "p": "nem",
+   "i": 14.382,
+   "f": 14.61
+  },
+  {
+   "p": "se",
+   "i": 14.61,
+   "f": 14.838
+  },
+  {
+   "p": "atemorize.",
+   "i": 14.838,
+   "f": 15.74
+  },
+  {
+   "p": "Essa",
+   "i": 16.67,
+   "f": 17.045
+  },
+  {
+   "p": "paz",
+   "i": 17.045,
+   "f": 17.26
+  },
+  {
+   "p": "não",
+   "i": 17.26,
+   "f": 17.475
+  },
+  {
+   "p": "depende",
+   "i": 17.475,
+   "f": 18.009
+  },
+  {
+   "p": "do",
+   "i": 18.009,
+   "f": 18.225
+  },
+  {
+   "p": "seu",
+   "i": 18.225,
+   "f": 18.44
+  },
+  {
+   "p": "dia",
+   "i": 18.44,
+   "f": 18.655
+  },
+  {
+   "p": "ter",
+   "i": 18.655,
+   "f": 18.871
+  },
+  {
+   "p": "dado",
+   "i": 18.871,
+   "f": 19.245
+  },
+  {
+   "p": "certo.",
+   "i": 19.245,
+   "f": 19.62,
+   "j": true
+  },
+  {
+   "p": "Jesus,",
+   "i": 20.67,
+   "f": 21.27
+  },
+  {
+   "p": "eu",
+   "i": 21.66,
+   "f": 21.857
+  },
+  {
+   "p": "recebo",
+   "i": 21.857,
+   "f": 22.345
+  },
+  {
+   "p": "a",
+   "i": 22.345,
+   "f": 22.542
+  },
+  {
+   "p": "tua",
+   "i": 22.542,
+   "f": 22.738
+  },
+  {
+   "p": "paz",
+   "i": 22.738,
+   "f": 22.935
+  },
+  {
+   "p": "esta",
+   "i": 22.935,
+   "f": 23.278
+  },
+  {
+   "p": "noite.",
+   "i": 23.278,
+   "f": 23.62,
+   "j": true
+  },
+  {
+   "p": "Boa",
+   "i": 24.57,
+   "f": 24.804
+  },
+  {
+   "p": "noite.",
+   "i": 24.804,
+   "f": 25.21
+  },
+  {
+   "p": "Se",
+   "i": 25.79,
+   "f": 25.959
+  },
+  {
+   "p": "você",
+   "i": 25.959,
+   "f": 26.252
+  },
+  {
+   "p": "recebe,",
+   "i": 26.252,
+   "f": 26.67
+  },
+  {
+   "p": "escreve",
+   "i": 27.22,
+   "f": 27.637
+  },
+  {
+   "p": "amém.",
+   "i": 27.637,
+   "f": 27.93
+  },
+  {
+   "p": "E",
+   "i": 28.4,
+   "f": 28.565
+  },
+  {
+   "p": "manda",
+   "i": 28.565,
+   "f": 28.853
+  },
+  {
+   "p": "pra",
+   "i": 28.853,
+   "f": 29.018
+  },
+  {
+   "p": "alguém",
+   "i": 29.018,
+   "f": 29.305
+  },
+  {
+   "p": "que",
+   "i": 29.305,
+   "f": 29.47
+  },
+  {
+   "p": "anda",
+   "i": 29.47,
+   "f": 29.758
+  },
+  {
+   "p": "preocupado.",
+   "i": 29.758,
+   "f": 30.29,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 9,
+  "ate": 35,
+  "referencia": "João 14:27"
+ },
+ "fecho": {
+  "inicio": 30.91,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "A paz vos deixo, minha paz vos dou; vou dá-la a vós, não como o mundo a dá. Não se perturbe vosso coração, nem se atemorize.",
+   "referencia": "João 14:27"
+  }
+ ],
+ "roteiro": "Preocupado com o que ainda não aconteceu? Jesus disse: A paz vos deixo, minha paz vos dou; vou dá-la a vós, não como o mundo a dá. Não se perturbe vosso coração, nem se atemorize. Essa paz não depende do seu dia ter dado certo. Jesus, eu recebo a tua paz esta noite. Boa noite. Se você recebe, escreve amém. E manda pra alguém que anda preocupado.",
+ "gancho": {
+  "palavras": 7
+ }
+}

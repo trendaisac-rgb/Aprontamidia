@@ -1,0 +1,451 @@
+{
+ "voz": "oracao/2026-12-10-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 36.53,
+ "clipes": [
+  "oracao/banco-manha/5974539.mp4",
+  "oracao/banco-manha/6860448.mp4",
+  "oracao/banco-manha/12814510.mp4",
+  "oracao/banco-manha/11272939.mp4",
+  "oracao/banco-manha/6646056.mp4",
+  "oracao/banco-manha/5199836.mp4",
+  "oracao/banco-manha/6503215.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.79,
+  11.23,
+  17.24,
+  22.21,
+  26.52,
+  31.74
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Quinta-feira, 10 de dezembro",
+ "palavras": [
+  {
+   "p": "Tem",
+   "i": 0.0,
+   "f": 0.195
+  },
+  {
+   "p": "uma",
+   "i": 0.195,
+   "f": 0.533
+  },
+  {
+   "p": "decisão",
+   "i": 0.533,
+   "f": 1.016
+  },
+  {
+   "p": "difícil",
+   "i": 1.016,
+   "f": 1.499
+  },
+  {
+   "p": "pra",
+   "i": 1.499,
+   "f": 1.693
+  },
+  {
+   "p": "tomar",
+   "i": 1.693,
+   "f": 2.032
+  },
+  {
+   "p": "hoje?",
+   "i": 2.032,
+   "f": 2.371
+  },
+  {
+   "p": "O",
+   "i": 2.685,
+   "f": 2.956
+  },
+  {
+   "p": "livro",
+   "i": 2.956,
+   "f": 3.429
+  },
+  {
+   "p": "de",
+   "i": 3.429,
+   "f": 3.701
+  },
+  {
+   "p": "Provérbios",
+   "i": 3.701,
+   "f": 4.375
+  },
+  {
+   "p": "diz:",
+   "i": 4.375,
+   "f": 4.647
+  },
+  {
+   "p": "Confia",
+   "i": 4.938,
+   "f": 5.373
+  },
+  {
+   "p": "no",
+   "i": 5.373,
+   "f": 5.623
+  },
+  {
+   "p": "Senhor",
+   "i": 5.623,
+   "f": 6.058,
+   "t": "SENHOR"
+  },
+  {
+   "p": "com",
+   "i": 6.058,
+   "f": 6.308
+  },
+  {
+   "p": "todo",
+   "i": 6.308,
+   "f": 6.743
+  },
+  {
+   "p": "o",
+   "i": 6.743,
+   "f": 6.992
+  },
+  {
+   "p": "teu",
+   "i": 6.992,
+   "f": 7.242
+  },
+  {
+   "p": "coração;",
+   "i": 7.242,
+   "f": 7.862
+  },
+  {
+   "p": "e",
+   "i": 7.862,
+   "f": 8.112
+  },
+  {
+   "p": "não",
+   "i": 8.112,
+   "f": 8.362
+  },
+  {
+   "p": "te",
+   "i": 8.362,
+   "f": 8.612
+  },
+  {
+   "p": "apoies",
+   "i": 8.612,
+   "f": 9.047
+  },
+  {
+   "p": "em",
+   "i": 9.047,
+   "f": 9.296
+  },
+  {
+   "p": "teu",
+   "i": 9.296,
+   "f": 9.546
+  },
+  {
+   "p": "próprio",
+   "i": 9.546,
+   "f": 9.981
+  },
+  {
+   "p": "entendimento.",
+   "i": 9.981,
+   "f": 10.971
+  },
+  {
+   "p": "Dá",
+   "i": 11.379,
+   "f": 11.596
+  },
+  {
+   "p": "reconhecimento",
+   "i": 11.596,
+   "f": 12.619
+  },
+  {
+   "p": "a",
+   "i": 12.619,
+   "f": 12.836
+  },
+  {
+   "p": "ele",
+   "i": 12.836,
+   "f": 13.215
+  },
+  {
+   "p": "em",
+   "i": 13.215,
+   "f": 13.432
+  },
+  {
+   "p": "todos",
+   "i": 13.432,
+   "f": 13.811
+  },
+  {
+   "p": "os",
+   "i": 13.811,
+   "f": 14.028
+  },
+  {
+   "p": "teus",
+   "i": 14.028,
+   "f": 14.245
+  },
+  {
+   "p": "caminhos;",
+   "i": 14.245,
+   "f": 14.785
+  },
+  {
+   "p": "e",
+   "i": 15.068,
+   "f": 15.259,
+   "q": true
+  },
+  {
+   "p": "ele",
+   "i": 15.259,
+   "f": 15.592
+  },
+  {
+   "p": "endireitará",
+   "i": 15.592,
+   "f": 16.35
+  },
+  {
+   "p": "tuas",
+   "i": 16.35,
+   "f": 16.541
+  },
+  {
+   "p": "veredas.",
+   "i": 16.541,
+   "f": 17.015
+  },
+  {
+   "p": "Você",
+   "i": 17.393,
+   "f": 17.714
+  },
+  {
+   "p": "não",
+   "i": 17.714,
+   "f": 17.898
+  },
+  {
+   "p": "precisa",
+   "i": 17.898,
+   "f": 18.355
+  },
+  {
+   "p": "enxergar",
+   "i": 18.355,
+   "f": 18.812
+  },
+  {
+   "p": "o",
+   "i": 18.812,
+   "f": 18.997
+  },
+  {
+   "p": "caminho",
+   "i": 18.997,
+   "f": 19.454
+  },
+  {
+   "p": "inteiro...",
+   "i": 19.454,
+   "f": 19.911,
+   "j": true
+  },
+  {
+   "p": "só",
+   "i": 20.354,
+   "f": 20.549
+  },
+  {
+   "p": "o",
+   "i": 20.549,
+   "f": 20.744
+  },
+  {
+   "p": "próximo",
+   "i": 20.744,
+   "f": 21.23
+  },
+  {
+   "p": "passo.",
+   "i": 21.23,
+   "f": 21.57,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 22.355,
+   "f": 22.796
+  },
+  {
+   "p": "guia",
+   "i": 23.378,
+   "f": 23.61
+  },
+  {
+   "p": "os",
+   "i": 23.61,
+   "f": 23.843
+  },
+  {
+   "p": "meus",
+   "i": 23.843,
+   "f": 24.076
+  },
+  {
+   "p": "passos",
+   "i": 24.076,
+   "f": 24.481
+  },
+  {
+   "p": "hoje.",
+   "i": 24.481,
+   "f": 24.886
+  },
+  {
+   "p": "Bom",
+   "i": 25.349,
+   "f": 25.592
+  },
+  {
+   "p": "dia.",
+   "i": 25.592,
+   "f": 25.835
+  },
+  {
+   "p": "Se",
+   "i": 26.665,
+   "f": 26.86
+  },
+  {
+   "p": "você",
+   "i": 26.86,
+   "f": 27.198
+  },
+  {
+   "p": "recebe,",
+   "i": 27.198,
+   "f": 27.68
+  },
+  {
+   "p": "escreve",
+   "i": 28.014,
+   "f": 28.636
+  },
+  {
+   "p": "amém.",
+   "i": 28.636,
+   "f": 29.072
+  },
+  {
+   "p": "E",
+   "i": 29.642,
+   "f": 29.819
+  },
+  {
+   "p": "manda",
+   "i": 29.819,
+   "f": 30.127
+  },
+  {
+   "p": "esse",
+   "i": 30.127,
+   "f": 30.435
+  },
+  {
+   "p": "bom",
+   "i": 30.435,
+   "f": 30.612
+  },
+  {
+   "p": "dia",
+   "i": 30.612,
+   "f": 30.789
+  },
+  {
+   "p": "pra",
+   "i": 30.789,
+   "f": 30.966
+  },
+  {
+   "p": "alguém",
+   "i": 30.966,
+   "f": 31.274
+  },
+  {
+   "p": "que",
+   "i": 31.274,
+   "f": 31.451
+  },
+  {
+   "p": "precisa",
+   "i": 31.451,
+   "f": 31.891
+  },
+  {
+   "p": "de",
+   "i": 31.891,
+   "f": 32.068
+  },
+  {
+   "p": "direção.",
+   "i": 32.068,
+   "f": 32.507
+  }
+ ],
+ "versiculo": {
+  "de": 12,
+  "ate": 42,
+  "referencia": "Provérbios 3:5-6"
+ },
+ "fecho": {
+  "inicio": 33.13,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Confia no SENHOR com todo o teu coração; e não te apoies em teu próprio entendimento. Dá reconhecimento a ele em todos os teus caminhos; e ele endireitará tuas veredas.",
+   "referencia": "Provérbios 3:5-6"
+  }
+ ],
+ "roteiro": "Tem uma decisão difícil pra tomar hoje? O livro de Provérbios diz: Confia no Senhor com todo o teu coração; e não te apoies em teu próprio entendimento. Dá reconhecimento a ele em todos os teus caminhos; e ele endireitará tuas veredas. Você não precisa enxergar o caminho inteiro... só o próximo passo. Senhor, guia os meus passos hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que precisa de direção.",
+ "gancho": {
+  "palavras": 7
+ }
+}
