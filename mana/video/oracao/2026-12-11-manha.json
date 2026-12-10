@@ -1,0 +1,441 @@
+{
+ "voz": "oracao/2026-12-11-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 35.81,
+ "clipes": [
+  "oracao/banco-manha/6693824.mp4",
+  "oracao/banco-manha/6860448.mp4",
+  "oracao/banco-manha/12212769.mp4",
+  "oracao/banco-manha/15499818.mp4",
+  "oracao/banco-manha/18675414.mp4",
+  "oracao/banco-manha/6860760.mp4",
+  "oracao/banco-manha/13988729.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.26,
+  11.35,
+  16.54,
+  21.24,
+  26.07,
+  29.88
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Sexta-feira, 11 de dezembro",
+ "palavras": [
+  {
+   "p": "Acha",
+   "i": 0.0,
+   "f": 0.346
+  },
+  {
+   "p": "que",
+   "i": 0.346,
+   "f": 0.545
+  },
+  {
+   "p": "já",
+   "i": 0.545,
+   "f": 0.744
+  },
+  {
+   "p": "gastou",
+   "i": 0.744,
+   "f": 1.09
+  },
+  {
+   "p": "todas",
+   "i": 1.37,
+   "f": 1.776
+  },
+  {
+   "p": "as",
+   "i": 1.776,
+   "f": 2.01
+  },
+  {
+   "p": "suas",
+   "i": 2.01,
+   "f": 2.244
+  },
+  {
+   "p": "chances?",
+   "i": 2.244,
+   "f": 2.65
+  },
+  {
+   "p": "O",
+   "i": 3.3,
+   "f": 3.53
+  },
+  {
+   "p": "livro",
+   "i": 3.53,
+   "f": 3.93
+  },
+  {
+   "p": "de",
+   "i": 3.93,
+   "f": 4.16
+  },
+  {
+   "p": "Lamentações",
+   "i": 4.16,
+   "f": 4.9
+  },
+  {
+   "p": "diz:",
+   "i": 4.9,
+   "f": 5.13
+  },
+  {
+   "p": "É",
+   "i": 5.41,
+   "f": 5.626
+  },
+  {
+   "p": "pelas",
+   "i": 5.626,
+   "f": 6.001
+  },
+  {
+   "p": "bondades",
+   "i": 6.001,
+   "f": 6.537
+  },
+  {
+   "p": "do",
+   "i": 6.537,
+   "f": 6.752
+  },
+  {
+   "p": "Senhor",
+   "i": 6.752,
+   "f": 7.128,
+   "t": "SENHOR"
+  },
+  {
+   "p": "que",
+   "i": 7.128,
+   "f": 7.344
+  },
+  {
+   "p": "não",
+   "i": 7.344,
+   "f": 7.559
+  },
+  {
+   "p": "somos",
+   "i": 7.559,
+   "f": 7.935
+  },
+  {
+   "p": "consumidos,",
+   "i": 7.935,
+   "f": 8.63
+  },
+  {
+   "p": "porque",
+   "i": 8.98,
+   "f": 9.346
+  },
+  {
+   "p": "suas",
+   "i": 9.346,
+   "f": 9.556
+  },
+  {
+   "p": "misericórdias",
+   "i": 9.556,
+   "f": 10.389
+  },
+  {
+   "p": "não",
+   "i": 10.389,
+   "f": 10.6
+  },
+  {
+   "p": "têm",
+   "i": 10.6,
+   "f": 10.81
+  },
+  {
+   "p": "fim.",
+   "i": 10.81,
+   "f": 11.02
+  },
+  {
+   "p": "Elas",
+   "i": 11.5,
+   "f": 11.809,
+   "q": true
+  },
+  {
+   "p": "são",
+   "i": 11.809,
+   "f": 11.986
+  },
+  {
+   "p": "novas",
+   "i": 11.986,
+   "f": 12.295
+  },
+  {
+   "p": "a",
+   "i": 12.295,
+   "f": 12.472
+  },
+  {
+   "p": "cada",
+   "i": 12.472,
+   "f": 12.781
+  },
+  {
+   "p": "manhã;",
+   "i": 12.781,
+   "f": 13.09
+  },
+  {
+   "p": "grande",
+   "i": 13.31,
+   "f": 13.924
+  },
+  {
+   "p": "é",
+   "i": 13.924,
+   "f": 14.277
+  },
+  {
+   "p": "a",
+   "i": 14.277,
+   "f": 14.63
+  },
+  {
+   "p": "tua",
+   "i": 14.85,
+   "f": 15.056
+  },
+  {
+   "p": "fidelidade.",
+   "i": 15.056,
+   "f": 15.87
+  },
+  {
+   "p": "Ontem",
+   "i": 16.69,
+   "f": 17.05
+  },
+  {
+   "p": "não",
+   "i": 17.05,
+   "f": 17.257
+  },
+  {
+   "p": "define",
+   "i": 17.257,
+   "f": 17.77
+  },
+  {
+   "p": "o",
+   "i": 17.77,
+   "f": 17.976
+  },
+  {
+   "p": "seu",
+   "i": 17.976,
+   "f": 18.183
+  },
+  {
+   "p": "dia...",
+   "i": 18.183,
+   "f": 18.39
+  },
+  {
+   "p": "a",
+   "i": 18.81,
+   "f": 18.986
+  },
+  {
+   "p": "misericórdia",
+   "i": 18.986,
+   "f": 19.684
+  },
+  {
+   "p": "de",
+   "i": 19.684,
+   "f": 19.86
+  },
+  {
+   "p": "hoje",
+   "i": 19.86,
+   "f": 20.167
+  },
+  {
+   "p": "é",
+   "i": 20.167,
+   "f": 20.343
+  },
+  {
+   "p": "nova.",
+   "i": 20.343,
+   "f": 20.65
+  },
+  {
+   "p": "Senhor,",
+   "i": 21.39,
+   "f": 21.746
+  },
+  {
+   "p": "eu",
+   "i": 21.746,
+   "f": 21.95
+  },
+  {
+   "p": "recebo",
+   "i": 21.95,
+   "f": 22.457
+  },
+  {
+   "p": "a",
+   "i": 22.457,
+   "f": 22.661
+  },
+  {
+   "p": "tua",
+   "i": 22.661,
+   "f": 22.865
+  },
+  {
+   "p": "misericórdia",
+   "i": 22.865,
+   "f": 23.674
+  },
+  {
+   "p": "hoje.",
+   "i": 23.674,
+   "f": 24.03,
+   "j": true
+  },
+  {
+   "p": "Bom",
+   "i": 24.91,
+   "f": 25.195
+  },
+  {
+   "p": "dia.",
+   "i": 25.195,
+   "f": 25.48
+  },
+  {
+   "p": "Se",
+   "i": 26.22,
+   "f": 26.398
+  },
+  {
+   "p": "você",
+   "i": 26.398,
+   "f": 26.708
+  },
+  {
+   "p": "recebe,",
+   "i": 26.708,
+   "f": 27.15
+  },
+  {
+   "p": "escreve",
+   "i": 27.38,
+   "f": 27.791
+  },
+  {
+   "p": "amém.",
+   "i": 27.791,
+   "f": 28.08
+  },
+  {
+   "p": "E",
+   "i": 28.47,
+   "f": 28.678
+  },
+  {
+   "p": "manda",
+   "i": 28.678,
+   "f": 29.041
+  },
+  {
+   "p": "esse",
+   "i": 29.041,
+   "f": 29.404
+  },
+  {
+   "p": "bom",
+   "i": 29.404,
+   "f": 29.613
+  },
+  {
+   "p": "dia",
+   "i": 29.613,
+   "f": 29.821
+  },
+  {
+   "p": "pra",
+   "i": 29.821,
+   "f": 30.03
+  },
+  {
+   "p": "alguém",
+   "i": 30.03,
+   "f": 30.393
+  },
+  {
+   "p": "que",
+   "i": 30.393,
+   "f": 30.601
+  },
+  {
+   "p": "precisa",
+   "i": 30.601,
+   "f": 31.118
+  },
+  {
+   "p": "recomeçar.",
+   "i": 31.118,
+   "f": 31.79,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 13,
+  "ate": 39,
+  "referencia": "Lamentações 3:22-23"
+ },
+ "fecho": {
+  "inicio": 32.41,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "É pelas bondades do SENHOR que não somos consumidos, porque suas misericórdias não têm fim. Elas são novas a cada manhã; grande é a tua fidelidade.",
+   "referencia": "Lamentações 3:22-23"
+  }
+ ],
+ "roteiro": "Acha que já gastou todas as suas chances? O livro de Lamentações diz: É pelas bondades do Senhor que não somos consumidos, porque suas misericórdias não têm fim. Elas são novas a cada manhã; grande é a tua fidelidade. Ontem não define o seu dia... a misericórdia de hoje é nova. Senhor, eu recebo a tua misericórdia hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que precisa recomeçar.",
+ "gancho": {
+  "palavras": 8
+ }
+}

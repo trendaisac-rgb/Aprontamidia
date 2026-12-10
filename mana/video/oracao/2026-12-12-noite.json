@@ -1,0 +1,393 @@
+{
+ "voz": "oracao/2026-12-12-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 40.5,
+ "clipes": [
+  "oracao/banco-noite/12456660.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/17119564.mp4",
+  "oracao/banco-noite/12335094.mp4",
+  "oracao/banco-noite/19675280.mp4",
+  "oracao/banco-noite/8343577.mp4",
+  "oracao/banco-noite/7593903.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.24,
+  9.17,
+  15.01,
+  19.78,
+  25.43,
+  30.75,
+  35.67
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Sábado, 12 de dezembro",
+ "palavras": [
+  {
+   "p": "Precisa",
+   "i": 0.0,
+   "f": 0.548
+  },
+  {
+   "p": "de",
+   "i": 0.548,
+   "f": 0.769
+  },
+  {
+   "p": "um",
+   "i": 0.769,
+   "f": 0.99
+  },
+  {
+   "p": "lugar",
+   "i": 0.99,
+   "f": 1.374
+  },
+  {
+   "p": "seguro",
+   "i": 1.374,
+   "f": 1.923
+  },
+  {
+   "p": "esta",
+   "i": 1.923,
+   "f": 2.307
+  },
+  {
+   "p": "noite?",
+   "i": 2.307,
+   "f": 2.692
+  },
+  {
+   "p": "O",
+   "i": 3.691,
+   "f": 4.003
+  },
+  {
+   "p": "salmo",
+   "i": 4.003,
+   "f": 4.545
+  },
+  {
+   "p": "diz:",
+   "i": 4.545,
+   "f": 4.857
+  },
+  {
+   "p": "Aquele",
+   "i": 5.387,
+   "f": 5.942
+  },
+  {
+   "p": "que",
+   "i": 5.942,
+   "f": 6.166
+  },
+  {
+   "p": "mora",
+   "i": 6.166,
+   "f": 6.556
+  },
+  {
+   "p": "no",
+   "i": 6.556,
+   "f": 6.78
+  },
+  {
+   "p": "esconderijo",
+   "i": 6.78,
+   "f": 7.667
+  },
+  {
+   "p": "do",
+   "i": 7.667,
+   "f": 7.891
+  },
+  {
+   "p": "Altíssimo,",
+   "i": 7.891,
+   "f": 8.613
+  },
+  {
+   "p": "à",
+   "i": 9.272,
+   "f": 9.523,
+   "q": true
+  },
+  {
+   "p": "sombra",
+   "i": 9.523,
+   "f": 9.961
+  },
+  {
+   "p": "do",
+   "i": 9.961,
+   "f": 10.213
+  },
+  {
+   "p": "Todo-Poderoso",
+   "i": 10.213,
+   "f": 11.397
+  },
+  {
+   "p": "habitará.",
+   "i": 11.397,
+   "f": 12.208
+  },
+  {
+   "p": "Direi",
+   "i": 13.218,
+   "f": 13.678
+  },
+  {
+   "p": "ao",
+   "i": 13.678,
+   "f": 13.943
+  },
+  {
+   "p": "Senhor:",
+   "i": 13.943,
+   "f": 14.404,
+   "t": "SENHOR:"
+  },
+  {
+   "p": "Tu",
+   "i": 15.16,
+   "f": 15.417
+  },
+  {
+   "p": "és",
+   "i": 15.417,
+   "f": 15.675
+  },
+  {
+   "p": "meu",
+   "i": 15.675,
+   "f": 15.932
+  },
+  {
+   "p": "refúgio",
+   "i": 15.932,
+   "f": 16.57
+  },
+  {
+   "p": "e",
+   "i": 16.819,
+   "f": 17.037
+  },
+  {
+   "p": "minha",
+   "i": 17.037,
+   "f": 17.416
+  },
+  {
+   "p": "fortaleza;",
+   "i": 17.416,
+   "f": 18.119
+  },
+  {
+   "p": "Deus",
+   "i": 18.707,
+   "f": 19.08
+  },
+  {
+   "p": "meu,",
+   "i": 19.08,
+   "f": 19.453
+  },
+  {
+   "p": "em",
+   "i": 19.88,
+   "f": 20.115
+  },
+  {
+   "p": "quem",
+   "i": 20.115,
+   "f": 20.349
+  },
+  {
+   "p": "confio.",
+   "i": 20.349,
+   "f": 20.758
+  },
+  {
+   "p": "Você",
+   "i": 21.549,
+   "f": 21.954
+  },
+  {
+   "p": "pode",
+   "i": 21.954,
+   "f": 22.358
+  },
+  {
+   "p": "dormir",
+   "i": 22.358,
+   "f": 22.762
+  },
+  {
+   "p": "debaixo",
+   "i": 22.762,
+   "f": 23.338
+  },
+  {
+   "p": "dessa",
+   "i": 23.338,
+   "f": 23.742
+  },
+  {
+   "p": "sombra",
+   "i": 23.742,
+   "f": 24.146
+  },
+  {
+   "p": "hoje.",
+   "i": 24.146,
+   "f": 24.55,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 25.576,
+   "f": 26.14
+  },
+  {
+   "p": "tu",
+   "i": 26.658,
+   "f": 26.939
+  },
+  {
+   "p": "és",
+   "i": 26.939,
+   "f": 27.219
+  },
+  {
+   "p": "o",
+   "i": 27.219,
+   "f": 27.5
+  },
+  {
+   "p": "meu",
+   "i": 27.5,
+   "f": 27.781
+  },
+  {
+   "p": "refúgio.",
+   "i": 27.781,
+   "f": 28.477
+  },
+  {
+   "p": "Boa",
+   "i": 29.323,
+   "f": 29.562
+  },
+  {
+   "p": "noite.",
+   "i": 29.562,
+   "f": 29.979
+  },
+  {
+   "p": "Se",
+   "i": 30.904,
+   "f": 31.097
+  },
+  {
+   "p": "você",
+   "i": 31.097,
+   "f": 31.435
+  },
+  {
+   "p": "recebe,",
+   "i": 31.435,
+   "f": 31.915
+  },
+  {
+   "p": "escreve",
+   "i": 32.32,
+   "f": 32.973
+  },
+  {
+   "p": "amém.",
+   "i": 32.973,
+   "f": 33.431
+  },
+  {
+   "p": "E",
+   "i": 34.132,
+   "f": 34.32
+  },
+  {
+   "p": "manda",
+   "i": 34.32,
+   "f": 34.649
+  },
+  {
+   "p": "pra",
+   "i": 34.649,
+   "f": 34.838
+  },
+  {
+   "p": "alguém",
+   "i": 34.838,
+   "f": 35.166
+  },
+  {
+   "p": "que",
+   "i": 35.166,
+   "f": 35.355
+  },
+  {
+   "p": "precisa",
+   "i": 35.355,
+   "f": 35.823
+  },
+  {
+   "p": "de",
+   "i": 35.823,
+   "f": 36.012
+  },
+  {
+   "p": "proteção.",
+   "i": 36.012,
+   "f": 36.48
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 37,
+  "referencia": "Salmos 91:1-2"
+ },
+ "fecho": {
+  "inicio": 37.1,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Aquele que mora no esconderijo do Altíssimo, à sombra do Todo-Poderoso habitará. Direi ao SENHOR: Tu és meu refúgio e minha fortaleza; Deus meu, em quem confio.",
+   "referencia": "Salmos 91:1-2"
+  }
+ ],
+ "roteiro": "Precisa de um lugar seguro esta noite? O salmo diz: Aquele que mora no esconderijo do Altíssimo, à sombra do Todo-Poderoso habitará. Direi ao Senhor: Tu és meu refúgio e minha fortaleza; Deus meu, em quem confio. Você pode dormir debaixo dessa sombra hoje. Senhor, tu és o meu refúgio. Boa noite. Se você recebe, escreve amém. E manda pra alguém que precisa de proteção.",
+ "gancho": {
+  "palavras": 7
+ }
+}

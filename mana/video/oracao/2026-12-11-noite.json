@@ -1,0 +1,521 @@
+{
+ "voz": "oracao/2026-12-11-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 49.56,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/13203979.mp4",
+  "oracao/banco-noite/14813142.mp4",
+  "oracao/banco-noite/10879862.mp4",
+  "oracao/banco-noite/12216344.mp4",
+  "oracao/banco-noite/16998437.mp4",
+  "oracao/banco-noite/15215243.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/6718232.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.9,
+  9.9,
+  14.7,
+  18.7,
+  22.9,
+  28.8,
+  34.8,
+  40.2
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Sexta-feira, 11 de dezembro",
+ "palavras": [
+  {
+   "p": "A",
+   "i": 0.0,
+   "f": 0.166
+  },
+  {
+   "p": "semana",
+   "i": 0.166,
+   "f": 0.578
+  },
+  {
+   "p": "acabou",
+   "i": 0.578,
+   "f": 0.99
+  },
+  {
+   "p": "e",
+   "i": 1.44,
+   "f": 1.618
+  },
+  {
+   "p": "a",
+   "i": 1.618,
+   "f": 1.797
+  },
+  {
+   "p": "ansiedade",
+   "i": 1.797,
+   "f": 2.372
+  },
+  {
+   "p": "não?",
+   "i": 2.372,
+   "f": 2.55
+  },
+  {
+   "p": "Paulo",
+   "i": 3.48,
+   "f": 3.822
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.822,
+   "f": 4.31
+  },
+  {
+   "p": "Não",
+   "i": 5.13,
+   "f": 5.38
+  },
+  {
+   "p": "estejais",
+   "i": 5.38,
+   "f": 6.002
+  },
+  {
+   "p": "ansiosos",
+   "i": 6.002,
+   "f": 6.623
+  },
+  {
+   "p": "por",
+   "i": 6.623,
+   "f": 6.873
+  },
+  {
+   "p": "coisa",
+   "i": 6.873,
+   "f": 7.309
+  },
+  {
+   "p": "alguma;",
+   "i": 7.309,
+   "f": 7.93
+  },
+  {
+   "p": "mas",
+   "i": 8.59,
+   "f": 8.868
+  },
+  {
+   "p": "em",
+   "i": 8.868,
+   "f": 9.146
+  },
+  {
+   "p": "tudo,",
+   "i": 9.146,
+   "f": 9.63
+  },
+  {
+   "p": "por",
+   "i": 10.13,
+   "f": 10.388
+  },
+  {
+   "p": "meio",
+   "i": 10.388,
+   "f": 10.646
+  },
+  {
+   "p": "de",
+   "i": 10.646,
+   "f": 10.904
+  },
+  {
+   "p": "orações",
+   "i": 10.904,
+   "f": 11.545
+  },
+  {
+   "p": "e",
+   "i": 11.545,
+   "f": 11.803
+  },
+  {
+   "p": "súplicas",
+   "i": 11.803,
+   "f": 12.444
+  },
+  {
+   "p": "com",
+   "i": 12.444,
+   "f": 12.702
+  },
+  {
+   "p": "ações",
+   "i": 12.702,
+   "f": 13.151
+  },
+  {
+   "p": "de",
+   "i": 13.151,
+   "f": 13.409
+  },
+  {
+   "p": "gratidão,",
+   "i": 13.409,
+   "f": 14.05
+  },
+  {
+   "p": "sejam",
+   "i": 14.95,
+   "f": 15.367
+  },
+  {
+   "p": "os",
+   "i": 15.367,
+   "f": 15.607
+  },
+  {
+   "p": "vossos",
+   "i": 15.607,
+   "f": 16.024
+  },
+  {
+   "p": "pedidos",
+   "i": 16.024,
+   "f": 16.619
+  },
+  {
+   "p": "conhecidos",
+   "i": 16.619,
+   "f": 17.391
+  },
+  {
+   "p": "por",
+   "i": 17.391,
+   "f": 17.63
+  },
+  {
+   "p": "Deus;",
+   "i": 17.63,
+   "f": 17.87
+  },
+  {
+   "p": "e",
+   "i": 18.96,
+   "f": 19.204
+  },
+  {
+   "p": "a",
+   "i": 19.204,
+   "f": 19.448
+  },
+  {
+   "p": "paz",
+   "i": 19.448,
+   "f": 19.692
+  },
+  {
+   "p": "de",
+   "i": 19.692,
+   "f": 19.936
+  },
+  {
+   "p": "Deus,",
+   "i": 19.936,
+   "f": 20.18
+  },
+  {
+   "p": "que",
+   "i": 20.65,
+   "f": 20.854
+  },
+  {
+   "p": "excede",
+   "i": 20.854,
+   "f": 21.359
+  },
+  {
+   "p": "todo",
+   "i": 21.359,
+   "f": 21.713
+  },
+  {
+   "p": "entendimento,",
+   "i": 21.713,
+   "f": 22.52
+  },
+  {
+   "p": "guardará",
+   "i": 23.11,
+   "f": 23.696
+  },
+  {
+   "p": "os",
+   "i": 23.696,
+   "f": 23.932
+  },
+  {
+   "p": "vossos",
+   "i": 23.932,
+   "f": 24.344
+  },
+  {
+   "p": "corações",
+   "i": 24.344,
+   "f": 24.93
+  },
+  {
+   "p": "e",
+   "i": 25.45,
+   "f": 25.671
+  },
+  {
+   "p": "as",
+   "i": 25.671,
+   "f": 25.891
+  },
+  {
+   "p": "vossas",
+   "i": 25.891,
+   "f": 26.276
+  },
+  {
+   "p": "mentes",
+   "i": 26.276,
+   "f": 26.66
+  },
+  {
+   "p": "em",
+   "i": 26.94,
+   "f": 27.21
+  },
+  {
+   "p": "Cristo",
+   "i": 27.21,
+   "f": 27.68
+  },
+  {
+   "p": "Jesus.",
+   "i": 27.68,
+   "f": 28.15
+  },
+  {
+   "p": "Conta",
+   "i": 29.31,
+   "f": 29.541
+  },
+  {
+   "p": "pra",
+   "i": 29.541,
+   "f": 29.674
+  },
+  {
+   "p": "ele",
+   "i": 29.674,
+   "f": 29.905
+  },
+  {
+   "p": "o",
+   "i": 29.905,
+   "f": 30.037
+  },
+  {
+   "p": "que",
+   "i": 30.037,
+   "f": 30.17
+  },
+  {
+   "p": "está",
+   "i": 30.17,
+   "f": 30.401
+  },
+  {
+   "p": "pesando...",
+   "i": 30.401,
+   "f": 30.73,
+   "j": true
+  },
+  {
+   "p": "e",
+   "i": 31.68,
+   "f": 31.919
+  },
+  {
+   "p": "deixa",
+   "i": 31.919,
+   "f": 32.335
+  },
+  {
+   "p": "a",
+   "i": 32.335,
+   "f": 32.574
+  },
+  {
+   "p": "paz",
+   "i": 32.574,
+   "f": 32.812
+  },
+  {
+   "p": "dele",
+   "i": 32.812,
+   "f": 33.228
+  },
+  {
+   "p": "guardar",
+   "i": 33.228,
+   "f": 33.644
+  },
+  {
+   "p": "você.",
+   "i": 33.644,
+   "f": 34.06,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 35.14,
+   "f": 35.74
+  },
+  {
+   "p": "eu",
+   "i": 36.38,
+   "f": 36.533
+  },
+  {
+   "p": "te",
+   "i": 36.533,
+   "f": 36.686
+  },
+  {
+   "p": "entrego",
+   "i": 36.686,
+   "f": 37.067
+  },
+  {
+   "p": "a",
+   "i": 37.067,
+   "f": 37.22
+  },
+  {
+   "p": "minha",
+   "i": 37.22,
+   "f": 37.486
+  },
+  {
+   "p": "ansiedade.",
+   "i": 37.486,
+   "f": 37.98
+  },
+  {
+   "p": "Boa",
+   "i": 38.84,
+   "f": 39.074
+  },
+  {
+   "p": "noite.",
+   "i": 39.074,
+   "f": 39.48
+  },
+  {
+   "p": "Se",
+   "i": 40.45,
+   "f": 40.643
+  },
+  {
+   "p": "você",
+   "i": 40.643,
+   "f": 40.98
+  },
+  {
+   "p": "recebe,",
+   "i": 40.98,
+   "f": 41.46
+  },
+  {
+   "p": "escreve",
+   "i": 41.89,
+   "f": 42.354
+  },
+  {
+   "p": "amém.",
+   "i": 42.354,
+   "f": 42.68
+  },
+  {
+   "p": "E",
+   "i": 43.61,
+   "f": 43.79
+  },
+  {
+   "p": "manda",
+   "i": 43.79,
+   "f": 44.104
+  },
+  {
+   "p": "pra",
+   "i": 44.104,
+   "f": 44.284
+  },
+  {
+   "p": "alguém",
+   "i": 44.284,
+   "f": 44.598
+  },
+  {
+   "p": "que",
+   "i": 44.598,
+   "f": 44.779
+  },
+  {
+   "p": "anda",
+   "i": 44.779,
+   "f": 45.093
+  },
+  {
+   "p": "ansioso.",
+   "i": 45.093,
+   "f": 45.54,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 9,
+  "ate": 55,
+  "referencia": "Filipenses 4:6-7"
+ },
+ "fecho": {
+  "inicio": 46.16,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por Deus; e a paz de Deus, que excede todo entendimento, guardará os vossos corações e as vossas mentes em Cristo Jesus.",
+   "referencia": "Filipenses 4:6-7"
+  }
+ ],
+ "roteiro": "A semana acabou e a ansiedade não? Paulo escreveu: Não estejais ansiosos por coisa alguma; mas em tudo, por meio de orações e súplicas com ações de gratidão, sejam os vossos pedidos conhecidos por Deus; e a paz de Deus, que excede todo entendimento, guardará os vossos corações e as vossas mentes em Cristo Jesus. Conta pra ele o que está pesando... e deixa a paz dele guardar você. Senhor, eu te entrego a minha ansiedade. Boa noite. Se você recebe, escreve amém. E manda pra alguém que anda ansioso.",
+ "gancho": {
+  "palavras": 7
+ }
+}
