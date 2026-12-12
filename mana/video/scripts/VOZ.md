@@ -19,3 +19,7 @@ Se o container voltar zerado: os clipes saem de scripts/preparar_banco.sh (roda 
 Render (7/12/2026): não rodar o whisper (checar_trechos, recorte) enquanto o Remotion renderiza. O navegador do render cai por memória ("Target closed") e a fila fica parada sem erro. E não esperar a fila com `pgrep -f "scripts/fila.sh"` dentro de um `bash -c` que tem esse mesmo texto: o pgrep acha o próprio comando e o laço nunca termina. Enfileirar tudo numa chamada só de scripts/fila.sh.
 
 Piloto da oração em primeira pessoa (7/12/2026): roteiro sem gancho (não pôr `gancho` no props, a legenda já entra no quadro 0), número por extenso no texto da voz ("oito de dezembro", "Salmo cinquenta e nove"), só clipes de paisagem (6 clipes pra ~52 s) e quebras manuais pra legenda não partir frase no meio.
+
+Legenda (12/12/2026): a legenda fora do versículo quebra a linha por volta de 15 ou 16 letras. Bloco como "A semana que vem" ou "essa semana pra ti" deixa uma palavra sozinha na segunda linha ("vem", "ti"). Depois do render, tirar um quadro no meio de cada bloco com 15 letras ou mais e, se sobrar palavra solta, refazer as quebras e renderizar só aquele vídeo.
+
+Clipes do banco que faltavam na lista (vistos em 12/12/2026): manha/12863074 é uma cerca diante do céu rosa do amanhecer, manha/14235938 é uma xícara de café com flores na janela, manha/16676616 são ovelhas pastando, manha/8233932 é uma mulher em pose de ioga diante do mar (não usar em oração) e noite/6227239 é uma vela no escuro. O manha/5199836 mostra uma mulher lendo a Bíblia aberta sobre a mesa, não orando.
