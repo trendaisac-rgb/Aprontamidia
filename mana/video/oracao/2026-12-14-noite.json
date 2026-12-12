@@ -1,0 +1,416 @@
+{
+ "voz": "oracao/2026-12-14-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 32.06,
+ "clipes": [
+  "oracao/banco-noite/6297714.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/10879862.mp4",
+  "oracao/banco-noite/13203979.mp4",
+  "oracao/banco-noite/15215243.mp4",
+  "oracao/banco-noite/8343577.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.54,
+  11.04,
+  15.54,
+  18.08,
+  23.16
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Segunda-feira, 14 de dezembro",
+ "palavras": [
+  {
+   "p": "O",
+   "i": 0.0,
+   "f": 0.23
+  },
+  {
+   "p": "dia",
+   "i": 0.23,
+   "f": 0.46
+  },
+  {
+   "p": "foi",
+   "i": 0.46,
+   "f": 0.69
+  },
+  {
+   "p": "difícil",
+   "i": 0.69,
+   "f": 1.26,
+   "j": true
+  },
+  {
+   "p": "e",
+   "i": 1.7,
+   "f": 1.853
+  },
+  {
+   "p": "a",
+   "i": 1.853,
+   "f": 2.006
+  },
+  {
+   "p": "vontade",
+   "i": 2.006,
+   "f": 2.387
+  },
+  {
+   "p": "é",
+   "i": 2.387,
+   "f": 2.54
+  },
+  {
+   "p": "de",
+   "i": 2.54,
+   "f": 2.693
+  },
+  {
+   "p": "chorar?",
+   "i": 2.693,
+   "f": 2.96
+  },
+  {
+   "p": "Davi",
+   "i": 3.9,
+   "f": 4.436
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.436,
+   "f": 5.2
+  },
+  {
+   "p": "Porque",
+   "i": 5.67,
+   "f": 6.002
+  },
+  {
+   "p": "sua",
+   "i": 6.002,
+   "f": 6.192
+  },
+  {
+   "p": "ira",
+   "i": 6.192,
+   "f": 6.524
+  },
+  {
+   "p": "dura",
+   "i": 6.524,
+   "f": 6.856
+  },
+  {
+   "p": "por",
+   "i": 6.856,
+   "f": 7.046
+  },
+  {
+   "p": "um",
+   "i": 7.046,
+   "f": 7.237
+  },
+  {
+   "p": "momento;",
+   "i": 7.237,
+   "f": 7.71
+  },
+  {
+   "p": "mas",
+   "i": 8.19,
+   "f": 8.403
+  },
+  {
+   "p": "seu",
+   "i": 8.403,
+   "f": 8.615
+  },
+  {
+   "p": "favor",
+   "i": 8.615,
+   "f": 8.985
+  },
+  {
+   "p": "dura",
+   "i": 8.985,
+   "f": 9.355
+  },
+  {
+   "p": "por",
+   "i": 9.355,
+   "f": 9.568
+  },
+  {
+   "p": "toda",
+   "i": 9.568,
+   "f": 9.937
+  },
+  {
+   "p": "a",
+   "i": 9.937,
+   "f": 10.15
+  },
+  {
+   "p": "vida;",
+   "i": 10.15,
+   "f": 10.52
+  },
+  {
+   "p": "o",
+   "i": 11.17,
+   "f": 11.379
+  },
+  {
+   "p": "choro",
+   "i": 11.379,
+   "f": 11.742
+  },
+  {
+   "p": "fica",
+   "i": 11.742,
+   "f": 12.105
+  },
+  {
+   "p": "pela",
+   "i": 12.105,
+   "f": 12.468
+  },
+  {
+   "p": "noite,",
+   "i": 12.468,
+   "f": 12.831
+  },
+  {
+   "p": "mas",
+   "i": 12.831,
+   "f": 13.039
+  },
+  {
+   "p": "a",
+   "i": 13.039,
+   "f": 13.248
+  },
+  {
+   "p": "alegria",
+   "i": 13.248,
+   "f": 13.765
+  },
+  {
+   "p": "vem",
+   "i": 13.765,
+   "f": 13.974
+  },
+  {
+   "p": "pela",
+   "i": 13.974,
+   "f": 14.337
+  },
+  {
+   "p": "manhã.",
+   "i": 14.337,
+   "f": 14.7
+  },
+  {
+   "p": "Essa",
+   "i": 15.68,
+   "f": 15.956
+  },
+  {
+   "p": "noite",
+   "i": 15.956,
+   "f": 16.233
+  },
+  {
+   "p": "não",
+   "i": 16.233,
+   "f": 16.391,
+   "q": true
+  },
+  {
+   "p": "é",
+   "i": 16.391,
+   "f": 16.55
+  },
+  {
+   "p": "o",
+   "i": 16.55,
+   "f": 16.709
+  },
+  {
+   "p": "fim",
+   "i": 16.709,
+   "f": 16.867,
+   "j": true
+  },
+  {
+   "p": "da",
+   "i": 16.867,
+   "f": 17.026
+  },
+  {
+   "p": "história.",
+   "i": 17.026,
+   "f": 17.42
+  },
+  {
+   "p": "Senhor,",
+   "i": 18.22,
+   "f": 18.69
+  },
+  {
+   "p": "eu",
+   "i": 19.15,
+   "f": 19.326
+  },
+  {
+   "p": "espero",
+   "i": 19.326,
+   "f": 19.761
+  },
+  {
+   "p": "a",
+   "i": 19.761,
+   "f": 19.937,
+   "q": true
+  },
+  {
+   "p": "tua",
+   "i": 19.937,
+   "f": 20.113
+  },
+  {
+   "p": "alegria",
+   "i": 20.113,
+   "f": 20.549
+  },
+  {
+   "p": "pela",
+   "i": 20.549,
+   "f": 20.854
+  },
+  {
+   "p": "manhã.",
+   "i": 20.854,
+   "f": 21.16
+  },
+  {
+   "p": "Boa",
+   "i": 21.96,
+   "f": 22.208
+  },
+  {
+   "p": "noite.",
+   "i": 22.208,
+   "f": 22.64
+  },
+  {
+   "p": "Se",
+   "i": 23.3,
+   "f": 23.493
+  },
+  {
+   "p": "você",
+   "i": 23.493,
+   "f": 23.83
+  },
+  {
+   "p": "recebe,",
+   "i": 23.83,
+   "f": 24.31
+  },
+  {
+   "p": "escreve",
+   "i": 24.52,
+   "f": 24.967
+  },
+  {
+   "p": "amém.",
+   "i": 24.967,
+   "f": 25.28
+  },
+  {
+   "p": "E",
+   "i": 25.62,
+   "f": 25.81
+  },
+  {
+   "p": "manda",
+   "i": 25.81,
+   "f": 26.142
+  },
+  {
+   "p": "pra",
+   "i": 26.142,
+   "f": 26.333,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 26.333,
+   "f": 26.664
+  },
+  {
+   "p": "que",
+   "i": 26.664,
+   "f": 26.855,
+   "q": true
+  },
+  {
+   "p": "teve",
+   "i": 26.855,
+   "f": 27.186
+  },
+  {
+   "p": "um",
+   "i": 27.186,
+   "f": 27.377,
+   "q": true
+  },
+  {
+   "p": "dia",
+   "i": 27.377,
+   "f": 27.567
+  },
+  {
+   "p": "difícil.",
+   "i": 27.567,
+   "f": 28.04
+  }
+ ],
+ "versiculo": {
+  "de": 12,
+  "ate": 38,
+  "referencia": "Salmos 30:5"
+ },
+ "fecho": {
+  "inicio": 28.66,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Porque sua ira dura por um momento; mas seu favor dura por toda a vida; o choro fica pela noite, mas a alegria vem pela manhã.",
+   "referencia": "Salmos 30:5"
+  }
+ ],
+ "roteiro": "O dia foi difícil e a vontade é de chorar? Davi escreveu: Porque sua ira dura por um momento; mas seu favor dura por toda a vida; o choro fica pela noite, mas a alegria vem pela manhã. Essa noite não é o fim da história. Senhor, eu espero a tua alegria pela manhã. Boa noite. Se você recebe, escreve amém. E manda pra alguém que teve um dia difícil.",
+ "gancho": {
+  "palavras": 10
+ }
+}

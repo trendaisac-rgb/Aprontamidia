@@ -1,0 +1,460 @@
+{
+ "voz": "oracao/2026-12-13-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 43.39,
+ "clipes": [
+  "oracao/banco-manha/8298066.mp4",
+  "oracao/banco-manha/12863074.mp4",
+  "oracao/banco-manha/6860760.mp4",
+  "oracao/banco-manha/16399682.mp4",
+  "oracao/banco-manha/13988729.mp4",
+  "oracao/banco-manha/14235938.mp4",
+  "oracao/banco-manha/7220097.mp4",
+  "oracao/banco-manha/8297921.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.25,
+  11.5,
+  15.05,
+  19.1,
+  24.08,
+  28.85,
+  33.86
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Domingo, 13 de dezembro",
+ "palavras": [
+  {
+   "p": "Já",
+   "i": 0.0,
+   "f": 0.221
+  },
+  {
+   "p": "agradeceu",
+   "i": 0.221,
+   "f": 0.934
+  },
+  {
+   "p": "por",
+   "i": 0.934,
+   "f": 1.155,
+   "q": true
+  },
+  {
+   "p": "essa",
+   "i": 1.155,
+   "f": 1.54
+  },
+  {
+   "p": "semana?",
+   "i": 1.54,
+   "f": 2.089
+  },
+  {
+   "p": "O",
+   "i": 3.165,
+   "f": 3.41
+  },
+  {
+   "p": "salmo",
+   "i": 3.41,
+   "f": 3.837
+  },
+  {
+   "p": "diz:",
+   "i": 3.837,
+   "f": 4.082
+  },
+  {
+   "p": "Entrai",
+   "i": 4.382,
+   "f": 4.871
+  },
+  {
+   "p": "pelas",
+   "i": 4.871,
+   "f": 5.361
+  },
+  {
+   "p": "portas",
+   "i": 5.361,
+   "f": 5.85
+  },
+  {
+   "p": "dele",
+   "i": 5.85,
+   "f": 6.339
+  },
+  {
+   "p": "com",
+   "i": 6.339,
+   "f": 6.62
+  },
+  {
+   "p": "agradecimento,",
+   "i": 6.62,
+   "f": 7.943
+  },
+  {
+   "p": "por",
+   "i": 8.216,
+   "f": 8.494
+  },
+  {
+   "p": "seus",
+   "i": 8.494,
+   "f": 8.771
+  },
+  {
+   "p": "pátios",
+   "i": 8.771,
+   "f": 9.254
+  },
+  {
+   "p": "com",
+   "i": 9.254,
+   "f": 9.532
+  },
+  {
+   "p": "canto",
+   "i": 9.532,
+   "f": 10.015
+  },
+  {
+   "p": "de",
+   "i": 10.015,
+   "f": 10.292
+  },
+  {
+   "p": "louvor;",
+   "i": 10.292,
+   "f": 10.775
+  },
+  {
+   "p": "agradecei",
+   "i": 11.651,
+   "f": 12.358
+  },
+  {
+   "p": "a",
+   "i": 12.358,
+   "f": 12.577
+  },
+  {
+   "p": "ele,",
+   "i": 12.577,
+   "f": 12.959
+  },
+  {
+   "p": "e",
+   "i": 12.959,
+   "f": 13.178
+  },
+  {
+   "p": "bendizei",
+   "i": 13.178,
+   "f": 13.723
+  },
+  {
+   "p": "o",
+   "i": 13.723,
+   "f": 13.942
+  },
+  {
+   "p": "seu",
+   "i": 13.942,
+   "f": 14.161
+  },
+  {
+   "p": "nome.",
+   "i": 14.161,
+   "f": 14.543
+  },
+  {
+   "p": "Porque",
+   "i": 15.205,
+   "f": 15.64
+  },
+  {
+   "p": "o",
+   "i": 15.64,
+   "f": 15.89
+  },
+  {
+   "p": "Senhor",
+   "i": 15.89,
+   "f": 16.325,
+   "t": "SENHOR"
+  },
+  {
+   "p": "é",
+   "i": 16.325,
+   "f": 16.575
+  },
+  {
+   "p": "bom,",
+   "i": 16.575,
+   "f": 16.825
+  },
+  {
+   "p": "sua",
+   "i": 16.825,
+   "f": 17.075
+  },
+  {
+   "p": "bondade",
+   "i": 17.075,
+   "f": 17.696
+  },
+  {
+   "p": "dura",
+   "i": 17.696,
+   "f": 18.131
+  },
+  {
+   "p": "para",
+   "i": 18.131,
+   "f": 18.567
+  },
+  {
+   "p": "sempre;",
+   "i": 18.567,
+   "f": 19.002
+  },
+  {
+   "p": "e",
+   "i": 19.235,
+   "f": 19.444
+  },
+  {
+   "p": "a",
+   "i": 19.444,
+   "f": 19.653
+  },
+  {
+   "p": "fidelidade",
+   "i": 19.653,
+   "f": 20.48
+  },
+  {
+   "p": "dele",
+   "i": 20.48,
+   "f": 20.844
+  },
+  {
+   "p": "continua",
+   "i": 20.844,
+   "f": 21.362
+  },
+  {
+   "p": "de",
+   "i": 21.362,
+   "f": 21.571
+  },
+  {
+   "p": "geração",
+   "i": 21.571,
+   "f": 22.089
+  },
+  {
+   "p": "após",
+   "i": 22.089,
+   "f": 22.452
+  },
+  {
+   "p": "geração.",
+   "i": 22.452,
+   "f": 22.97
+  },
+  {
+   "p": "Antes",
+   "i": 24.227,
+   "f": 24.693
+  },
+  {
+   "p": "de",
+   "i": 24.693,
+   "f": 24.961
+  },
+  {
+   "p": "pedir",
+   "i": 24.961,
+   "f": 25.427
+  },
+  {
+   "p": "qualquer",
+   "i": 25.427,
+   "f": 25.893
+  },
+  {
+   "p": "coisa",
+   "i": 25.893,
+   "f": 26.359
+  },
+  {
+   "p": "hoje...",
+   "i": 26.359,
+   "f": 26.825
+  },
+  {
+   "p": "agradece.",
+   "i": 27.418,
+   "f": 28.19
+  },
+  {
+   "p": "Senhor,",
+   "i": 29.0,
+   "f": 29.431
+  },
+  {
+   "p": "obrigado",
+   "i": 29.431,
+   "f": 30.23
+  },
+  {
+   "p": "por",
+   "i": 30.23,
+   "f": 30.477
+  },
+  {
+   "p": "mais",
+   "i": 30.477,
+   "f": 30.725,
+   "q": true
+  },
+  {
+   "p": "um",
+   "i": 30.725,
+   "f": 30.973
+  },
+  {
+   "p": "domingo.",
+   "i": 30.973,
+   "f": 31.588
+  },
+  {
+   "p": "Bom",
+   "i": 32.212,
+   "f": 32.549
+  },
+  {
+   "p": "dia.",
+   "i": 32.549,
+   "f": 32.886
+  },
+  {
+   "p": "Se",
+   "i": 34.005,
+   "f": 34.23
+  },
+  {
+   "p": "você",
+   "i": 34.23,
+   "f": 34.621
+  },
+  {
+   "p": "recebe,",
+   "i": 34.621,
+   "f": 35.179
+  },
+  {
+   "p": "escreve",
+   "i": 35.542,
+   "f": 36.025
+  },
+  {
+   "p": "amém.",
+   "i": 36.025,
+   "f": 36.363
+  },
+  {
+   "p": "E",
+   "i": 36.874,
+   "f": 37.056
+  },
+  {
+   "p": "manda",
+   "i": 37.056,
+   "f": 37.373
+  },
+  {
+   "p": "esse",
+   "i": 37.373,
+   "f": 37.69,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 37.69,
+   "f": 37.872
+  },
+  {
+   "p": "dia",
+   "i": 37.872,
+   "f": 38.054
+  },
+  {
+   "p": "pra",
+   "i": 38.054,
+   "f": 38.237
+  },
+  {
+   "p": "alguém",
+   "i": 38.237,
+   "f": 38.554
+  },
+  {
+   "p": "que",
+   "i": 38.554,
+   "f": 38.736,
+   "q": true
+  },
+  {
+   "p": "você",
+   "i": 38.736,
+   "f": 39.053
+  },
+  {
+   "p": "ama.",
+   "i": 39.053,
+   "f": 39.37
+  }
+ ],
+ "versiculo": {
+  "de": 8,
+  "ate": 48,
+  "referencia": "Salmos 100:4-5"
+ },
+ "fecho": {
+  "inicio": 39.99,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Entrai pelas portas dele com agradecimento, por seus pátios com canto de louvor; agradecei a ele, e bendizei o seu nome. Porque o SENHOR é bom, sua bondade dura para sempre; e a fidelidade dele continua de geração após geração.",
+   "referencia": "Salmos 100:4-5"
+  }
+ ],
+ "roteiro": "Já agradeceu por essa semana? O salmo diz: Entrai pelas portas dele com agradecimento, por seus pátios com canto de louvor; agradecei a ele, e bendizei o seu nome. Porque o Senhor é bom, sua bondade dura para sempre; e a fidelidade dele continua de geração após geração. Antes de pedir qualquer coisa hoje... agradece. Senhor, obrigado por mais um domingo. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que você ama.",
+ "gancho": {
+  "palavras": 5
+ }
+}

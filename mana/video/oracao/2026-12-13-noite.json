@@ -1,0 +1,447 @@
+{
+ "voz": "oracao/2026-12-13-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 35.99,
+ "clipes": [
+  "oracao/banco-noite/16839840.mp4",
+  "oracao/banco-noite/16998437.mp4",
+  "oracao/banco-noite/14813142.mp4",
+  "oracao/banco-noite/10489477.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/6718232.mp4",
+  "oracao/banco-noite/6598883.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.17,
+  11.03,
+  15.52,
+  18.75,
+  21.76,
+  26.77
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Domingo, 13 de dezembro",
+ "palavras": [
+  {
+   "p": "Amanhã",
+   "i": 0.0,
+   "f": 0.608
+  },
+  {
+   "p": "é",
+   "i": 0.608,
+   "f": 0.852
+  },
+  {
+   "p": "segunda...",
+   "i": 0.852,
+   "f": 1.46
+  },
+  {
+   "p": "e",
+   "i": 1.69,
+   "f": 2.11
+  },
+  {
+   "p": "você",
+   "i": 2.32,
+   "f": 2.602
+  },
+  {
+   "p": "já",
+   "i": 2.602,
+   "f": 2.764,
+   "q": true
+  },
+  {
+   "p": "está",
+   "i": 2.764,
+   "f": 3.046
+  },
+  {
+   "p": "com",
+   "i": 3.046,
+   "f": 3.208
+  },
+  {
+   "p": "medo",
+   "i": 3.208,
+   "f": 3.49,
+   "j": true
+  },
+  {
+   "p": "da",
+   "i": 3.8,
+   "f": 3.981
+  },
+  {
+   "p": "semana?",
+   "i": 3.981,
+   "f": 4.43
+  },
+  {
+   "p": "O",
+   "i": 5.32,
+   "f": 5.576
+  },
+  {
+   "p": "profeta",
+   "i": 5.576,
+   "f": 6.211
+  },
+  {
+   "p": "Jeremias",
+   "i": 6.211,
+   "f": 6.845,
+   "q": true
+  },
+  {
+   "p": "escreveu:",
+   "i": 6.845,
+   "f": 7.48
+  },
+  {
+   "p": "Porque",
+   "i": 7.86,
+   "f": 8.211
+  },
+  {
+   "p": "eu",
+   "i": 8.211,
+   "f": 8.412
+  },
+  {
+   "p": "sei",
+   "i": 8.412,
+   "f": 8.614
+  },
+  {
+   "p": "os",
+   "i": 8.614,
+   "f": 8.815
+  },
+  {
+   "p": "pensamentos",
+   "i": 8.815,
+   "f": 9.464
+  },
+  {
+   "p": "que",
+   "i": 9.464,
+   "f": 9.666
+  },
+  {
+   "p": "penso",
+   "i": 9.666,
+   "f": 10.016
+  },
+  {
+   "p": "quanto",
+   "i": 10.016,
+   "f": 10.367
+  },
+  {
+   "p": "a",
+   "i": 10.367,
+   "f": 10.569
+  },
+  {
+   "p": "vós,",
+   "i": 10.569,
+   "f": 10.77
+  },
+  {
+   "p": "diz",
+   "i": 11.16,
+   "f": 11.427
+  },
+  {
+   "p": "o",
+   "i": 11.427,
+   "f": 11.695
+  },
+  {
+   "p": "Senhor,",
+   "i": 11.695,
+   "f": 12.16,
+   "t": "SENHOR,"
+  },
+  {
+   "p": "pensamentos",
+   "i": 12.52,
+   "f": 13.322
+  },
+  {
+   "p": "de",
+   "i": 13.322,
+   "f": 13.571
+  },
+  {
+   "p": "paz,",
+   "i": 13.571,
+   "f": 13.82
+  },
+  {
+   "p": "e",
+   "i": 14.23,
+   "f": 14.39
+  },
+  {
+   "p": "não",
+   "i": 14.39,
+   "f": 14.55
+  },
+  {
+   "p": "de",
+   "i": 14.55,
+   "f": 14.71
+  },
+  {
+   "p": "mal,",
+   "i": 14.71,
+   "f": 14.87
+  },
+  {
+   "p": "para",
+   "i": 15.66,
+   "f": 15.97
+  },
+  {
+   "p": "vos",
+   "i": 15.97,
+   "f": 16.149
+  },
+  {
+   "p": "dar",
+   "i": 16.149,
+   "f": 16.327
+  },
+  {
+   "p": "um",
+   "i": 16.327,
+   "f": 16.505
+  },
+  {
+   "p": "futuro",
+   "i": 16.505,
+   "f": 16.947
+  },
+  {
+   "p": "com",
+   "i": 16.947,
+   "f": 17.126
+  },
+  {
+   "p": "esperança.",
+   "i": 17.126,
+   "f": 17.7
+  },
+  {
+   "p": "A",
+   "i": 18.89,
+   "f": 19.048
+  },
+  {
+   "p": "semana",
+   "i": 19.048,
+   "f": 19.44
+  },
+  {
+   "p": "que",
+   "i": 19.44,
+   "f": 19.598
+  },
+  {
+   "p": "vem",
+   "i": 19.598,
+   "f": 19.756,
+   "j": true
+  },
+  {
+   "p": "já",
+   "i": 19.756,
+   "f": 19.914
+  },
+  {
+   "p": "está",
+   "i": 19.914,
+   "f": 20.189
+  },
+  {
+   "p": "nas",
+   "i": 20.189,
+   "f": 20.347,
+   "q": true
+  },
+  {
+   "p": "mãos",
+   "i": 20.347,
+   "f": 20.505
+  },
+  {
+   "p": "dele.",
+   "i": 20.505,
+   "f": 20.78
+  },
+  {
+   "p": "Senhor,",
+   "i": 21.9,
+   "f": 22.32
+  },
+  {
+   "p": "eu",
+   "i": 22.79,
+   "f": 22.959
+  },
+  {
+   "p": "entrego",
+   "i": 22.959,
+   "f": 23.378
+  },
+  {
+   "p": "essa",
+   "i": 23.378,
+   "f": 23.673,
+   "q": true
+  },
+  {
+   "p": "semana",
+   "i": 23.673,
+   "f": 24.092
+  },
+  {
+   "p": "pra",
+   "i": 24.092,
+   "f": 24.261
+  },
+  {
+   "p": "ti.",
+   "i": 24.261,
+   "f": 24.43,
+   "j": true
+  },
+  {
+   "p": "Boa",
+   "i": 25.51,
+   "f": 25.729
+  },
+  {
+   "p": "noite.",
+   "i": 25.729,
+   "f": 26.11
+  },
+  {
+   "p": "Se",
+   "i": 26.91,
+   "f": 27.092
+  },
+  {
+   "p": "você",
+   "i": 27.092,
+   "f": 27.409
+  },
+  {
+   "p": "recebe,",
+   "i": 27.409,
+   "f": 27.86
+  },
+  {
+   "p": "escreve",
+   "i": 28.21,
+   "f": 28.621
+  },
+  {
+   "p": "amém.",
+   "i": 28.621,
+   "f": 28.91
+  },
+  {
+   "p": "E",
+   "i": 29.57,
+   "f": 29.728
+  },
+  {
+   "p": "manda",
+   "i": 29.728,
+   "f": 30.003
+  },
+  {
+   "p": "pra",
+   "i": 30.003,
+   "f": 30.161,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 30.161,
+   "f": 30.436
+  },
+  {
+   "p": "que",
+   "i": 30.436,
+   "f": 30.594,
+   "q": true
+  },
+  {
+   "p": "está",
+   "i": 30.594,
+   "f": 30.87
+  },
+  {
+   "p": "ansioso",
+   "i": 30.87,
+   "f": 31.262
+  },
+  {
+   "p": "com",
+   "i": 31.262,
+   "f": 31.42
+  },
+  {
+   "p": "a",
+   "i": 31.42,
+   "f": 31.578
+  },
+  {
+   "p": "segunda.",
+   "i": 31.578,
+   "f": 31.97
+  }
+ ],
+ "versiculo": {
+  "de": 15,
+  "ate": 42,
+  "referencia": "Jeremias 29:11"
+ },
+ "fecho": {
+  "inicio": 32.59,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Porque eu sei os pensamentos que penso quanto a vós, diz o SENHOR, pensamentos de paz, e não de mal, para vos dar um futuro com esperança.",
+   "referencia": "Jeremias 29:11"
+  }
+ ],
+ "roteiro": "Amanhã é segunda... e você já está com medo da semana? O profeta Jeremias escreveu: Porque eu sei os pensamentos que penso quanto a vós, diz o Senhor, pensamentos de paz, e não de mal, para vos dar um futuro com esperança. A semana que vem já está nas mãos dele. Senhor, eu entrego essa semana pra ti. Boa noite. Se você recebe, escreve amém. E manda pra alguém que está ansioso com a segunda.",
+ "gancho": {
+  "palavras": 11
+ }
+}
