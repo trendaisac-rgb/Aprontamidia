@@ -1,0 +1,422 @@
+{
+ "voz": "oracao/2026-12-16-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 42.6,
+ "clipes": [
+  "oracao/banco-manha/5974539.mp4",
+  "oracao/banco-manha/16817667.mp4",
+  "oracao/banco-manha/14227807.mp4",
+  "oracao/banco-manha/15499818.mp4",
+  "oracao/banco-manha/6646056.mp4",
+  "oracao/banco-manha/12008400.mp4",
+  "oracao/banco-manha/7218286.mp4",
+  "oracao/banco-manha/8297921.mp4"
+ ],
+ "trocas": [
+  0.0,
+  6.6,
+  11.86,
+  14.67,
+  17.78,
+  21.25,
+  26.59,
+  31.78
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Quarta-feira, 16 de dezembro",
+ "palavras": [
+  {
+   "p": "Meio",
+   "i": 0.0,
+   "f": 0.283
+  },
+  {
+   "p": "da",
+   "i": 0.283,
+   "f": 0.567
+  },
+  {
+   "p": "semana...",
+   "i": 0.567,
+   "f": 1.27
+  },
+  {
+   "p": "e",
+   "i": 1.93,
+   "f": 2.103
+  },
+  {
+   "p": "a",
+   "i": 2.103,
+   "f": 2.276
+  },
+  {
+   "p": "força",
+   "i": 2.276,
+   "f": 2.577
+  },
+  {
+   "p": "já",
+   "i": 2.577,
+   "f": 2.751
+  },
+  {
+   "p": "acabou?",
+   "i": 2.751,
+   "f": 3.18
+  },
+  {
+   "p": "O",
+   "i": 4.24,
+   "f": 4.428
+  },
+  {
+   "p": "profeta",
+   "i": 4.428,
+   "f": 4.895
+  },
+  {
+   "p": "Isaías",
+   "i": 4.895,
+   "f": 5.223,
+   "q": true
+  },
+  {
+   "p": "escreveu:",
+   "i": 5.223,
+   "f": 5.69
+  },
+  {
+   "p": "Mas",
+   "i": 6.75,
+   "f": 7.081
+  },
+  {
+   "p": "os",
+   "i": 7.081,
+   "f": 7.413
+  },
+  {
+   "p": "que",
+   "i": 7.413,
+   "f": 7.744
+  },
+  {
+   "p": "confiam",
+   "i": 7.744,
+   "f": 8.321
+  },
+  {
+   "p": "no",
+   "i": 8.321,
+   "f": 8.653
+  },
+  {
+   "p": "Senhor",
+   "i": 8.653,
+   "f": 9.23,
+   "t": "SENHOR"
+  },
+  {
+   "p": "renovarão",
+   "i": 9.54,
+   "f": 10.642
+  },
+  {
+   "p": "as",
+   "i": 10.642,
+   "f": 10.984
+  },
+  {
+   "p": "forças,",
+   "i": 10.984,
+   "f": 11.58
+  },
+  {
+   "p": "subirão",
+   "i": 12.01,
+   "f": 12.663
+  },
+  {
+   "p": "com",
+   "i": 12.663,
+   "f": 12.926
+  },
+  {
+   "p": "asas",
+   "i": 12.926,
+   "f": 13.384
+  },
+  {
+   "p": "como",
+   "i": 13.384,
+   "f": 13.842
+  },
+  {
+   "p": "águias;",
+   "i": 13.842,
+   "f": 14.3
+  },
+  {
+   "p": "correrão,",
+   "i": 14.82,
+   "f": 15.53
+  },
+  {
+   "p": "e",
+   "i": 15.96,
+   "f": 16.175
+  },
+  {
+   "p": "não",
+   "i": 16.175,
+   "f": 16.391
+  },
+  {
+   "p": "se",
+   "i": 16.391,
+   "f": 16.606
+  },
+  {
+   "p": "cansarão;",
+   "i": 16.606,
+   "f": 17.14
+  },
+  {
+   "p": "caminharão,",
+   "i": 17.93,
+   "f": 18.77
+  },
+  {
+   "p": "e",
+   "i": 19.33,
+   "f": 19.516
+  },
+  {
+   "p": "não",
+   "i": 19.516,
+   "f": 19.703
+  },
+  {
+   "p": "se",
+   "i": 19.703,
+   "f": 19.889
+  },
+  {
+   "p": "fatigarão.",
+   "i": 19.889,
+   "f": 20.49
+  },
+  {
+   "p": "Essa",
+   "i": 21.4,
+   "f": 21.87
+  },
+  {
+   "p": "força",
+   "i": 21.87,
+   "f": 22.34
+  },
+  {
+   "p": "não",
+   "i": 22.59,
+   "f": 22.921,
+   "q": true
+  },
+  {
+   "p": "vem",
+   "i": 22.921,
+   "f": 23.252
+  },
+  {
+   "p": "de",
+   "i": 23.252,
+   "f": 23.583,
+   "q": true
+  },
+  {
+   "p": "dormir",
+   "i": 23.583,
+   "f": 24.159
+  },
+  {
+   "p": "mais.",
+   "i": 24.159,
+   "f": 24.49
+  },
+  {
+   "p": "Vem",
+   "i": 24.91,
+   "f": 25.148
+  },
+  {
+   "p": "de",
+   "i": 25.148,
+   "f": 25.386
+  },
+  {
+   "p": "confiar.",
+   "i": 25.386,
+   "f": 25.8
+  },
+  {
+   "p": "Senhor,",
+   "i": 26.74,
+   "f": 27.208
+  },
+  {
+   "p": "renova",
+   "i": 27.208,
+   "f": 27.876
+  },
+  {
+   "p": "as",
+   "i": 27.876,
+   "f": 28.145
+  },
+  {
+   "p": "minhas",
+   "i": 28.145,
+   "f": 28.613
+  },
+  {
+   "p": "forças",
+   "i": 28.613,
+   "f": 29.082
+  },
+  {
+   "p": "hoje.",
+   "i": 29.082,
+   "f": 29.55
+  },
+  {
+   "p": "Bom",
+   "i": 30.31,
+   "f": 30.665
+  },
+  {
+   "p": "dia.",
+   "i": 30.665,
+   "f": 31.02
+  },
+  {
+   "p": "Se",
+   "i": 31.93,
+   "f": 32.114
+  },
+  {
+   "p": "você",
+   "i": 32.114,
+   "f": 32.434
+  },
+  {
+   "p": "recebe,",
+   "i": 32.434,
+   "f": 32.89
+  },
+  {
+   "p": "escreve",
+   "i": 33.18,
+   "f": 33.81
+  },
+  {
+   "p": "amém.",
+   "i": 34.21,
+   "f": 34.56
+  },
+  {
+   "p": "E",
+   "i": 35.29,
+   "f": 35.503
+  },
+  {
+   "p": "manda",
+   "i": 35.503,
+   "f": 35.874
+  },
+  {
+   "p": "esse",
+   "i": 35.874,
+   "f": 36.245,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 36.245,
+   "f": 36.458
+  },
+  {
+   "p": "dia",
+   "i": 36.458,
+   "f": 36.671
+  },
+  {
+   "p": "pra",
+   "i": 36.671,
+   "f": 36.884
+  },
+  {
+   "p": "alguém",
+   "i": 36.884,
+   "f": 37.255
+  },
+  {
+   "p": "que",
+   "i": 37.255,
+   "f": 37.468,
+   "q": true
+  },
+  {
+   "p": "está",
+   "i": 37.468,
+   "f": 37.838
+  },
+  {
+   "p": "no",
+   "i": 37.838,
+   "f": 38.051,
+   "q": true
+  },
+  {
+   "p": "limite.",
+   "i": 38.051,
+   "f": 38.58
+  }
+ ],
+ "versiculo": {
+  "de": 12,
+  "ate": 36,
+  "referencia": "Isaías 40:31"
+ },
+ "fecho": {
+  "inicio": 39.2,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Mas os que confiam no SENHOR renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão.",
+   "referencia": "Isaías 40:31"
+  }
+ ],
+ "roteiro": "Meio da semana... e a força já acabou? O profeta Isaías escreveu: Mas os que confiam no Senhor renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão. Essa força não vem de dormir mais. Vem de confiar. Senhor, renova as minhas forças hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que está no limite.",
+ "gancho": {
+  "palavras": 8
+ }
+}

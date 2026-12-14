@@ -1,0 +1,360 @@
+{
+ "voz": "oracao/2026-12-15-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 32.44,
+ "clipes": [
+  "oracao/banco-manha/6381035.mp4",
+  "oracao/banco-manha/15365448.mp4",
+  "oracao/banco-manha/16676616.mp4",
+  "oracao/banco-manha/14703275.mp4",
+  "oracao/banco-manha/12098241.mp4",
+  "oracao/banco-manha/6860999.mp4",
+  "oracao/banco-manha/6503215.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.88,
+  8.58,
+  11.85,
+  14.6,
+  18.54,
+  22.78
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Terça-feira, 15 de dezembro",
+ "palavras": [
+  {
+   "p": "Acordou",
+   "i": 0.0,
+   "f": 0.646
+  },
+  {
+   "p": "preocupado",
+   "i": 0.646,
+   "f": 1.485
+  },
+  {
+   "p": "com",
+   "i": 1.485,
+   "f": 1.746
+  },
+  {
+   "p": "o",
+   "i": 1.746,
+   "f": 2.006
+  },
+  {
+   "p": "que",
+   "i": 2.006,
+   "f": 2.267
+  },
+  {
+   "p": "falta?",
+   "i": 2.267,
+   "f": 2.72
+  },
+  {
+   "p": "Davi",
+   "i": 3.44,
+   "f": 3.959
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.959,
+   "f": 4.7
+  },
+  {
+   "p": "O",
+   "i": 5.03,
+   "f": 5.306
+  },
+  {
+   "p": "Senhor",
+   "i": 5.306,
+   "f": 5.787,
+   "t": "SENHOR"
+  },
+  {
+   "p": "é",
+   "i": 5.787,
+   "f": 6.063
+  },
+  {
+   "p": "meu",
+   "i": 6.063,
+   "f": 6.339
+  },
+  {
+   "p": "pastor,",
+   "i": 6.339,
+   "f": 6.82
+  },
+  {
+   "p": "nada",
+   "i": 7.03,
+   "f": 7.47
+  },
+  {
+   "p": "me",
+   "i": 7.47,
+   "f": 7.723
+  },
+  {
+   "p": "faltará.",
+   "i": 7.723,
+   "f": 8.35
+  },
+  {
+   "p": "Ele",
+   "i": 8.73,
+   "f": 9.248
+  },
+  {
+   "p": "me",
+   "i": 9.248,
+   "f": 9.545
+  },
+  {
+   "p": "faz",
+   "i": 9.545,
+   "f": 9.843
+  },
+  {
+   "p": "deitar",
+   "i": 9.843,
+   "f": 10.361
+  },
+  {
+   "p": "em",
+   "i": 10.361,
+   "f": 10.658
+  },
+  {
+   "p": "pastos",
+   "i": 10.658,
+   "f": 11.176
+  },
+  {
+   "p": "verdes,",
+   "i": 11.176,
+   "f": 11.694
+  },
+  {
+   "p": "e",
+   "i": 11.694,
+   "f": 11.991
+  },
+  {
+   "p": "me",
+   "i": 11.991,
+   "f": 12.289
+  },
+  {
+   "p": "leva",
+   "i": 12.289,
+   "f": 12.807
+  },
+  {
+   "p": "a",
+   "i": 12.807,
+   "f": 13.104
+  },
+  {
+   "p": "águas",
+   "i": 13.104,
+   "f": 13.622
+  },
+  {
+   "p": "quietas.",
+   "i": 13.622,
+   "f": 14.14
+  },
+  {
+   "p": "Quem",
+   "i": 14.75,
+   "f": 15.02
+  },
+  {
+   "p": "tem",
+   "i": 15.02,
+   "f": 15.29
+  },
+  {
+   "p": "pastor",
+   "i": 15.29,
+   "f": 15.76
+  },
+  {
+   "p": "não",
+   "i": 16.04,
+   "f": 16.208
+  },
+  {
+   "p": "precisa",
+   "i": 16.208,
+   "f": 16.623
+  },
+  {
+   "p": "carregar",
+   "i": 16.623,
+   "f": 17.039
+  },
+  {
+   "p": "o",
+   "i": 17.039,
+   "f": 17.207
+  },
+  {
+   "p": "dia",
+   "i": 17.207,
+   "f": 17.374
+  },
+  {
+   "p": "sozinho.",
+   "i": 17.374,
+   "f": 17.79
+  },
+  {
+   "p": "Senhor,",
+   "i": 18.69,
+   "f": 19.28
+  },
+  {
+   "p": "me",
+   "i": 19.61,
+   "f": 19.853
+  },
+  {
+   "p": "guia",
+   "i": 19.853,
+   "f": 20.097
+  },
+  {
+   "p": "hoje.",
+   "i": 20.097,
+   "f": 20.52
+  },
+  {
+   "p": "Bom",
+   "i": 21.48,
+   "f": 21.78
+  },
+  {
+   "p": "dia.",
+   "i": 21.78,
+   "f": 22.08
+  },
+  {
+   "p": "Se",
+   "i": 22.93,
+   "f": 23.126
+  },
+  {
+   "p": "você",
+   "i": 23.126,
+   "f": 23.467
+  },
+  {
+   "p": "recebe,",
+   "i": 23.467,
+   "f": 23.954
+  },
+  {
+   "p": "escreve",
+   "i": 23.954,
+   "f": 24.44
+  },
+  {
+   "p": "amém.",
+   "i": 24.67,
+   "f": 25.13
+  },
+  {
+   "p": "E",
+   "i": 25.5,
+   "f": 25.692
+  },
+  {
+   "p": "manda",
+   "i": 25.692,
+   "f": 26.027
+  },
+  {
+   "p": "esse",
+   "i": 26.027,
+   "f": 26.362,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 26.362,
+   "f": 26.554
+  },
+  {
+   "p": "dia",
+   "i": 26.554,
+   "f": 26.746
+  },
+  {
+   "p": "pra",
+   "i": 26.746,
+   "f": 26.939
+  },
+  {
+   "p": "alguém",
+   "i": 26.939,
+   "f": 27.273
+  },
+  {
+   "p": "que",
+   "i": 27.273,
+   "f": 27.466,
+   "q": true
+  },
+  {
+   "p": "anda",
+   "i": 27.466,
+   "f": 27.8
+  },
+  {
+   "p": "preocupado.",
+   "i": 27.8,
+   "f": 28.42
+  }
+ ],
+ "versiculo": {
+  "de": 8,
+  "ate": 29,
+  "referencia": "Salmos 23:1-2"
+ },
+ "fecho": {
+  "inicio": 29.04,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "O SENHOR é meu pastor, nada me faltará. Ele me faz deitar em pastos verdes, e me leva a águas quietas.",
+   "referencia": "Salmos 23:1-2"
+  }
+ ],
+ "roteiro": "Acordou preocupado com o que falta? Davi escreveu: O Senhor é meu pastor, nada me faltará. Ele me faz deitar em pastos verdes, e me leva a águas quietas. Quem tem pastor não precisa carregar o dia sozinho. Senhor, me guia hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que anda preocupado.",
+ "gancho": {
+  "palavras": 6
+ }
+}

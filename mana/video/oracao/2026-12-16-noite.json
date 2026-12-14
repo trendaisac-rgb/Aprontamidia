@@ -1,0 +1,384 @@
+{
+ "voz": "oracao/2026-12-16-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 36.78,
+ "clipes": [
+  "oracao/banco-noite/6173759.mp4",
+  "oracao/banco-noite/12456660.mp4",
+  "oracao/banco-noite/12335094.mp4",
+  "oracao/banco-noite/19675280.mp4",
+  "oracao/banco-noite/15859889.mp4",
+  "oracao/banco-noite/20393311.mp4",
+  "oracao/banco-noite/6598883.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.23,
+  8.72,
+  12.9,
+  17.14,
+  20.94,
+  27.29
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Quarta-feira, 16 de dezembro",
+ "palavras": [
+  {
+   "p": "Hoje",
+   "i": 0.0,
+   "f": 0.418
+  },
+  {
+   "p": "nada",
+   "i": 0.418,
+   "f": 0.836
+  },
+  {
+   "p": "saiu",
+   "i": 0.836,
+   "f": 1.076
+  },
+  {
+   "p": "como",
+   "i": 1.076,
+   "f": 1.494
+  },
+  {
+   "p": "você",
+   "i": 1.494,
+   "f": 1.912
+  },
+  {
+   "p": "queria?",
+   "i": 1.912,
+   "f": 2.33
+  },
+  {
+   "p": "Paulo",
+   "i": 3.91,
+   "f": 4.298
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.298,
+   "f": 4.85
+  },
+  {
+   "p": "E",
+   "i": 5.38,
+   "f": 5.61
+  },
+  {
+   "p": "sabemos",
+   "i": 5.61,
+   "f": 6.18
+  },
+  {
+   "p": "que",
+   "i": 6.18,
+   "f": 6.41
+  },
+  {
+   "p": "todas",
+   "i": 6.64,
+   "f": 7.142
+  },
+  {
+   "p": "as",
+   "i": 7.142,
+   "f": 7.431
+  },
+  {
+   "p": "coisas",
+   "i": 7.431,
+   "f": 7.933
+  },
+  {
+   "p": "juntamente",
+   "i": 7.933,
+   "f": 8.862
+  },
+  {
+   "p": "contribuem",
+   "i": 8.862,
+   "f": 9.578
+  },
+  {
+   "p": "para",
+   "i": 9.578,
+   "f": 10.08
+  },
+  {
+   "p": "o",
+   "i": 10.08,
+   "f": 10.368
+  },
+  {
+   "p": "bem",
+   "i": 10.368,
+   "f": 10.657
+  },
+  {
+   "p": "daqueles",
+   "i": 10.657,
+   "f": 11.373,
+   "q": true
+  },
+  {
+   "p": "que",
+   "i": 11.373,
+   "f": 11.661
+  },
+  {
+   "p": "amam",
+   "i": 11.661,
+   "f": 12.163
+  },
+  {
+   "p": "a",
+   "i": 12.163,
+   "f": 12.452
+  },
+  {
+   "p": "Deus,",
+   "i": 12.452,
+   "f": 12.74
+  },
+  {
+   "p": "dos",
+   "i": 13.04,
+   "f": 13.261,
+   "q": true
+  },
+  {
+   "p": "que",
+   "i": 13.261,
+   "f": 13.483
+  },
+  {
+   "p": "são",
+   "i": 13.483,
+   "f": 13.704
+  },
+  {
+   "p": "chamados",
+   "i": 13.704,
+   "f": 14.254
+  },
+  {
+   "p": "segundo",
+   "i": 14.254,
+   "f": 14.803
+  },
+  {
+   "p": "o",
+   "i": 14.803,
+   "f": 15.025
+  },
+  {
+   "p": "seu",
+   "i": 15.025,
+   "f": 15.246
+  },
+  {
+   "p": "propósito.",
+   "i": 15.246,
+   "f": 15.96
+  },
+  {
+   "p": "Até",
+   "i": 17.29,
+   "f": 17.631
+  },
+  {
+   "p": "o",
+   "i": 17.631,
+   "f": 17.826
+  },
+  {
+   "p": "dia",
+   "i": 17.826,
+   "f": 18.022
+  },
+  {
+   "p": "de",
+   "i": 18.022,
+   "f": 18.218
+  },
+  {
+   "p": "hoje",
+   "i": 18.218,
+   "f": 18.558
+  },
+  {
+   "p": "entra",
+   "i": 18.558,
+   "f": 18.899
+  },
+  {
+   "p": "nessa",
+   "i": 18.899,
+   "f": 19.239
+  },
+  {
+   "p": "conta.",
+   "i": 19.239,
+   "f": 19.58
+  },
+  {
+   "p": "Senhor,",
+   "i": 21.09,
+   "f": 21.67
+  },
+  {
+   "p": "eu",
+   "i": 22.16,
+   "f": 22.404
+  },
+  {
+   "p": "confio",
+   "i": 22.404,
+   "f": 22.828
+  },
+  {
+   "p": "no",
+   "i": 22.828,
+   "f": 23.072,
+   "q": true
+  },
+  {
+   "p": "que",
+   "i": 23.072,
+   "f": 23.316
+  },
+  {
+   "p": "tu",
+   "i": 23.316,
+   "f": 23.56
+  },
+  {
+   "p": "estás",
+   "i": 23.56,
+   "f": 23.985,
+   "q": true
+  },
+  {
+   "p": "fazendo.",
+   "i": 23.985,
+   "f": 24.59
+  },
+  {
+   "p": "Boa",
+   "i": 25.85,
+   "f": 26.087
+  },
+  {
+   "p": "noite.",
+   "i": 26.087,
+   "f": 26.5
+  },
+  {
+   "p": "Se",
+   "i": 27.44,
+   "f": 27.618
+  },
+  {
+   "p": "você",
+   "i": 27.618,
+   "f": 27.928
+  },
+  {
+   "p": "recebe,",
+   "i": 27.928,
+   "f": 28.37
+  },
+  {
+   "p": "escreve",
+   "i": 28.88,
+   "f": 29.509
+  },
+  {
+   "p": "amém.",
+   "i": 29.509,
+   "f": 29.95
+  },
+  {
+   "p": "E",
+   "i": 30.71,
+   "f": 30.875
+  },
+  {
+   "p": "manda",
+   "i": 30.875,
+   "f": 31.161
+  },
+  {
+   "p": "pra",
+   "i": 31.161,
+   "f": 31.326,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 31.326,
+   "f": 31.613
+  },
+  {
+   "p": "que",
+   "i": 31.613,
+   "f": 31.778,
+   "q": true
+  },
+  {
+   "p": "precisa",
+   "i": 31.778,
+   "f": 32.186
+  },
+  {
+   "p": "lembrar",
+   "i": 32.186,
+   "f": 32.473,
+   "q": true
+  },
+  {
+   "p": "disso.",
+   "i": 32.473,
+   "f": 32.76
+  }
+ ],
+ "versiculo": {
+  "de": 8,
+  "ate": 32,
+  "referencia": "Romanos 8:28"
+ },
+ "fecho": {
+  "inicio": 33.38,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "E sabemos que todas as coisas juntamente contribuem para o bem daqueles que amam a Deus, dos que são chamados segundo o seu propósito.",
+   "referencia": "Romanos 8:28"
+  }
+ ],
+ "roteiro": "Hoje nada saiu como você queria? Paulo escreveu: E sabemos que todas as coisas juntamente contribuem para o bem daqueles que amam a Deus, dos que são chamados segundo o seu propósito. Até o dia de hoje entra nessa conta. Senhor, eu confio no que tu estás fazendo. Boa noite. Se você recebe, escreve amém. E manda pra alguém que precisa lembrar disso.",
+ "gancho": {
+  "palavras": 6
+ }
+}

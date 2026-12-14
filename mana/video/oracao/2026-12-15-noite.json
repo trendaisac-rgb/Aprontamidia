@@ -1,0 +1,391 @@
+{
+ "voz": "oracao/2026-12-15-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 36.95,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/14813142.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/17119564.mp4",
+  "oracao/banco-noite/6718232.mp4",
+  "oracao/banco-noite/15634329.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.85,
+  11.64,
+  16.17,
+  20.97,
+  25.78
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Terça-feira, 15 de dezembro",
+ "palavras": [
+  {
+   "p": "Sua",
+   "i": 0.0,
+   "f": 0.219
+  },
+  {
+   "p": "cabeça",
+   "i": 0.219,
+   "f": 0.762
+  },
+  {
+   "p": "não",
+   "i": 0.762,
+   "f": 0.981
+  },
+  {
+   "p": "desliga",
+   "i": 0.981,
+   "f": 1.524
+  },
+  {
+   "p": "nem",
+   "i": 1.524,
+   "f": 1.742
+  },
+  {
+   "p": "na",
+   "i": 1.742,
+   "f": 1.961
+  },
+  {
+   "p": "hora",
+   "i": 1.961,
+   "f": 2.342
+  },
+  {
+   "p": "de",
+   "i": 2.342,
+   "f": 2.561
+  },
+  {
+   "p": "dormir?",
+   "i": 2.561,
+   "f": 2.942
+  },
+  {
+   "p": "O",
+   "i": 4.328,
+   "f": 4.62
+  },
+  {
+   "p": "salmo",
+   "i": 4.62,
+   "f": 5.129
+  },
+  {
+   "p": "diz:",
+   "i": 5.129,
+   "f": 5.422
+  },
+  {
+   "p": "Entrega",
+   "i": 6.001,
+   "f": 6.693
+  },
+  {
+   "p": "tuas",
+   "i": 6.693,
+   "f": 6.972
+  },
+  {
+   "p": "preocupações",
+   "i": 6.972,
+   "f": 7.871
+  },
+  {
+   "p": "ao",
+   "i": 7.871,
+   "f": 8.15
+  },
+  {
+   "p": "Senhor,",
+   "i": 8.15,
+   "f": 8.635,
+   "t": "SENHOR,"
+  },
+  {
+   "p": "e",
+   "i": 9.258,
+   "f": 9.476
+  },
+  {
+   "p": "ele",
+   "i": 9.476,
+   "f": 9.856
+  },
+  {
+   "p": "te",
+   "i": 9.856,
+   "f": 10.074
+  },
+  {
+   "p": "sustentará;",
+   "i": 10.074,
+   "f": 10.776
+  },
+  {
+   "p": "ele",
+   "i": 11.786,
+   "f": 12.153
+  },
+  {
+   "p": "não",
+   "i": 12.153,
+   "f": 12.365
+  },
+  {
+   "p": "permitirá",
+   "i": 12.365,
+   "f": 13.045
+  },
+  {
+   "p": "que",
+   "i": 13.045,
+   "f": 13.256
+  },
+  {
+   "p": "o",
+   "i": 13.256,
+   "f": 13.467
+  },
+  {
+   "p": "justo",
+   "i": 13.467,
+   "f": 13.835
+  },
+  {
+   "p": "fique",
+   "i": 13.835,
+   "f": 14.202
+  },
+  {
+   "p": "caído",
+   "i": 14.202,
+   "f": 14.57
+  },
+  {
+   "p": "para",
+   "i": 14.57,
+   "f": 14.937
+  },
+  {
+   "p": "sempre.",
+   "i": 14.937,
+   "f": 15.305
+  },
+  {
+   "p": "O",
+   "i": 16.319,
+   "f": 16.506
+  },
+  {
+   "p": "que",
+   "i": 16.506,
+   "f": 16.694
+  },
+  {
+   "p": "tira",
+   "i": 16.694,
+   "f": 17.02
+  },
+  {
+   "p": "o",
+   "i": 17.02,
+   "f": 17.207
+  },
+  {
+   "p": "seu",
+   "i": 17.207,
+   "f": 17.394
+  },
+  {
+   "p": "sono",
+   "i": 17.394,
+   "f": 17.72
+  },
+  {
+   "p": "hoje...",
+   "i": 17.72,
+   "f": 18.046,
+   "j": true
+  },
+  {
+   "p": "ele",
+   "i": 18.48,
+   "f": 18.867
+  },
+  {
+   "p": "consegue",
+   "i": 18.867,
+   "f": 19.418
+  },
+  {
+   "p": "carregar.",
+   "i": 19.418,
+   "f": 19.97
+  },
+  {
+   "p": "Senhor,",
+   "i": 21.125,
+   "f": 21.671
+  },
+  {
+   "p": "eu",
+   "i": 22.34,
+   "f": 22.569
+  },
+  {
+   "p": "deixo",
+   "i": 22.569,
+   "f": 22.968
+  },
+  {
+   "p": "as",
+   "i": 22.968,
+   "f": 23.196,
+   "q": true
+  },
+  {
+   "p": "minhas",
+   "i": 23.196,
+   "f": 23.595
+  },
+  {
+   "p": "preocupações",
+   "i": 23.595,
+   "f": 24.332,
+   "q": true
+  },
+  {
+   "p": "contigo.",
+   "i": 24.332,
+   "f": 24.9
+  },
+  {
+   "p": "Boa",
+   "i": 25.928,
+   "f": 26.175
+  },
+  {
+   "p": "noite.",
+   "i": 26.175,
+   "f": 26.606
+  },
+  {
+   "p": "Se",
+   "i": 27.682,
+   "f": 27.871
+  },
+  {
+   "p": "você",
+   "i": 27.871,
+   "f": 28.2
+  },
+  {
+   "p": "recebe,",
+   "i": 28.2,
+   "f": 28.67
+  },
+  {
+   "p": "escreve",
+   "i": 28.922,
+   "f": 29.466
+  },
+  {
+   "p": "amém.",
+   "i": 29.466,
+   "f": 29.848
+  },
+  {
+   "p": "E",
+   "i": 30.442,
+   "f": 30.624
+  },
+  {
+   "p": "manda",
+   "i": 30.624,
+   "f": 30.94
+  },
+  {
+   "p": "pra",
+   "i": 30.94,
+   "f": 31.121,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 31.121,
+   "f": 31.437
+  },
+  {
+   "p": "que",
+   "i": 31.437,
+   "f": 31.619,
+   "q": true
+  },
+  {
+   "p": "vive",
+   "i": 31.619,
+   "f": 31.935
+  },
+  {
+   "p": "com",
+   "i": 31.935,
+   "f": 32.116
+  },
+  {
+   "p": "a",
+   "i": 32.116,
+   "f": 32.298,
+   "q": true
+  },
+  {
+   "p": "cabeça",
+   "i": 32.298,
+   "f": 32.748
+  },
+  {
+   "p": "cheia.",
+   "i": 32.748,
+   "f": 32.93
+  }
+ ],
+ "versiculo": {
+  "de": 12,
+  "ate": 31,
+  "referencia": "Salmos 55:22"
+ },
+ "fecho": {
+  "inicio": 33.55,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Entrega tuas preocupações ao SENHOR, e ele te sustentará; ele não permitirá que o justo fique caído para sempre.",
+   "referencia": "Salmos 55:22"
+  }
+ ],
+ "roteiro": "Sua cabeça não desliga nem na hora de dormir? O salmo diz: Entrega tuas preocupações ao Senhor, e ele te sustentará; ele não permitirá que o justo fique caído para sempre. O que tira o seu sono hoje... ele consegue carregar. Senhor, eu deixo as minhas preocupações contigo. Boa noite. Se você recebe, escreve amém. E manda pra alguém que vive com a cabeça cheia.",
+ "gancho": {
+  "palavras": 9
+ }
+}
