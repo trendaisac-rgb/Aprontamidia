@@ -27,3 +27,9 @@ Clipes do banco que faltavam na lista (vistos em 12/12/2026): manha/12863074 é 
 Clipes da noite com armadilha (vistos em 14/12/2026): noite/6227239 começa como vela calma e vira labareda depois de 3,5 s, não usar. noite/7593903 mostra a mulher dormindo só até 4,5 s, depois ela acorda e pega o despertador, então não serve pra trecho longo nem pro final. noite/6718232 fica na mulher dormindo até uns 6 s e depois a câmera sai dela. noite/20393311 são velas numa janela com luz de dia lá fora.
 
 Versículo com imperativo antigo (14/12/2026): em "Ficai quietos, e sabei que eu sou Deus" (Salmos 46:10) os dois modelos ouviram "ficar" e "saber" em três tomadas seguidas. A medida no áudio apontava pro ditongo, mas curto demais pra cravar. Troquei o versículo. Quando a forma em "ai" ou "ei" vier colada em consoante, preferir outro versículo.
+
+Quadro solto antes do render (16/12/2026): dá pra tirar um quadro só, em uns 25 s, com `npx remotion still src/index.ts Oracao saida.png --props=oracao/<p>.json --frame=<segundo x 30> --browser-executable=$REMOTION_BROWSER --log=error`. Serve pra conferir legenda com 15 letras ou mais antes de gastar 5 minutos de render. No AI Studio o áudio agora sai em 1 ou 2 segundos e começa a tocar sozinho no Mac... pausar logo pelo botão com aria-label "Pause".
+
+Futuro em "rei" (16/12/2026): "apresentarei" e "ficarei" (Salmos 5:3) dão pra conferir, porque a sílaba "rei" é inteira e tônica. No áudio aparece uma vogal [e] de uns 150 ms depois do [r], mais forte que a anterior. É diferente de "Ficai" e "sabei", onde a diferença pro infinitivo é só o ditongo.
+
+Correção de clipe (16/12/2026): manha/12157798 não é café na janela. É o sol nascendo sobre um campo com neblina. O café na janela é só o manha/14280154 (7,5 s). manha/13265115 é uma cortina com a luz laranja do amanhecer (7,3 s), manha/6860448 são mãos sobre uma Bíblia aberta na cama e manha/12212769 é capim com orvalho contra o sol.

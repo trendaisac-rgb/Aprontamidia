@@ -1,0 +1,370 @@
+{
+ "voz": "oracao/2026-12-17-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 35.41,
+ "clipes": [
+  "oracao/banco-manha/7597968.mp4",
+  "oracao/banco-manha/13265115.mp4",
+  "oracao/banco-manha/18675414.mp4",
+  "oracao/banco-manha/6860448.mp4",
+  "oracao/banco-manha/7220097.mp4",
+  "oracao/banco-manha/12157798.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.82,
+  9.24,
+  14.46,
+  20.6,
+  25.82
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Quinta-feira, 17 de dezembro",
+ "palavras": [
+  {
+   "p": "Pegou",
+   "i": 0.0,
+   "f": 0.37
+  },
+  {
+   "p": "o",
+   "i": 0.37,
+   "f": 0.583
+  },
+  {
+   "p": "celular",
+   "i": 0.583,
+   "f": 1.11
+  },
+  {
+   "p": "antes",
+   "i": 1.35,
+   "f": 1.714
+  },
+  {
+   "p": "de",
+   "i": 1.714,
+   "f": 1.923
+  },
+  {
+   "p": "falar",
+   "i": 1.923,
+   "f": 2.287
+  },
+  {
+   "p": "com",
+   "i": 2.287,
+   "f": 2.497
+  },
+  {
+   "p": "Deus",
+   "i": 2.497,
+   "f": 2.706
+  },
+  {
+   "p": "hoje?",
+   "i": 2.706,
+   "f": 3.07
+  },
+  {
+   "p": "Davi",
+   "i": 4.0,
+   "f": 4.429
+  },
+  {
+   "p": "orava",
+   "i": 4.429,
+   "f": 5.041
+  },
+  {
+   "p": "assim:",
+   "i": 5.041,
+   "f": 5.47
+  },
+  {
+   "p": "Senhor,",
+   "i": 5.96,
+   "f": 6.56,
+   "t": "SENHOR,"
+  },
+  {
+   "p": "pela",
+   "i": 6.93,
+   "f": 7.374
+  },
+  {
+   "p": "manhã",
+   "i": 7.374,
+   "f": 7.818
+  },
+  {
+   "p": "ouvirás",
+   "i": 7.818,
+   "f": 8.451
+  },
+  {
+   "p": "minha",
+   "i": 8.451,
+   "f": 8.895
+  },
+  {
+   "p": "voz;",
+   "i": 8.895,
+   "f": 9.15
+  },
+  {
+   "p": "pela",
+   "i": 9.37,
+   "f": 9.74
+  },
+  {
+   "p": "manhã",
+   "i": 9.74,
+   "f": 10.11
+  },
+  {
+   "p": "apresentarei",
+   "i": 10.11,
+   "f": 10.952
+  },
+  {
+   "p": "meu",
+   "i": 10.952,
+   "f": 11.165
+  },
+  {
+   "p": "clamor",
+   "i": 11.165,
+   "f": 11.535
+  },
+  {
+   "p": "a",
+   "i": 11.535,
+   "f": 11.747
+  },
+  {
+   "p": "ti,",
+   "i": 11.747,
+   "f": 11.96
+  },
+  {
+   "p": "e",
+   "i": 12.32,
+   "f": 12.502
+  },
+  {
+   "p": "ficarei",
+   "i": 12.502,
+   "f": 12.954
+  },
+  {
+   "p": "esperando.",
+   "i": 12.954,
+   "f": 13.54
+  },
+  {
+   "p": "Antes",
+   "i": 14.6,
+   "f": 15.137
+  },
+  {
+   "p": "das",
+   "i": 15.137,
+   "f": 15.445
+  },
+  {
+   "p": "notícias...",
+   "i": 15.445,
+   "f": 16.21
+  },
+  {
+   "p": "antes",
+   "i": 16.54,
+   "f": 17.047
+  },
+  {
+   "p": "das",
+   "i": 17.047,
+   "f": 17.338
+  },
+  {
+   "p": "mensagens...",
+   "i": 17.338,
+   "f": 18.06
+  },
+  {
+   "p": "fala",
+   "i": 18.56,
+   "f": 18.887
+  },
+  {
+   "p": "com",
+   "i": 18.887,
+   "f": 19.076
+  },
+  {
+   "p": "ele",
+   "i": 19.076,
+   "f": 19.403
+  },
+  {
+   "p": "primeiro.",
+   "i": 19.403,
+   "f": 19.87,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 20.74,
+   "f": 21.32
+  },
+  {
+   "p": "esse",
+   "i": 21.93,
+   "f": 22.457
+  },
+  {
+   "p": "dia",
+   "i": 22.457,
+   "f": 22.76
+  },
+  {
+   "p": "é",
+   "i": 23.02,
+   "f": 23.265
+  },
+  {
+   "p": "teu.",
+   "i": 23.265,
+   "f": 23.51,
+   "j": true
+  },
+  {
+   "p": "Bom",
+   "i": 24.52,
+   "f": 24.84
+  },
+  {
+   "p": "dia.",
+   "i": 24.84,
+   "f": 25.16
+  },
+  {
+   "p": "Se",
+   "i": 25.96,
+   "f": 26.159
+  },
+  {
+   "p": "você",
+   "i": 26.159,
+   "f": 26.506
+  },
+  {
+   "p": "recebe,",
+   "i": 26.506,
+   "f": 27.0
+  },
+  {
+   "p": "escreve",
+   "i": 27.0,
+   "f": 27.493
+  },
+  {
+   "p": "amém.",
+   "i": 27.493,
+   "f": 27.84
+  },
+  {
+   "p": "E",
+   "i": 28.42,
+   "f": 28.604
+  },
+  {
+   "p": "manda",
+   "i": 28.604,
+   "f": 28.923
+  },
+  {
+   "p": "esse",
+   "i": 28.923,
+   "f": 29.242,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 29.242,
+   "f": 29.426
+  },
+  {
+   "p": "dia",
+   "i": 29.426,
+   "f": 29.609
+  },
+  {
+   "p": "pra",
+   "i": 29.609,
+   "f": 29.793
+  },
+  {
+   "p": "alguém",
+   "i": 29.793,
+   "f": 30.112
+  },
+  {
+   "p": "que",
+   "i": 30.112,
+   "f": 30.296,
+   "q": true
+  },
+  {
+   "p": "acorda",
+   "i": 30.296,
+   "f": 30.751
+  },
+  {
+   "p": "no",
+   "i": 30.751,
+   "f": 30.935,
+   "q": true
+  },
+  {
+   "p": "celular.",
+   "i": 30.935,
+   "f": 31.39
+  }
+ ],
+ "versiculo": {
+  "de": 12,
+  "ate": 28,
+  "referencia": "Salmos 5:3"
+ },
+ "fecho": {
+  "inicio": 32.01,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "SENHOR, pela manhã ouvirás minha voz; pela manhã apresentarei meu clamor a ti, e ficarei esperando.",
+   "referencia": "Salmos 5:3"
+  }
+ ],
+ "roteiro": "Pegou o celular antes de falar com Deus hoje? Davi orava assim: Senhor, pela manhã ouvirás minha voz; pela manhã apresentarei meu clamor a ti, e ficarei esperando. Antes das notícias... antes das mensagens... fala com ele primeiro. Senhor, esse dia é teu. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que acorda no celular.",
+ "gancho": {
+  "palavras": 9
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "voz": "oracao/2026-12-18-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 29.82,
+ "clipes": [
+  "oracao/banco-manha/6693824.mp4",
+  "oracao/banco-manha/12212769.mp4",
+  "oracao/banco-manha/16399682.mp4",
+  "oracao/banco-manha/14453759.mp4",
+  "oracao/banco-manha/6860760.mp4",
+  "oracao/banco-manha/6503215.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.24,
+  7.95,
+  12.86,
+  15.45,
+  19.83
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Sexta-feira, 18 de dezembro",
+ "palavras": [
+  {
+   "p": "Trabalhou",
+   "i": 0.0,
+   "f": 0.456
+  },
+  {
+   "p": "a",
+   "i": 0.456,
+   "f": 0.64
+  },
+  {
+   "p": "semana",
+   "i": 0.64,
+   "f": 1.097
+  },
+  {
+   "p": "inteira",
+   "i": 1.097,
+   "f": 1.553
+  },
+  {
+   "p": "e",
+   "i": 1.553,
+   "f": 1.737
+  },
+  {
+   "p": "parece",
+   "i": 1.737,
+   "f": 2.194
+  },
+  {
+   "p": "que",
+   "i": 2.194,
+   "f": 2.378
+  },
+  {
+   "p": "não",
+   "i": 2.378,
+   "f": 2.562
+  },
+  {
+   "p": "saiu",
+   "i": 2.562,
+   "f": 2.746
+  },
+  {
+   "p": "do",
+   "i": 2.746,
+   "f": 2.93
+  },
+  {
+   "p": "lugar?",
+   "i": 2.93,
+   "f": 3.25
+  },
+  {
+   "p": "Paulo",
+   "i": 4.15,
+   "f": 4.529
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.529,
+   "f": 5.07
+  },
+  {
+   "p": "Porém",
+   "i": 5.37,
+   "f": 5.844
+  },
+  {
+   "p": "não",
+   "i": 5.844,
+   "f": 6.116
+  },
+  {
+   "p": "cansemos",
+   "i": 6.116,
+   "f": 6.791
+  },
+  {
+   "p": "de",
+   "i": 6.791,
+   "f": 7.063
+  },
+  {
+   "p": "fazer",
+   "i": 7.063,
+   "f": 7.536
+  },
+  {
+   "p": "o",
+   "i": 7.536,
+   "f": 7.808
+  },
+  {
+   "p": "bem,",
+   "i": 7.808,
+   "f": 8.081
+  },
+  {
+   "p": "pois",
+   "i": 8.081,
+   "f": 8.353
+  },
+  {
+   "p": "no",
+   "i": 8.353,
+   "f": 8.625
+  },
+  {
+   "p": "tempo",
+   "i": 8.625,
+   "f": 9.098
+  },
+  {
+   "p": "devido",
+   "i": 9.098,
+   "f": 9.773
+  },
+  {
+   "p": "colheremos,",
+   "i": 9.773,
+   "f": 10.65
+  },
+  {
+   "p": "se",
+   "i": 10.85,
+   "f": 11.154
+  },
+  {
+   "p": "não",
+   "i": 11.154,
+   "f": 11.459
+  },
+  {
+   "p": "desistirmos.",
+   "i": 11.459,
+   "f": 12.44
+  },
+  {
+   "p": "Quem",
+   "i": 12.99,
+   "f": 13.198
+  },
+  {
+   "p": "planta",
+   "i": 13.198,
+   "f": 13.561
+  },
+  {
+   "p": "não",
+   "i": 13.561,
+   "f": 13.769,
+   "q": true
+  },
+  {
+   "p": "colhe",
+   "i": 13.769,
+   "f": 14.131
+  },
+  {
+   "p": "no",
+   "i": 14.131,
+   "f": 14.339,
+   "q": true
+  },
+  {
+   "p": "mesmo",
+   "i": 14.339,
+   "f": 14.702
+  },
+  {
+   "p": "dia.",
+   "i": 14.702,
+   "f": 14.91
+  },
+  {
+   "p": "Senhor,",
+   "i": 15.58,
+   "f": 16.22
+  },
+  {
+   "p": "me",
+   "i": 16.47,
+   "f": 16.668
+  },
+  {
+   "p": "ajuda",
+   "i": 16.668,
+   "f": 17.159
+  },
+  {
+   "p": "a",
+   "i": 17.159,
+   "f": 17.357
+  },
+  {
+   "p": "não",
+   "i": 17.357,
+   "f": 17.555,
+   "j": true
+  },
+  {
+   "p": "desistir",
+   "i": 17.555,
+   "f": 18.046,
+   "q": true
+  },
+  {
+   "p": "hoje.",
+   "i": 18.046,
+   "f": 18.39
+  },
+  {
+   "p": "Bom",
+   "i": 18.84,
+   "f": 19.12
+  },
+  {
+   "p": "dia.",
+   "i": 19.12,
+   "f": 19.4
+  },
+  {
+   "p": "Se",
+   "i": 19.96,
+   "f": 20.134
+  },
+  {
+   "p": "você",
+   "i": 20.134,
+   "f": 20.438
+  },
+  {
+   "p": "recebe,",
+   "i": 20.438,
+   "f": 20.87
+  },
+  {
+   "p": "escreve",
+   "i": 21.1,
+   "f": 21.794
+  },
+  {
+   "p": "amém.",
+   "i": 21.794,
+   "f": 22.28
+  },
+  {
+   "p": "E",
+   "i": 22.91,
+   "f": 23.081
+  },
+  {
+   "p": "manda",
+   "i": 23.081,
+   "f": 23.378
+  },
+  {
+   "p": "esse",
+   "i": 23.378,
+   "f": 23.675,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 23.675,
+   "f": 23.846
+  },
+  {
+   "p": "dia",
+   "i": 23.846,
+   "f": 24.017
+  },
+  {
+   "p": "pra",
+   "i": 24.017,
+   "f": 24.187
+  },
+  {
+   "p": "alguém",
+   "i": 24.187,
+   "f": 24.485
+  },
+  {
+   "p": "que",
+   "i": 24.485,
+   "f": 24.655,
+   "q": true
+  },
+  {
+   "p": "está",
+   "i": 24.655,
+   "f": 24.953
+  },
+  {
+   "p": "quase",
+   "i": 24.953,
+   "f": 25.25,
+   "q": true
+  },
+  {
+   "p": "desistindo.",
+   "i": 25.25,
+   "f": 25.8
+  }
+ ],
+ "versiculo": {
+  "de": 13,
+  "ate": 28,
+  "referencia": "Gálatas 6:9"
+ },
+ "fecho": {
+  "inicio": 26.42,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Porém não cansemos de fazer o bem, pois no tempo devido colheremos, se não desistirmos.",
+   "referencia": "Gálatas 6:9"
+  }
+ ],
+ "roteiro": "Trabalhou a semana inteira e parece que não saiu do lugar? Paulo escreveu: Porém não cansemos de fazer o bem, pois no tempo devido colheremos, se não desistirmos. Quem planta não colhe no mesmo dia. Senhor, me ajuda a não desistir hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que está quase desistindo.",
+ "gancho": {
+  "palavras": 11
+ }
+}

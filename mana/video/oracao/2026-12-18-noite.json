@@ -1,0 +1,341 @@
+{
+ "voz": "oracao/2026-12-18-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 30.98,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/10489477.mp4",
+  "oracao/banco-noite/17119564.mp4",
+  "oracao/banco-noite/19675280.mp4",
+  "oracao/banco-noite/14813142.mp4",
+  "oracao/banco-noite/10879862.mp4"
+ ],
+ "trocas": [
+  0.0,
+  6.03,
+  10.41,
+  13.93,
+  16.61,
+  21.48
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Sexta-feira, 18 de dezembro",
+ "palavras": [
+  {
+   "p": "Sente",
+   "i": 0.0,
+   "f": 0.35
+  },
+  {
+   "p": "que",
+   "i": 0.35,
+   "f": 0.551
+  },
+  {
+   "p": "ninguém",
+   "i": 0.551,
+   "f": 0.9
+  },
+  {
+   "p": "sabe",
+   "i": 0.9,
+   "f": 1.25
+  },
+  {
+   "p": "o",
+   "i": 1.25,
+   "f": 1.451
+  },
+  {
+   "p": "que",
+   "i": 1.451,
+   "f": 1.652
+  },
+  {
+   "p": "você",
+   "i": 1.652,
+   "f": 2.002
+  },
+  {
+   "p": "está",
+   "i": 2.002,
+   "f": 2.351
+  },
+  {
+   "p": "passando?",
+   "i": 2.351,
+   "f": 2.85
+  },
+  {
+   "p": "O",
+   "i": 3.88,
+   "f": 4.105
+  },
+  {
+   "p": "profeta",
+   "i": 4.105,
+   "f": 4.665
+  },
+  {
+   "p": "Naum",
+   "i": 4.665,
+   "f": 4.89,
+   "q": true
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.89,
+   "f": 5.45
+  },
+  {
+   "p": "O",
+   "i": 6.17,
+   "f": 6.379
+  },
+  {
+   "p": "Senhor",
+   "i": 6.379,
+   "f": 6.742,
+   "t": "SENHOR"
+  },
+  {
+   "p": "é",
+   "i": 6.742,
+   "f": 6.951
+  },
+  {
+   "p": "bom,",
+   "i": 6.951,
+   "f": 7.16
+  },
+  {
+   "p": "é",
+   "i": 7.75,
+   "f": 7.965
+  },
+  {
+   "p": "fortaleza",
+   "i": 7.965,
+   "f": 8.659
+  },
+  {
+   "p": "no",
+   "i": 8.659,
+   "f": 8.875
+  },
+  {
+   "p": "dia",
+   "i": 8.875,
+   "f": 9.09
+  },
+  {
+   "p": "da",
+   "i": 9.09,
+   "f": 9.306
+  },
+  {
+   "p": "angústia;",
+   "i": 9.306,
+   "f": 9.84
+  },
+  {
+   "p": "ele",
+   "i": 10.55,
+   "f": 10.998
+  },
+  {
+   "p": "conhece",
+   "i": 10.998,
+   "f": 11.638
+  },
+  {
+   "p": "os",
+   "i": 11.638,
+   "f": 11.895
+  },
+  {
+   "p": "que",
+   "i": 11.895,
+   "f": 12.153
+  },
+  {
+   "p": "nele",
+   "i": 12.153,
+   "f": 12.602
+  },
+  {
+   "p": "confiam.",
+   "i": 12.602,
+   "f": 13.05
+  },
+  {
+   "p": "Você",
+   "i": 14.07,
+   "f": 14.35
+  },
+  {
+   "p": "não",
+   "i": 14.35,
+   "f": 14.511
+  },
+  {
+   "p": "é",
+   "i": 14.511,
+   "f": 14.671
+  },
+  {
+   "p": "invisível",
+   "i": 14.671,
+   "f": 15.189
+  },
+  {
+   "p": "pra",
+   "i": 15.189,
+   "f": 15.35,
+   "q": true
+  },
+  {
+   "p": "ele.",
+   "i": 15.35,
+   "f": 15.63
+  },
+  {
+   "p": "Senhor,",
+   "i": 16.75,
+   "f": 17.35
+  },
+  {
+   "p": "obrigado",
+   "i": 17.77,
+   "f": 18.33
+  },
+  {
+   "p": "por",
+   "i": 18.33,
+   "f": 18.504,
+   "q": true
+  },
+  {
+   "p": "me",
+   "i": 18.504,
+   "f": 18.678
+  },
+  {
+   "p": "conhecer.",
+   "i": 18.678,
+   "f": 19.11
+  },
+  {
+   "p": "Boa",
+   "i": 20.06,
+   "f": 20.286
+  },
+  {
+   "p": "noite.",
+   "i": 20.286,
+   "f": 20.68
+  },
+  {
+   "p": "Se",
+   "i": 21.62,
+   "f": 21.8
+  },
+  {
+   "p": "você",
+   "i": 21.8,
+   "f": 22.113
+  },
+  {
+   "p": "recebe,",
+   "i": 22.113,
+   "f": 22.56
+  },
+  {
+   "p": "escreve",
+   "i": 22.98,
+   "f": 23.562
+  },
+  {
+   "p": "amém.",
+   "i": 23.562,
+   "f": 23.97
+  },
+  {
+   "p": "E",
+   "i": 24.93,
+   "f": 25.103
+  },
+  {
+   "p": "manda",
+   "i": 25.103,
+   "f": 25.405
+  },
+  {
+   "p": "pra",
+   "i": 25.405,
+   "f": 25.579,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 25.579,
+   "f": 25.881
+  },
+  {
+   "p": "que",
+   "i": 25.881,
+   "f": 26.054,
+   "q": true
+  },
+  {
+   "p": "se",
+   "i": 26.054,
+   "f": 26.228
+  },
+  {
+   "p": "sente",
+   "i": 26.228,
+   "f": 26.53
+  },
+  {
+   "p": "sozinho.",
+   "i": 26.53,
+   "f": 26.96,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 13,
+  "ate": 29,
+  "referencia": "Naum 1:7"
+ },
+ "fecho": {
+  "inicio": 27.58,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "O SENHOR é bom, é fortaleza no dia da angústia; ele conhece os que nele confiam.",
+   "referencia": "Naum 1:7"
+  }
+ ],
+ "roteiro": "Sente que ninguém sabe o que você está passando? O profeta Naum escreveu: O Senhor é bom, é fortaleza no dia da angústia; ele conhece os que nele confiam. Você não é invisível pra ele. Senhor, obrigado por me conhecer. Boa noite. Se você recebe, escreve amém. E manda pra alguém que se sente sozinho.",
+ "gancho": {
+  "palavras": 9
+ }
+}
