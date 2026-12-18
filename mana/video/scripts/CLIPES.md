@@ -59,7 +59,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - noite/15634329 (13.0 s): mar ao entardecer
 - noite/15859889 (10.4 s): casa iluminada vista de cima, ao anoitecer
 - noite/16839840 (8.1 s): notebook entre velas e café
-- noite/16998437 (9.0 s): céu estrelado
+- noite/16998437 (9.0 s): céu estrelado sobre uma praia, com um carro e duas pessoas de longe
 - noite/17119564 (13.0 s): luzes da cidade à noite
 - noite/19095583 (10.3 s): vela na janela com chuva
 - noite/19675280 (11.5 s): porta iluminada à noite
