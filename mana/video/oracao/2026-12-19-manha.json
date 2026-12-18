@@ -1,0 +1,372 @@
+{
+ "voz": "oracao/2026-12-19-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 30.84,
+ "clipes": [
+  "oracao/banco-manha/11272939.mp4",
+  "oracao/banco-manha/5199836.mp4",
+  "oracao/banco-manha/12814510.mp4",
+  "oracao/banco-manha/6646056.mp4",
+  "oracao/banco-manha/15725823.mp4",
+  "oracao/banco-manha/8297921.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.55,
+  9.95,
+  15.35,
+  19.35,
+  23.7
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Sábado, 19 de dezembro",
+ "palavras": [
+  {
+   "p": "Queria",
+   "i": 0.0,
+   "f": 0.306
+  },
+  {
+   "p": "que",
+   "i": 0.306,
+   "f": 0.483
+  },
+  {
+   "p": "Deus",
+   "i": 0.483,
+   "f": 0.659
+  },
+  {
+   "p": "te",
+   "i": 0.659,
+   "f": 0.835
+  },
+  {
+   "p": "mostrasse",
+   "i": 0.835,
+   "f": 1.272
+  },
+  {
+   "p": "o",
+   "i": 1.272,
+   "f": 1.448
+  },
+  {
+   "p": "caminho",
+   "i": 1.448,
+   "f": 1.885
+  },
+  {
+   "p": "inteiro",
+   "i": 1.885,
+   "f": 2.321
+  },
+  {
+   "p": "de",
+   "i": 2.321,
+   "f": 2.497
+  },
+  {
+   "p": "uma",
+   "i": 2.497,
+   "f": 2.804
+  },
+  {
+   "p": "vez?",
+   "i": 2.804,
+   "f": 2.98
+  },
+  {
+   "p": "O",
+   "i": 3.7,
+   "f": 3.983
+  },
+  {
+   "p": "salmo",
+   "i": 3.983,
+   "f": 4.477
+  },
+  {
+   "p": "diz:",
+   "i": 4.477,
+   "f": 4.76
+  },
+  {
+   "p": "Tua",
+   "i": 5.06,
+   "f": 5.299
+  },
+  {
+   "p": "palavra",
+   "i": 5.299,
+   "f": 5.893
+  },
+  {
+   "p": "é",
+   "i": 5.893,
+   "f": 6.132
+  },
+  {
+   "p": "lâmpada",
+   "i": 6.132,
+   "f": 6.726
+  },
+  {
+   "p": "para",
+   "i": 6.726,
+   "f": 7.143
+  },
+  {
+   "p": "meus",
+   "i": 7.143,
+   "f": 7.382
+  },
+  {
+   "p": "pés",
+   "i": 7.382,
+   "f": 7.622
+  },
+  {
+   "p": "e",
+   "i": 7.622,
+   "f": 7.861
+  },
+  {
+   "p": "luz",
+   "i": 7.861,
+   "f": 8.1
+  },
+  {
+   "p": "para",
+   "i": 8.1,
+   "f": 8.517
+  },
+  {
+   "p": "meu",
+   "i": 8.517,
+   "f": 8.756
+  },
+  {
+   "p": "caminho.",
+   "i": 8.756,
+   "f": 9.35
+  },
+  {
+   "p": "Lâmpada",
+   "i": 10.09,
+   "f": 10.574
+  },
+  {
+   "p": "não",
+   "i": 10.574,
+   "f": 10.769
+  },
+  {
+   "p": "ilumina",
+   "i": 10.769,
+   "f": 11.397
+  },
+  {
+   "p": "a",
+   "i": 11.397,
+   "f": 11.592
+  },
+  {
+   "p": "estrada",
+   "i": 11.592,
+   "f": 12.076
+  },
+  {
+   "p": "inteira...",
+   "i": 12.076,
+   "f": 12.56
+  },
+  {
+   "p": "ilumina",
+   "i": 12.9,
+   "f": 13.495
+  },
+  {
+   "p": "o",
+   "i": 13.495,
+   "f": 13.68,
+   "q": true
+  },
+  {
+   "p": "próximo",
+   "i": 13.68,
+   "f": 14.138
+  },
+  {
+   "p": "passo.",
+   "i": 14.138,
+   "f": 14.46
+  },
+  {
+   "p": "Senhor,",
+   "i": 15.52,
+   "f": 16.3
+  },
+  {
+   "p": "me",
+   "i": 16.65,
+   "f": 16.859
+  },
+  {
+   "p": "mostra",
+   "i": 16.859,
+   "f": 17.223
+  },
+  {
+   "p": "o",
+   "i": 17.223,
+   "f": 17.433
+  },
+  {
+   "p": "passo",
+   "i": 17.433,
+   "f": 17.797
+  },
+  {
+   "p": "de",
+   "i": 17.797,
+   "f": 18.006
+  },
+  {
+   "p": "hoje.",
+   "i": 18.006,
+   "f": 18.37
+  },
+  {
+   "p": "Bom",
+   "i": 19.52,
+   "f": 19.9
+  },
+  {
+   "p": "dia.",
+   "i": 19.9,
+   "f": 20.28
+  },
+  {
+   "p": "Se",
+   "i": 20.87,
+   "f": 21.102
+  },
+  {
+   "p": "você",
+   "i": 21.102,
+   "f": 21.505
+  },
+  {
+   "p": "recebe,",
+   "i": 21.505,
+   "f": 22.08
+  },
+  {
+   "p": "escreve",
+   "i": 22.31,
+   "f": 22.868
+  },
+  {
+   "p": "amém.",
+   "i": 22.868,
+   "f": 23.26
+  },
+  {
+   "p": "E",
+   "i": 23.84,
+   "f": 23.994
+  },
+  {
+   "p": "manda",
+   "i": 23.994,
+   "f": 24.261
+  },
+  {
+   "p": "esse",
+   "i": 24.261,
+   "f": 24.528,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 24.528,
+   "f": 24.682
+  },
+  {
+   "p": "dia",
+   "i": 24.682,
+   "f": 24.835
+  },
+  {
+   "p": "pra",
+   "i": 24.835,
+   "f": 24.989
+  },
+  {
+   "p": "alguém",
+   "i": 24.989,
+   "f": 25.256
+  },
+  {
+   "p": "que",
+   "i": 25.256,
+   "f": 25.41,
+   "q": true
+  },
+  {
+   "p": "está",
+   "i": 25.41,
+   "f": 25.677
+  },
+  {
+   "p": "esperando",
+   "i": 25.677,
+   "f": 26.172
+  },
+  {
+   "p": "uma",
+   "i": 26.172,
+   "f": 26.439
+  },
+  {
+   "p": "resposta.",
+   "i": 26.439,
+   "f": 26.82
+  }
+ ],
+ "versiculo": {
+  "de": 14,
+  "ate": 26,
+  "referencia": "Salmos 119:105"
+ },
+ "fecho": {
+  "inicio": 27.44,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Tua palavra é lâmpada para meus pés e luz para meu caminho.",
+   "referencia": "Salmos 119:105"
+  }
+ ],
+ "roteiro": "Queria que Deus te mostrasse o caminho inteiro de uma vez? O salmo diz: Tua palavra é lâmpada para meus pés e luz para meu caminho. Lâmpada não ilumina a estrada inteira... ilumina o próximo passo. Senhor, me mostra o passo de hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que está esperando uma resposta.",
+ "gancho": {
+  "palavras": 11
+ }
+}

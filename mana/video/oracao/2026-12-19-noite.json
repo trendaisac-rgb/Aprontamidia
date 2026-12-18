@@ -1,0 +1,386 @@
+{
+ "voz": "oracao/2026-12-19-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 32.99,
+ "clipes": [
+  "oracao/banco-noite/6598883.mp4",
+  "oracao/banco-noite/16998437.mp4",
+  "oracao/banco-noite/6718232.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/15215243.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/15634329.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.8,
+  8.45,
+  12.8,
+  18.45,
+  22.05,
+  26.7
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Sábado, 19 de dezembro",
+ "palavras": [
+  {
+   "p": "Qual",
+   "i": 0.0,
+   "f": 0.242
+  },
+  {
+   "p": "foi",
+   "i": 0.242,
+   "f": 0.485
+  },
+  {
+   "p": "a",
+   "i": 0.485,
+   "f": 0.727
+  },
+  {
+   "p": "última",
+   "i": 0.727,
+   "f": 1.329
+  },
+  {
+   "p": "vez",
+   "i": 1.329,
+   "f": 1.571
+  },
+  {
+   "p": "que",
+   "i": 1.571,
+   "f": 1.814
+  },
+  {
+   "p": "você",
+   "i": 1.814,
+   "f": 2.236
+  },
+  {
+   "p": "dormiu",
+   "i": 2.236,
+   "f": 2.658
+  },
+  {
+   "p": "em",
+   "i": 2.658,
+   "f": 2.9
+  },
+  {
+   "p": "paz?",
+   "i": 2.9,
+   "f": 3.143
+  },
+  {
+   "p": "Davi",
+   "i": 3.945,
+   "f": 4.337
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.337,
+   "f": 4.897
+  },
+  {
+   "p": "Eu",
+   "i": 5.586,
+   "f": 5.843
+  },
+  {
+   "p": "deitarei,",
+   "i": 5.843,
+   "f": 6.481
+  },
+  {
+   "p": "e",
+   "i": 6.481,
+   "f": 6.738
+  },
+  {
+   "p": "dormirei",
+   "i": 6.738,
+   "f": 7.375
+  },
+  {
+   "p": "em",
+   "i": 7.375,
+   "f": 7.633
+  },
+  {
+   "p": "paz;",
+   "i": 7.633,
+   "f": 7.89
+  },
+  {
+   "p": "porque",
+   "i": 8.618,
+   "f": 9.112,
+   "q": true
+  },
+  {
+   "p": "só",
+   "i": 9.112,
+   "f": 9.396
+  },
+  {
+   "p": "tu,",
+   "i": 9.396,
+   "f": 9.68
+  },
+  {
+   "p": "Senhor,",
+   "i": 9.68,
+   "f": 10.175,
+   "t": "SENHOR,"
+  },
+  {
+   "p": "me",
+   "i": 10.175,
+   "f": 10.459
+  },
+  {
+   "p": "fazes",
+   "i": 10.459,
+   "f": 10.953
+  },
+  {
+   "p": "descansar",
+   "i": 10.953,
+   "f": 11.658
+  },
+  {
+   "p": "seguro.",
+   "i": 11.658,
+   "f": 12.363
+  },
+  {
+   "p": "Essa",
+   "i": 12.97,
+   "f": 13.379
+  },
+  {
+   "p": "paz",
+   "i": 13.379,
+   "f": 13.613
+  },
+  {
+   "p": "não",
+   "i": 13.613,
+   "f": 13.848,
+   "q": true
+  },
+  {
+   "p": "vem",
+   "i": 13.848,
+   "f": 14.083
+  },
+  {
+   "p": "de",
+   "i": 14.083,
+   "f": 14.318
+  },
+  {
+   "p": "um",
+   "i": 14.318,
+   "f": 14.552,
+   "q": true
+  },
+  {
+   "p": "dia",
+   "i": 14.552,
+   "f": 14.787
+  },
+  {
+   "p": "perfeito...",
+   "i": 14.787,
+   "f": 15.37
+  },
+  {
+   "p": "vem",
+   "i": 16.184,
+   "f": 16.404
+  },
+  {
+   "p": "de",
+   "i": 16.404,
+   "f": 16.623
+  },
+  {
+   "p": "quem",
+   "i": 16.623,
+   "f": 16.843
+  },
+  {
+   "p": "cuida",
+   "i": 16.843,
+   "f": 17.225
+  },
+  {
+   "p": "de",
+   "i": 17.225,
+   "f": 17.444
+  },
+  {
+   "p": "você.",
+   "i": 17.444,
+   "f": 17.826
+  },
+  {
+   "p": "Senhor,",
+   "i": 18.61,
+   "f": 19.209
+  },
+  {
+   "p": "eu",
+   "i": 19.549,
+   "f": 19.764
+  },
+  {
+   "p": "descanso",
+   "i": 19.764,
+   "f": 20.297
+  },
+  {
+   "p": "em",
+   "i": 20.297,
+   "f": 20.512,
+   "q": true
+  },
+  {
+   "p": "ti",
+   "i": 20.512,
+   "f": 20.727
+  },
+  {
+   "p": "essa",
+   "i": 20.727,
+   "f": 21.101,
+   "q": true
+  },
+  {
+   "p": "noite.",
+   "i": 21.101,
+   "f": 21.475
+  },
+  {
+   "p": "Boa",
+   "i": 22.198,
+   "f": 22.455
+  },
+  {
+   "p": "noite.",
+   "i": 22.455,
+   "f": 22.902
+  },
+  {
+   "p": "Se",
+   "i": 23.667,
+   "f": 23.943
+  },
+  {
+   "p": "você",
+   "i": 23.943,
+   "f": 24.423
+  },
+  {
+   "p": "recebe,",
+   "i": 24.423,
+   "f": 25.106
+  },
+  {
+   "p": "escreve",
+   "i": 25.352,
+   "f": 25.805
+  },
+  {
+   "p": "amém.",
+   "i": 25.805,
+   "f": 26.124
+  },
+  {
+   "p": "E",
+   "i": 26.868,
+   "f": 27.044
+  },
+  {
+   "p": "manda",
+   "i": 27.044,
+   "f": 27.35
+  },
+  {
+   "p": "pra",
+   "i": 27.35,
+   "f": 27.526,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 27.526,
+   "f": 27.831
+  },
+  {
+   "p": "que",
+   "i": 27.831,
+   "f": 28.007,
+   "q": true
+  },
+  {
+   "p": "não",
+   "i": 28.007,
+   "f": 28.183
+  },
+  {
+   "p": "tem",
+   "i": 28.183,
+   "f": 28.358
+  },
+  {
+   "p": "dormido",
+   "i": 28.358,
+   "f": 28.794,
+   "q": true
+  },
+  {
+   "p": "bem.",
+   "i": 28.794,
+   "f": 28.97
+  }
+ ],
+ "versiculo": {
+  "de": 12,
+  "ate": 26,
+  "referencia": "Salmos 4:8"
+ },
+ "fecho": {
+  "inicio": 29.59,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Eu deitarei, e dormirei em paz; porque só tu, SENHOR, me fazes descansar seguro.",
+   "referencia": "Salmos 4:8"
+  }
+ ],
+ "roteiro": "Qual foi a última vez que você dormiu em paz? Davi escreveu: Eu deitarei, e dormirei em paz; porque só tu, Senhor, me fazes descansar seguro. Essa paz não vem de um dia perfeito... vem de quem cuida de você. Senhor, eu descanso em ti essa noite. Boa noite. Se você recebe, escreve amém. E manda pra alguém que não tem dormido bem.",
+ "gancho": {
+  "palavras": 10
+ }
+}

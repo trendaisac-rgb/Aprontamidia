@@ -1,0 +1,353 @@
+{
+ "voz": "oracao/2026-12-20-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 33.73,
+ "clipes": [
+  "oracao/banco-noite/6173759.mp4",
+  "oracao/banco-noite/12456660.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/15859889.mp4",
+  "oracao/banco-noite/14813142.mp4",
+  "oracao/banco-noite/13203979.mp4",
+  "oracao/banco-noite/8343577.mp4"
+ ],
+ "trocas": [
+  0.0,
+  5.15,
+  10.45,
+  14.15,
+  17.55,
+  21.7,
+  26.75
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Domingo, 20 de dezembro",
+ "palavras": [
+  {
+   "p": "É",
+   "i": 0.0,
+   "f": 0.257
+  },
+  {
+   "p": "semana",
+   "i": 0.257,
+   "f": 0.895
+  },
+  {
+   "p": "de",
+   "i": 0.895,
+   "f": 1.152
+  },
+  {
+   "p": "Natal...",
+   "i": 1.152,
+   "f": 1.6
+  },
+  {
+   "p": "e",
+   "i": 2.37,
+   "f": 2.559
+  },
+  {
+   "p": "o",
+   "i": 2.559,
+   "f": 2.747
+  },
+  {
+   "p": "coração",
+   "i": 2.747,
+   "f": 3.216
+  },
+  {
+   "p": "não",
+   "i": 3.216,
+   "f": 3.404
+  },
+  {
+   "p": "está",
+   "i": 3.404,
+   "f": 3.733
+  },
+  {
+   "p": "em",
+   "i": 3.733,
+   "f": 3.922
+  },
+  {
+   "p": "festa?",
+   "i": 3.922,
+   "f": 4.25
+  },
+  {
+   "p": "O",
+   "i": 5.34,
+   "f": 5.634
+  },
+  {
+   "p": "salmo",
+   "i": 5.634,
+   "f": 6.146
+  },
+  {
+   "p": "diz:",
+   "i": 6.146,
+   "f": 6.44
+  },
+  {
+   "p": "Deus",
+   "i": 6.86,
+   "f": 7.197
+  },
+  {
+   "p": "é",
+   "i": 7.197,
+   "f": 7.534
+  },
+  {
+   "p": "nosso",
+   "i": 7.534,
+   "f": 8.12
+  },
+  {
+   "p": "refúgio",
+   "i": 8.12,
+   "f": 8.957
+  },
+  {
+   "p": "e",
+   "i": 8.957,
+   "f": 9.293
+  },
+  {
+   "p": "força;",
+   "i": 9.293,
+   "f": 9.88
+  },
+  {
+   "p": "socorro",
+   "i": 10.62,
+   "f": 11.403
+  },
+  {
+   "p": "oportuno",
+   "i": 11.403,
+   "f": 12.421
+  },
+  {
+   "p": "nas",
+   "i": 12.421,
+   "f": 12.737
+  },
+  {
+   "p": "angústias.",
+   "i": 12.737,
+   "f": 13.52
+  },
+  {
+   "p": "Você",
+   "i": 14.31,
+   "f": 14.612
+  },
+  {
+   "p": "não",
+   "i": 14.612,
+   "f": 14.786
+  },
+  {
+   "p": "precisa",
+   "i": 14.786,
+   "f": 15.216
+  },
+  {
+   "p": "fingir",
+   "i": 15.216,
+   "f": 15.519
+  },
+  {
+   "p": "que",
+   "i": 15.519,
+   "f": 15.692
+  },
+  {
+   "p": "está",
+   "i": 15.692,
+   "f": 15.994
+  },
+  {
+   "p": "tudo",
+   "i": 15.994,
+   "f": 16.296
+  },
+  {
+   "p": "bem.",
+   "i": 16.296,
+   "f": 16.47
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.74,
+   "f": 18.19
+  },
+  {
+   "p": "seja",
+   "i": 18.53,
+   "f": 18.895
+  },
+  {
+   "p": "o",
+   "i": 18.895,
+   "f": 19.105
+  },
+  {
+   "p": "meu",
+   "i": 19.105,
+   "f": 19.314
+  },
+  {
+   "p": "refúgio",
+   "i": 19.314,
+   "f": 19.835,
+   "j": true
+  },
+  {
+   "p": "essa",
+   "i": 19.835,
+   "f": 20.2,
+   "q": true
+  },
+  {
+   "p": "semana.",
+   "i": 20.2,
+   "f": 20.72
+  },
+  {
+   "p": "Boa",
+   "i": 21.86,
+   "f": 22.134
+  },
+  {
+   "p": "noite.",
+   "i": 22.134,
+   "f": 22.61
+  },
+  {
+   "p": "Se",
+   "i": 23.46,
+   "f": 23.696
+  },
+  {
+   "p": "você",
+   "i": 23.696,
+   "f": 24.106
+  },
+  {
+   "p": "recebe,",
+   "i": 24.106,
+   "f": 24.69
+  },
+  {
+   "p": "escreve",
+   "i": 24.91,
+   "f": 25.421
+  },
+  {
+   "p": "amém.",
+   "i": 25.421,
+   "f": 25.78
+  },
+  {
+   "p": "E",
+   "i": 26.91,
+   "f": 27.1
+  },
+  {
+   "p": "manda",
+   "i": 27.1,
+   "f": 27.432
+  },
+  {
+   "p": "pra",
+   "i": 27.432,
+   "f": 27.622,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 27.622,
+   "f": 27.954
+  },
+  {
+   "p": "que",
+   "i": 27.954,
+   "f": 28.144,
+   "q": true
+  },
+  {
+   "p": "não",
+   "i": 28.144,
+   "f": 28.335
+  },
+  {
+   "p": "está",
+   "i": 28.335,
+   "f": 28.666
+  },
+  {
+   "p": "no",
+   "i": 28.666,
+   "f": 28.857,
+   "q": true
+  },
+  {
+   "p": "clima",
+   "i": 28.857,
+   "f": 29.188
+  },
+  {
+   "p": "de",
+   "i": 29.188,
+   "f": 29.379
+  },
+  {
+   "p": "Natal.",
+   "i": 29.379,
+   "f": 29.71,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 14,
+  "ate": 24,
+  "referencia": "Salmos 46:1"
+ },
+ "fecho": {
+  "inicio": 30.33,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Deus é nosso refúgio e força; socorro oportuno nas angústias.",
+   "referencia": "Salmos 46:1"
+  }
+ ],
+ "roteiro": "É semana de Natal... e o coração não está em festa? O salmo diz: Deus é nosso refúgio e força; socorro oportuno nas angústias. Você não precisa fingir que está tudo bem. Senhor, seja o meu refúgio essa semana. Boa noite. Se você recebe, escreve amém. E manda pra alguém que não está no clima de Natal.",
+ "gancho": {
+  "palavras": 11
+ }
+}

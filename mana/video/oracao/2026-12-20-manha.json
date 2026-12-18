@@ -1,0 +1,381 @@
+{
+ "voz": "oracao/2026-12-20-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 31.03,
+ "clipes": [
+  "oracao/banco-manha/6381035.mp4",
+  "oracao/banco-manha/6860999.mp4",
+  "oracao/banco-manha/16817667.mp4",
+  "oracao/banco-manha/14703275.mp4",
+  "oracao/banco-manha/7218286.mp4",
+  "oracao/banco-manha/13988729.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.3,
+  8.65,
+  13.6,
+  17.1,
+  24.3
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Domingo, 20 de dezembro",
+ "palavras": [
+  {
+   "p": "Tem",
+   "i": 0.0,
+   "f": 0.188
+  },
+  {
+   "p": "uma",
+   "i": 0.188,
+   "f": 0.516
+  },
+  {
+   "p": "coisa",
+   "i": 0.516,
+   "f": 0.844
+  },
+  {
+   "p": "que",
+   "i": 0.844,
+   "f": 1.032
+  },
+  {
+   "p": "você",
+   "i": 1.032,
+   "f": 1.359
+  },
+  {
+   "p": "está",
+   "i": 1.359,
+   "f": 1.687
+  },
+  {
+   "p": "adiando",
+   "i": 1.687,
+   "f": 2.154
+  },
+  {
+   "p": "por",
+   "i": 2.154,
+   "f": 2.342
+  },
+  {
+   "p": "medo?",
+   "i": 2.342,
+   "f": 2.67
+  },
+  {
+   "p": "Paulo",
+   "i": 3.48,
+   "f": 3.853
+  },
+  {
+   "p": "escreveu",
+   "i": 3.853,
+   "f": 4.384
+  },
+  {
+   "p": "a",
+   "i": 4.384,
+   "f": 4.599,
+   "q": true
+  },
+  {
+   "p": "Timóteo:",
+   "i": 4.599,
+   "f": 5.13
+  },
+  {
+   "p": "Pois",
+   "i": 5.53,
+   "f": 5.778
+  },
+  {
+   "p": "Deus",
+   "i": 5.778,
+   "f": 6.026
+  },
+  {
+   "p": "não",
+   "i": 6.026,
+   "f": 6.274
+  },
+  {
+   "p": "nos",
+   "i": 6.274,
+   "f": 6.522
+  },
+  {
+   "p": "deu",
+   "i": 6.522,
+   "f": 6.771
+  },
+  {
+   "p": "espírito",
+   "i": 6.771,
+   "f": 7.57
+  },
+  {
+   "p": "de",
+   "i": 7.57,
+   "f": 7.818
+  },
+  {
+   "p": "medo;",
+   "i": 7.818,
+   "f": 8.25
+  },
+  {
+   "p": "mas",
+   "i": 8.84,
+   "f": 9.089
+  },
+  {
+   "p": "sim",
+   "i": 9.089,
+   "f": 9.338
+  },
+  {
+   "p": "de",
+   "i": 9.338,
+   "f": 9.587
+  },
+  {
+   "p": "força,",
+   "i": 9.587,
+   "f": 10.02
+  },
+  {
+   "p": "de",
+   "i": 10.53,
+   "f": 10.826
+  },
+  {
+   "p": "amor,",
+   "i": 10.826,
+   "f": 11.34
+  },
+  {
+   "p": "e",
+   "i": 11.77,
+   "f": 11.948
+  },
+  {
+   "p": "de",
+   "i": 11.948,
+   "f": 12.126
+  },
+  {
+   "p": "moderação.",
+   "i": 12.126,
+   "f": 12.7
+  },
+  {
+   "p": "O",
+   "i": 13.85,
+   "f": 14.014
+  },
+  {
+   "p": "medo",
+   "i": 14.014,
+   "f": 14.298
+  },
+  {
+   "p": "que",
+   "i": 14.298,
+   "f": 14.462,
+   "q": true
+  },
+  {
+   "p": "te",
+   "i": 14.462,
+   "f": 14.625
+  },
+  {
+   "p": "trava",
+   "i": 14.625,
+   "f": 14.91
+  },
+  {
+   "p": "não",
+   "i": 15.33,
+   "f": 15.595
+  },
+  {
+   "p": "veio",
+   "i": 15.595,
+   "f": 15.86
+  },
+  {
+   "p": "de",
+   "i": 15.86,
+   "f": 16.125,
+   "q": true
+  },
+  {
+   "p": "Deus.",
+   "i": 16.125,
+   "f": 16.39
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.27,
+   "f": 17.666
+  },
+  {
+   "p": "me",
+   "i": 17.666,
+   "f": 17.894
+  },
+  {
+   "p": "dá",
+   "i": 17.894,
+   "f": 18.122
+  },
+  {
+   "p": "coragem",
+   "i": 18.122,
+   "f": 18.687
+  },
+  {
+   "p": "pra",
+   "i": 18.687,
+   "f": 18.915
+  },
+  {
+   "p": "começar.",
+   "i": 18.915,
+   "f": 19.48
+  },
+  {
+   "p": "Bom",
+   "i": 20.31,
+   "f": 20.56
+  },
+  {
+   "p": "dia.",
+   "i": 20.56,
+   "f": 20.81
+  },
+  {
+   "p": "Se",
+   "i": 21.27,
+   "f": 21.551
+  },
+  {
+   "p": "você",
+   "i": 21.551,
+   "f": 22.039
+  },
+  {
+   "p": "recebe,",
+   "i": 22.039,
+   "f": 22.735
+  },
+  {
+   "p": "escreve",
+   "i": 22.735,
+   "f": 23.432
+  },
+  {
+   "p": "amém.",
+   "i": 23.432,
+   "f": 23.92
+  },
+  {
+   "p": "E",
+   "i": 24.45,
+   "f": 24.608
+  },
+  {
+   "p": "manda",
+   "i": 24.608,
+   "f": 24.884
+  },
+  {
+   "p": "esse",
+   "i": 24.884,
+   "f": 25.159,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 25.159,
+   "f": 25.317
+  },
+  {
+   "p": "dia",
+   "i": 25.317,
+   "f": 25.475
+  },
+  {
+   "p": "pra",
+   "i": 25.475,
+   "f": 25.633,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 25.633,
+   "f": 25.909
+  },
+  {
+   "p": "que",
+   "i": 25.909,
+   "f": 26.067,
+   "q": true
+  },
+  {
+   "p": "precisa",
+   "i": 26.067,
+   "f": 26.459
+  },
+  {
+   "p": "de",
+   "i": 26.459,
+   "f": 26.618,
+   "q": true
+  },
+  {
+   "p": "coragem.",
+   "i": 26.618,
+   "f": 27.01
+  }
+ ],
+ "versiculo": {
+  "de": 13,
+  "ate": 30,
+  "referencia": "2 Timóteo 1:7"
+ },
+ "fecho": {
+  "inicio": 27.63,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Pois Deus não nos deu espírito de medo; mas sim de força, de amor, e de moderação.",
+   "referencia": "2 Timóteo 1:7"
+  }
+ ],
+ "roteiro": "Tem uma coisa que você está adiando por medo? Paulo escreveu a Timóteo: Pois Deus não nos deu espírito de medo; mas sim de força, de amor, e de moderação. O medo que te trava não veio de Deus. Senhor, me dá coragem pra começar. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que precisa de coragem.",
+ "gancho": {
+  "palavras": 9
+ }
+}
