@@ -1,0 +1,349 @@
+{
+ "voz": "oracao/2026-12-21-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 35.62,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/12335094.mp4",
+  "oracao/banco-noite/10879862.mp4",
+  "oracao/banco-noite/19675280.mp4",
+  "oracao/banco-noite/17119564.mp4",
+  "oracao/banco-noite/10489477.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.55,
+  9.4,
+  13.6,
+  19.55,
+  24.1,
+  28.75
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Segunda-feira, 21 de dezembro",
+ "palavras": [
+  {
+   "p": "Chorou",
+   "i": 0.0,
+   "f": 0.473
+  },
+  {
+   "p": "esse",
+   "i": 0.473,
+   "f": 0.947
+  },
+  {
+   "p": "ano",
+   "i": 0.947,
+   "f": 1.42
+  },
+  {
+   "p": "mais",
+   "i": 1.42,
+   "f": 1.692
+  },
+  {
+   "p": "do",
+   "i": 1.692,
+   "f": 1.964
+  },
+  {
+   "p": "que",
+   "i": 1.964,
+   "f": 2.237
+  },
+  {
+   "p": "queria?",
+   "i": 2.237,
+   "f": 2.71
+  },
+  {
+   "p": "O",
+   "i": 3.77,
+   "f": 4.091
+  },
+  {
+   "p": "salmo",
+   "i": 4.091,
+   "f": 4.649
+  },
+  {
+   "p": "diz:",
+   "i": 4.649,
+   "f": 4.97
+  },
+  {
+   "p": "Aquele",
+   "i": 5.29,
+   "f": 5.953
+  },
+  {
+   "p": "que",
+   "i": 5.953,
+   "f": 6.22
+  },
+  {
+   "p": "sai",
+   "i": 6.22,
+   "f": 6.487
+  },
+  {
+   "p": "chorando",
+   "i": 6.487,
+   "f": 7.15
+  },
+  {
+   "p": "com",
+   "i": 7.15,
+   "f": 7.417
+  },
+  {
+   "p": "semente",
+   "i": 7.417,
+   "f": 8.08
+  },
+  {
+   "p": "para",
+   "i": 8.08,
+   "f": 8.545
+  },
+  {
+   "p": "semear",
+   "i": 8.545,
+   "f": 9.01
+  },
+  {
+   "p": "voltará",
+   "i": 9.67,
+   "f": 10.34,
+   "q": true
+  },
+  {
+   "p": "com",
+   "i": 10.34,
+   "f": 10.61
+  },
+  {
+   "p": "alegria,",
+   "i": 10.61,
+   "f": 11.28
+  },
+  {
+   "p": "trazendo",
+   "i": 11.56,
+   "f": 12.159
+  },
+  {
+   "p": "sua",
+   "i": 12.159,
+   "f": 12.401
+  },
+  {
+   "p": "colheita.",
+   "i": 12.401,
+   "f": 13.0
+  },
+  {
+   "p": "Nenhuma",
+   "i": 14.03,
+   "f": 14.682
+  },
+  {
+   "p": "lágrima",
+   "i": 14.682,
+   "f": 15.333
+  },
+  {
+   "p": "sua",
+   "i": 15.333,
+   "f": 15.596,
+   "q": true
+  },
+  {
+   "p": "foi",
+   "i": 15.596,
+   "f": 15.858
+  },
+  {
+   "p": "perdida...",
+   "i": 15.858,
+   "f": 16.51
+  },
+  {
+   "p": "lágrima",
+   "i": 16.96,
+   "f": 17.59
+  },
+  {
+   "p": "também",
+   "i": 17.95,
+   "f": 18.323
+  },
+  {
+   "p": "é",
+   "i": 18.323,
+   "f": 18.538
+  },
+  {
+   "p": "semente.",
+   "i": 18.538,
+   "f": 19.07
+  },
+  {
+   "p": "Senhor,",
+   "i": 19.91,
+   "f": 20.86
+  },
+  {
+   "p": "transforma",
+   "i": 21.17,
+   "f": 21.812
+  },
+  {
+   "p": "o",
+   "i": 21.812,
+   "f": 22.071,
+   "q": true
+  },
+  {
+   "p": "meu",
+   "i": 22.071,
+   "f": 22.329
+  },
+  {
+   "p": "choro",
+   "i": 22.329,
+   "f": 22.779
+  },
+  {
+   "p": "em",
+   "i": 22.779,
+   "f": 23.038,
+   "q": true
+  },
+  {
+   "p": "colheita.",
+   "i": 23.038,
+   "f": 23.68
+  },
+  {
+   "p": "Boa",
+   "i": 24.43,
+   "f": 24.722
+  },
+  {
+   "p": "noite.",
+   "i": 24.722,
+   "f": 25.23
+  },
+  {
+   "p": "Se",
+   "i": 25.99,
+   "f": 26.245
+  },
+  {
+   "p": "você",
+   "i": 26.245,
+   "f": 26.689
+  },
+  {
+   "p": "recebe,",
+   "i": 26.689,
+   "f": 27.323
+  },
+  {
+   "p": "escreve",
+   "i": 27.323,
+   "f": 27.956
+  },
+  {
+   "p": "amém.",
+   "i": 27.956,
+   "f": 28.4
+  },
+  {
+   "p": "E",
+   "i": 28.99,
+   "f": 29.184
+  },
+  {
+   "p": "manda",
+   "i": 29.184,
+   "f": 29.522
+  },
+  {
+   "p": "pra",
+   "i": 29.522,
+   "f": 29.716,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 29.716,
+   "f": 30.054
+  },
+  {
+   "p": "que",
+   "i": 30.054,
+   "f": 30.248,
+   "q": true
+  },
+  {
+   "p": "teve",
+   "i": 30.248,
+   "f": 30.586
+  },
+  {
+   "p": "um",
+   "i": 30.586,
+   "f": 30.78,
+   "q": true
+  },
+  {
+   "p": "ano",
+   "i": 30.78,
+   "f": 31.118
+  },
+  {
+   "p": "difícil.",
+   "i": 31.118,
+   "f": 31.6
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 24,
+  "referencia": "Salmos 126:6"
+ },
+ "fecho": {
+  "inicio": 32.22,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Aquele que sai chorando com semente para semear voltará com alegria, trazendo sua colheita.",
+   "referencia": "Salmos 126:6"
+  }
+ ],
+ "roteiro": "Chorou esse ano mais do que queria? O salmo diz: Aquele que sai chorando com semente para semear voltará com alegria, trazendo sua colheita. Nenhuma lágrima sua foi perdida... lágrima também é semente. Senhor, transforma o meu choro em colheita. Boa noite. Se você recebe, escreve amém. E manda pra alguém que teve um ano difícil.",
+ "gancho": {
+  "palavras": 7
+ }
+}

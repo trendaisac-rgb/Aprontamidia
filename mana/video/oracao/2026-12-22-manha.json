@@ -1,0 +1,404 @@
+{
+ "voz": "oracao/2026-12-22-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 32.25,
+ "clipes": [
+  "oracao/banco-manha/6693824.mp4",
+  "oracao/banco-manha/14227807.mp4",
+  "oracao/banco-manha/12098241.mp4",
+  "oracao/banco-manha/14453759.mp4",
+  "oracao/banco-manha/7220097.mp4",
+  "oracao/banco-manha/12863074.mp4",
+  "oracao/banco-manha/8297921.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.15,
+  9.0,
+  12.5,
+  17.3,
+  20.65,
+  24.85
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Terça-feira, 22 de dezembro",
+ "palavras": [
+  {
+   "p": "Quando",
+   "i": 0.0,
+   "f": 0.323
+  },
+  {
+   "p": "o",
+   "i": 0.323,
+   "f": 0.508
+  },
+  {
+   "p": "problema",
+   "i": 0.508,
+   "f": 0.968
+  },
+  {
+   "p": "chega,",
+   "i": 0.968,
+   "f": 1.29
+  },
+  {
+   "p": "que",
+   "i": 1.64,
+   "f": 1.836
+  },
+  {
+   "p": "nome",
+   "i": 1.836,
+   "f": 2.178
+  },
+  {
+   "p": "você",
+   "i": 2.178,
+   "f": 2.52
+  },
+  {
+   "p": "chama",
+   "i": 2.52,
+   "f": 2.862
+  },
+  {
+   "p": "primeiro?",
+   "i": 2.862,
+   "f": 3.35
+  },
+  {
+   "p": "Salomão",
+   "i": 4.35,
+   "f": 4.97
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.97,
+   "f": 5.59
+  },
+  {
+   "p": "O",
+   "i": 5.81,
+   "f": 6.056
+  },
+  {
+   "p": "nome",
+   "i": 6.056,
+   "f": 6.485
+  },
+  {
+   "p": "do",
+   "i": 6.485,
+   "f": 6.731
+  },
+  {
+   "p": "Senhor",
+   "i": 6.731,
+   "f": 7.16,
+   "t": "SENHOR"
+  },
+  {
+   "p": "é",
+   "i": 7.36,
+   "f": 7.569
+  },
+  {
+   "p": "uma",
+   "i": 7.569,
+   "f": 7.933
+  },
+  {
+   "p": "torre",
+   "i": 7.933,
+   "f": 8.296
+  },
+  {
+   "p": "forte;",
+   "i": 8.296,
+   "f": 8.66
+  },
+  {
+   "p": "o",
+   "i": 9.21,
+   "f": 9.401
+  },
+  {
+   "p": "justo",
+   "i": 9.401,
+   "f": 9.733
+  },
+  {
+   "p": "correrá",
+   "i": 9.733,
+   "f": 10.206
+  },
+  {
+   "p": "até",
+   "i": 10.206,
+   "f": 10.538
+  },
+  {
+   "p": "ele,",
+   "i": 10.538,
+   "f": 10.87
+  },
+  {
+   "p": "e",
+   "i": 11.1,
+   "f": 11.254
+  },
+  {
+   "p": "ficará",
+   "i": 11.254,
+   "f": 11.637
+  },
+  {
+   "p": "seguro.",
+   "i": 11.637,
+   "f": 12.02
+  },
+  {
+   "p": "A",
+   "i": 12.74,
+   "f": 12.94
+  },
+  {
+   "p": "torre",
+   "i": 12.94,
+   "f": 13.288
+  },
+  {
+   "p": "não",
+   "i": 13.288,
+   "f": 13.488,
+   "q": true
+  },
+  {
+   "p": "acaba",
+   "i": 13.488,
+   "f": 13.983
+  },
+  {
+   "p": "com",
+   "i": 13.983,
+   "f": 14.183,
+   "q": true
+  },
+  {
+   "p": "a",
+   "i": 14.183,
+   "f": 14.383
+  },
+  {
+   "p": "tempestade...",
+   "i": 14.383,
+   "f": 15.027
+  },
+  {
+   "p": "ela",
+   "i": 15.027,
+   "f": 15.375
+  },
+  {
+   "p": "te",
+   "i": 15.375,
+   "f": 15.575
+  },
+  {
+   "p": "guarda",
+   "i": 15.575,
+   "f": 15.922
+  },
+  {
+   "p": "no",
+   "i": 15.922,
+   "f": 16.122
+  },
+  {
+   "p": "meio",
+   "i": 16.122,
+   "f": 16.322
+  },
+  {
+   "p": "dela.",
+   "i": 16.322,
+   "f": 16.67
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.51,
+   "f": 18.03
+  },
+  {
+   "p": "é",
+   "i": 18.4,
+   "f": 18.622
+  },
+  {
+   "p": "pra",
+   "i": 18.622,
+   "f": 18.843
+  },
+  {
+   "p": "ti",
+   "i": 18.843,
+   "f": 19.065
+  },
+  {
+   "p": "que",
+   "i": 19.065,
+   "f": 19.287
+  },
+  {
+   "p": "eu",
+   "i": 19.287,
+   "f": 19.508
+  },
+  {
+   "p": "corro",
+   "i": 19.508,
+   "f": 19.894
+  },
+  {
+   "p": "hoje.",
+   "i": 19.894,
+   "f": 20.28
+  },
+  {
+   "p": "Bom",
+   "i": 20.86,
+   "f": 21.17
+  },
+  {
+   "p": "dia.",
+   "i": 21.17,
+   "f": 21.48
+  },
+  {
+   "p": "Se",
+   "i": 21.48,
+   "f": 21.79
+  },
+  {
+   "p": "você",
+   "i": 21.79,
+   "f": 22.33
+  },
+  {
+   "p": "recebe,",
+   "i": 22.33,
+   "f": 23.1
+  },
+  {
+   "p": "escreve",
+   "i": 23.45,
+   "f": 24.126
+  },
+  {
+   "p": "amém.",
+   "i": 24.126,
+   "f": 24.6
+  },
+  {
+   "p": "E",
+   "i": 25.06,
+   "f": 25.23
+  },
+  {
+   "p": "manda",
+   "i": 25.23,
+   "f": 25.525
+  },
+  {
+   "p": "esse",
+   "i": 25.525,
+   "f": 25.821,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 25.821,
+   "f": 25.991
+  },
+  {
+   "p": "dia",
+   "i": 25.991,
+   "f": 26.161
+  },
+  {
+   "p": "pra",
+   "i": 26.161,
+   "f": 26.331,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 26.331,
+   "f": 26.626
+  },
+  {
+   "p": "que",
+   "i": 26.626,
+   "f": 26.796,
+   "q": true
+  },
+  {
+   "p": "está",
+   "i": 26.796,
+   "f": 27.092
+  },
+  {
+   "p": "enfrentando",
+   "i": 27.092,
+   "f": 27.639
+  },
+  {
+   "p": "um",
+   "i": 27.639,
+   "f": 27.809,
+   "q": true
+  },
+  {
+   "p": "problema.",
+   "i": 27.809,
+   "f": 28.23
+  }
+ ],
+ "versiculo": {
+  "de": 11,
+  "ate": 27,
+  "referencia": "Provérbios 18:10"
+ },
+ "fecho": {
+  "inicio": 28.85,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "O nome do SENHOR é uma torre forte; o justo correrá até ele, e ficará seguro.",
+   "referencia": "Provérbios 18:10"
+  }
+ ],
+ "roteiro": "Quando o problema chega, que nome você chama primeiro? Salomão escreveu: O nome do Senhor é uma torre forte; o justo correrá até ele, e ficará seguro. A torre não acaba com a tempestade... ela te guarda no meio dela. Senhor, é pra ti que eu corro hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que está enfrentando um problema.",
+ "gancho": {
+  "palavras": 9
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "voz": "oracao/2026-12-21-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 37.39,
+ "clipes": [
+  "oracao/banco-manha/5974539.mp4",
+  "oracao/banco-manha/12008400.mp4",
+  "oracao/banco-manha/6860448.mp4",
+  "oracao/banco-manha/15499818.mp4",
+  "oracao/banco-manha/6860760.mp4",
+  "oracao/banco-manha/16399682.mp4",
+  "oracao/banco-manha/6503215.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.3,
+  7.7,
+  14.95,
+  22.5,
+  26.6,
+  30.55
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Segunda-feira, 21 de dezembro",
+ "palavras": [
+  {
+   "p": "Presente,",
+   "i": 0.0,
+   "f": 1.635
+  },
+  {
+   "p": "ceia,",
+   "i": 1.635,
+   "f": 2.295
+  },
+  {
+   "p": "visita...",
+   "i": 2.295,
+   "f": 3.93
+  },
+  {
+   "p": "e",
+   "i": 4.51,
+   "f": 4.743
+  },
+  {
+   "p": "a",
+   "i": 4.743,
+   "f": 4.977
+  },
+  {
+   "p": "paz,",
+   "i": 4.977,
+   "f": 5.21
+  },
+  {
+   "p": "onde",
+   "i": 5.8,
+   "f": 6.18
+  },
+  {
+   "p": "ficou?",
+   "i": 6.18,
+   "f": 6.56
+  },
+  {
+   "p": "O",
+   "i": 7.87,
+   "f": 8.101
+  },
+  {
+   "p": "profeta",
+   "i": 8.101,
+   "f": 8.674
+  },
+  {
+   "p": "Isaías",
+   "i": 8.674,
+   "f": 9.077,
+   "q": true
+  },
+  {
+   "p": "escreveu:",
+   "i": 9.077,
+   "f": 9.65
+  },
+  {
+   "p": "Tu",
+   "i": 10.14,
+   "f": 10.389
+  },
+  {
+   "p": "guardarás",
+   "i": 10.389,
+   "f": 11.007
+  },
+  {
+   "p": "em",
+   "i": 11.007,
+   "f": 11.256
+  },
+  {
+   "p": "completa",
+   "i": 11.256,
+   "f": 11.874
+  },
+  {
+   "p": "paz",
+   "i": 11.874,
+   "f": 12.123
+  },
+  {
+   "p": "aquele",
+   "i": 12.123,
+   "f": 12.741
+  },
+  {
+   "p": "que",
+   "i": 12.741,
+   "f": 12.99
+  },
+  {
+   "p": "tem",
+   "i": 12.99,
+   "f": 13.239
+  },
+  {
+   "p": "firme",
+   "i": 13.239,
+   "f": 13.673
+  },
+  {
+   "p": "entendimento,",
+   "i": 13.673,
+   "f": 14.66
+  },
+  {
+   "p": "pois",
+   "i": 15.16,
+   "f": 15.317
+  },
+  {
+   "p": "ele",
+   "i": 15.317,
+   "f": 15.591
+  },
+  {
+   "p": "confia",
+   "i": 15.591,
+   "f": 15.865
+  },
+  {
+   "p": "em",
+   "i": 15.865,
+   "f": 16.023
+  },
+  {
+   "p": "ti.",
+   "i": 16.023,
+   "f": 16.18
+  },
+  {
+   "p": "Paz",
+   "i": 17.55,
+   "f": 17.697
+  },
+  {
+   "p": "não",
+   "i": 17.697,
+   "f": 17.845
+  },
+  {
+   "p": "é",
+   "i": 17.845,
+   "f": 17.992
+  },
+  {
+   "p": "a",
+   "i": 17.992,
+   "f": 18.14
+  },
+  {
+   "p": "casa",
+   "i": 18.14,
+   "f": 18.396
+  },
+  {
+   "p": "em",
+   "i": 18.396,
+   "f": 18.543
+  },
+  {
+   "p": "ordem...",
+   "i": 18.543,
+   "f": 18.8,
+   "j": true
+  },
+  {
+   "p": "é",
+   "i": 19.65,
+   "f": 19.908
+  },
+  {
+   "p": "a",
+   "i": 19.908,
+   "f": 20.166
+  },
+  {
+   "p": "cabeça",
+   "i": 20.166,
+   "f": 20.805
+  },
+  {
+   "p": "firme",
+   "i": 20.805,
+   "f": 21.254
+  },
+  {
+   "p": "em",
+   "i": 21.254,
+   "f": 21.512
+  },
+  {
+   "p": "Deus.",
+   "i": 21.512,
+   "f": 21.77
+  },
+  {
+   "p": "Senhor,",
+   "i": 23.01,
+   "f": 23.44
+  },
+  {
+   "p": "guarda",
+   "i": 24.04,
+   "f": 24.375
+  },
+  {
+   "p": "a",
+   "i": 24.375,
+   "f": 24.568,
+   "q": true
+  },
+  {
+   "p": "minha",
+   "i": 24.568,
+   "f": 24.904
+  },
+  {
+   "p": "paz",
+   "i": 24.904,
+   "f": 25.096
+  },
+  {
+   "p": "nessa",
+   "i": 25.096,
+   "f": 25.432,
+   "q": true
+  },
+  {
+   "p": "correria.",
+   "i": 25.432,
+   "f": 25.91
+  },
+  {
+   "p": "Bom",
+   "i": 26.81,
+   "f": 27.075
+  },
+  {
+   "p": "dia.",
+   "i": 27.075,
+   "f": 27.34
+  },
+  {
+   "p": "Se",
+   "i": 28.16,
+   "f": 28.366
+  },
+  {
+   "p": "você",
+   "i": 28.366,
+   "f": 28.726
+  },
+  {
+   "p": "recebe,",
+   "i": 28.726,
+   "f": 29.238
+  },
+  {
+   "p": "escreve",
+   "i": 29.238,
+   "f": 29.751
+  },
+  {
+   "p": "amém.",
+   "i": 29.751,
+   "f": 30.11
+  },
+  {
+   "p": "E",
+   "i": 30.74,
+   "f": 30.9
+  },
+  {
+   "p": "manda",
+   "i": 30.9,
+   "f": 31.178
+  },
+  {
+   "p": "esse",
+   "i": 31.178,
+   "f": 31.457,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 31.457,
+   "f": 31.617
+  },
+  {
+   "p": "dia",
+   "i": 31.617,
+   "f": 31.777
+  },
+  {
+   "p": "pra",
+   "i": 31.777,
+   "f": 31.937,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 31.937,
+   "f": 32.215
+  },
+  {
+   "p": "que",
+   "i": 32.215,
+   "f": 32.375,
+   "q": true
+  },
+  {
+   "p": "não",
+   "i": 32.375,
+   "f": 32.535
+  },
+  {
+   "p": "para",
+   "i": 32.535,
+   "f": 32.813
+  },
+  {
+   "p": "um",
+   "i": 32.813,
+   "f": 32.973,
+   "q": true
+  },
+  {
+   "p": "minuto.",
+   "i": 32.973,
+   "f": 33.37
+  }
+ ],
+ "versiculo": {
+  "de": 12,
+  "ate": 27,
+  "referencia": "Isaías 26:3"
+ },
+ "fecho": {
+  "inicio": 33.99,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Tu guardarás em completa paz aquele que tem firme entendimento, pois ele confia em ti.",
+   "referencia": "Isaías 26:3"
+  }
+ ],
+ "roteiro": "Presente, ceia, visita... e a paz, onde ficou? O profeta Isaías escreveu: Tu guardarás em completa paz aquele que tem firme entendimento, pois ele confia em ti. Paz não é a casa em ordem... é a cabeça firme em Deus. Senhor, guarda a minha paz nessa correria. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que não para um minuto.",
+ "gancho": {
+  "palavras": 8
+ }
+}

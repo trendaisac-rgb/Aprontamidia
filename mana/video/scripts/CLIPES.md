@@ -20,7 +20,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - manha/14453759 (13.0 s): floresta com neblina
 - manha/14703275 (11.1 s): lago com neblina entre as árvores
 - manha/15365448 (13.0 s): ovelhas num bosque iluminado
-- manha/15499818 (13.0 s): sol nascendo sobre um rio com neblina
+- manha/15499818 (13.0 s): sol nascendo sobre um rio com neblina, céu dourado
 - manha/15499822 (13.0 s): sol nascendo sobre um rio com neblina (outro ângulo)
 - manha/15725823 (9.5 s): mulher abrindo os braços na janela, com café e velas na frente
 - manha/16399682 (9.4 s): sol nascendo atrás de um morro
@@ -29,7 +29,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - manha/18675414 (13.0 s): vale com neblina ao amanhecer
 - manha/19688504 (13.0 s): avenida ao amanhecer
 - manha/5199836 (13.0 s): mulher de óculos lendo a Bíblia aberta sobre a mesa, com uma caneca (lendo, não orando)
-- manha/5974539 (10.0 s): mulher apressada falando ao celular
+- manha/5974539 (10.0 s): mulher apressada falando ao celular, de bolsa na mão, na rua
 - manha/6381035 (10.0 s): mulher preocupada, com as mãos no rosto
 - manha/6503215 (13.0 s): duas pessoas de mãos dadas na neve
 - manha/6646056 (9.0 s): mulher caminhando no parque, de frente
