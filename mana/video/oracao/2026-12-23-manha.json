@@ -1,0 +1,356 @@
+{
+ "voz": "oracao/2026-12-23-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 28.66,
+ "clipes": [
+  "oracao/banco-manha/6381035.mp4",
+  "oracao/banco-manha/16817667.mp4",
+  "oracao/banco-manha/12863074.mp4",
+  "oracao/banco-manha/7218286.mp4",
+  "oracao/banco-manha/15725823.mp4",
+  "oracao/banco-manha/13988729.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.3,
+  8.65,
+  13.45,
+  17.2,
+  21.8
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Quarta-feira, 23 de dezembro",
+ "palavras": [
+  {
+   "p": "Tem",
+   "i": 0.0,
+   "f": 0.192
+  },
+  {
+   "p": "um",
+   "i": 0.192,
+   "f": 0.384
+  },
+  {
+   "p": "pedido",
+   "i": 0.384,
+   "f": 0.86
+  },
+  {
+   "p": "que",
+   "i": 0.86,
+   "f": 1.052
+  },
+  {
+   "p": "você",
+   "i": 1.052,
+   "f": 1.386
+  },
+  {
+   "p": "já",
+   "i": 1.386,
+   "f": 1.578
+  },
+  {
+   "p": "desistiu",
+   "i": 1.578,
+   "f": 2.054
+  },
+  {
+   "p": "de",
+   "i": 2.054,
+   "f": 2.246
+  },
+  {
+   "p": "fazer?",
+   "i": 2.246,
+   "f": 2.58
+  },
+  {
+   "p": "O",
+   "i": 3.55,
+   "f": 3.726
+  },
+  {
+   "p": "anjo",
+   "i": 3.726,
+   "f": 4.032
+  },
+  {
+   "p": "disse",
+   "i": 4.032,
+   "f": 4.338
+  },
+  {
+   "p": "a",
+   "i": 4.338,
+   "f": 4.514
+  },
+  {
+   "p": "Maria:",
+   "i": 4.514,
+   "f": 4.82
+  },
+  {
+   "p": "Pois",
+   "i": 5.41,
+   "f": 5.68
+  },
+  {
+   "p": "para",
+   "i": 5.68,
+   "f": 6.15
+  },
+  {
+   "p": "Deus",
+   "i": 6.15,
+   "f": 6.42
+  },
+  {
+   "p": "nada",
+   "i": 6.42,
+   "f": 6.89
+  },
+  {
+   "p": "será",
+   "i": 6.89,
+   "f": 7.36
+  },
+  {
+   "p": "impossível.",
+   "i": 7.36,
+   "f": 8.23
+  },
+  {
+   "p": "O",
+   "i": 9.04,
+   "f": 9.258
+  },
+  {
+   "p": "que",
+   "i": 9.258,
+   "f": 9.475
+  },
+  {
+   "p": "parece",
+   "i": 9.475,
+   "f": 10.016
+  },
+  {
+   "p": "tarde",
+   "i": 10.016,
+   "f": 10.394
+  },
+  {
+   "p": "demais",
+   "i": 10.394,
+   "f": 10.773
+  },
+  {
+   "p": "pra",
+   "i": 10.773,
+   "f": 10.991,
+   "q": true
+  },
+  {
+   "p": "você...",
+   "i": 10.991,
+   "f": 11.37
+  },
+  {
+   "p": "não",
+   "i": 11.85,
+   "f": 12.017
+  },
+  {
+   "p": "é",
+   "i": 12.017,
+   "f": 12.183
+  },
+  {
+   "p": "tarde",
+   "i": 12.183,
+   "f": 12.473
+  },
+  {
+   "p": "pra",
+   "i": 12.473,
+   "f": 12.64
+  },
+  {
+   "p": "ele.",
+   "i": 12.64,
+   "f": 12.93
+  },
+  {
+   "p": "Senhor,",
+   "i": 13.94,
+   "f": 14.354
+  },
+  {
+   "p": "eu",
+   "i": 14.354,
+   "f": 14.592
+  },
+  {
+   "p": "volto",
+   "i": 14.592,
+   "f": 15.006
+  },
+  {
+   "p": "a",
+   "i": 15.006,
+   "f": 15.244,
+   "q": true
+  },
+  {
+   "p": "te",
+   "i": 15.244,
+   "f": 15.482
+  },
+  {
+   "p": "pedir",
+   "i": 15.482,
+   "f": 15.896
+  },
+  {
+   "p": "hoje.",
+   "i": 15.896,
+   "f": 16.31,
+   "j": true
+  },
+  {
+   "p": "Bom",
+   "i": 17.48,
+   "f": 17.755
+  },
+  {
+   "p": "dia.",
+   "i": 17.755,
+   "f": 18.03
+  },
+  {
+   "p": "Se",
+   "i": 18.9,
+   "f": 19.178
+  },
+  {
+   "p": "você",
+   "i": 19.178,
+   "f": 19.663
+  },
+  {
+   "p": "recebe,",
+   "i": 19.663,
+   "f": 20.354
+  },
+  {
+   "p": "escreve",
+   "i": 20.354,
+   "f": 21.045
+  },
+  {
+   "p": "amém.",
+   "i": 21.045,
+   "f": 21.53
+  },
+  {
+   "p": "E",
+   "i": 22.08,
+   "f": 22.229
+  },
+  {
+   "p": "manda",
+   "i": 22.229,
+   "f": 22.488
+  },
+  {
+   "p": "esse",
+   "i": 22.488,
+   "f": 22.748,
+   "q": true
+  },
+  {
+   "p": "bom",
+   "i": 22.748,
+   "f": 22.897
+  },
+  {
+   "p": "dia",
+   "i": 22.897,
+   "f": 23.046
+  },
+  {
+   "p": "pra",
+   "i": 23.046,
+   "f": 23.194,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 23.194,
+   "f": 23.454
+  },
+  {
+   "p": "que",
+   "i": 23.454,
+   "f": 23.603,
+   "q": true
+  },
+  {
+   "p": "precisa",
+   "i": 23.603,
+   "f": 23.972
+  },
+  {
+   "p": "de",
+   "i": 23.972,
+   "f": 24.121,
+   "q": true
+  },
+  {
+   "p": "um",
+   "i": 24.121,
+   "f": 24.27
+  },
+  {
+   "p": "milagre.",
+   "i": 24.27,
+   "f": 24.64
+  }
+ ],
+ "versiculo": {
+  "de": 14,
+  "ate": 20,
+  "referencia": "Lucas 1:37"
+ },
+ "fecho": {
+  "inicio": 25.26,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Pois para Deus nada será impossível.",
+   "referencia": "Lucas 1:37"
+  }
+ ],
+ "roteiro": "Tem um pedido que você já desistiu de fazer? O anjo disse a Maria: Pois para Deus nada será impossível. O que parece tarde demais pra você... não é tarde pra ele. Senhor, eu volto a te pedir hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que precisa de um milagre.",
+ "gancho": {
+  "palavras": 9
+ }
+}

@@ -5,7 +5,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 
 ## manha
 
-- manha/11272939 (13.0 s): pessoa sentada numa cadeira na estrada, de costas, ao nascer do sol
+- manha/11272939 (13.0 s): pessoa numa cadeira de rodas na estrada, de costas, ao nascer do sol. NÃO USAR com fala de milagre, cura, impossível ou "tarde demais"
 - manha/12008400 (10.3 s): cortina com a luz da manhã
 - manha/12098241 (13.0 s): homem caminhando num campo com neblina
 - manha/12157798 (13.0 s): sol nascendo sobre um campo com neblina (não é café)
@@ -37,8 +37,8 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - manha/6860448 (13.0 s): mãos sobre uma Bíblia aberta na cama
 - manha/6860760 (13.0 s): mulher orando
 - manha/6860999 (13.0 s): mulher de jaqueta clara lendo a Bíblia sobre a mesa
-- manha/7218286 (13.0 s): mulher orando
-- manha/7220097 (13.0 s): mulher orando
+- manha/7218286 (13.0 s): mulher de cabelo escuro orando numa igreja, olhando pra cima
+- manha/7220097 (13.0 s): a mesma mulher de cabelo escuro orando numa igreja, de mãos juntas
 - manha/7597968 (10.0 s): mulher acordando com o celular na mão, na cama
 - manha/8233932 (10.4 s): mulher em pose de ioga diante do mar. NÃO USAR em oração
 - manha/8297921 (13.0 s): pai caminhando com a filha, puxando uma malinha

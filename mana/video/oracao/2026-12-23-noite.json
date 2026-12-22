@@ -1,0 +1,359 @@
+{
+ "voz": "oracao/2026-12-23-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 32.85,
+ "clipes": [
+  "oracao/banco-noite/20393311.mp4",
+  "oracao/banco-noite/8343577.mp4",
+  "oracao/banco-noite/15859889.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/12335094.mp4",
+  "oracao/banco-noite/13203979.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.4,
+  10.4,
+  16.7,
+  20.65,
+  25.55
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Quarta-feira, 23 de dezembro",
+ "palavras": [
+  {
+   "p": "Vai",
+   "i": 0.0,
+   "f": 0.235
+  },
+  {
+   "p": "faltar",
+   "i": 0.235,
+   "f": 0.643
+  },
+  {
+   "p": "alguém",
+   "i": 0.643,
+   "f": 1.052
+  },
+  {
+   "p": "na",
+   "i": 1.052,
+   "f": 1.287
+  },
+  {
+   "p": "sua",
+   "i": 1.287,
+   "f": 1.521
+  },
+  {
+   "p": "mesa",
+   "i": 1.521,
+   "f": 1.93
+  },
+  {
+   "p": "esse",
+   "i": 2.17,
+   "f": 2.555
+  },
+  {
+   "p": "Natal?",
+   "i": 2.555,
+   "f": 2.94
+  },
+  {
+   "p": "Jesus",
+   "i": 3.73,
+   "f": 4.37
+  },
+  {
+   "p": "disse:",
+   "i": 4.37,
+   "f": 5.01
+  },
+  {
+   "p": "Benditos",
+   "i": 5.3,
+   "f": 5.949
+  },
+  {
+   "p": "são",
+   "i": 5.949,
+   "f": 6.211
+  },
+  {
+   "p": "os",
+   "i": 6.211,
+   "f": 6.473
+  },
+  {
+   "p": "que",
+   "i": 6.473,
+   "f": 6.734
+  },
+  {
+   "p": "choram,",
+   "i": 6.734,
+   "f": 7.19
+  },
+  {
+   "p": "porque",
+   "i": 7.68,
+   "f": 8.181
+  },
+  {
+   "p": "eles",
+   "i": 8.181,
+   "f": 8.682
+  },
+  {
+   "p": "serão",
+   "i": 8.682,
+   "f": 9.183
+  },
+  {
+   "p": "consolados.",
+   "i": 9.183,
+   "f": 10.11
+  },
+  {
+   "p": "A",
+   "i": 10.66,
+   "f": 10.962
+  },
+  {
+   "p": "saudade",
+   "i": 10.962,
+   "f": 11.71
+  },
+  {
+   "p": "é",
+   "i": 11.95,
+   "f": 12.123,
+   "q": true
+  },
+  {
+   "p": "o",
+   "i": 12.123,
+   "f": 12.296
+  },
+  {
+   "p": "amor",
+   "i": 12.296,
+   "f": 12.596
+  },
+  {
+   "p": "que",
+   "i": 12.596,
+   "f": 12.769,
+   "q": true
+  },
+  {
+   "p": "ficou...",
+   "i": 12.769,
+   "f": 13.07
+  },
+  {
+   "p": "e",
+   "i": 13.8,
+   "f": 14.046
+  },
+  {
+   "p": "Deus",
+   "i": 14.046,
+   "f": 14.292
+  },
+  {
+   "p": "não",
+   "i": 14.292,
+   "f": 14.538,
+   "q": true
+  },
+  {
+   "p": "te",
+   "i": 14.538,
+   "f": 14.784
+  },
+  {
+   "p": "deixa",
+   "i": 14.784,
+   "f": 15.212
+  },
+  {
+   "p": "sozinho",
+   "i": 15.212,
+   "f": 15.822,
+   "q": true
+  },
+  {
+   "p": "nela.",
+   "i": 15.822,
+   "f": 16.25
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.15,
+   "f": 17.68
+  },
+  {
+   "p": "consola",
+   "i": 18.28,
+   "f": 18.743
+  },
+  {
+   "p": "o",
+   "i": 18.743,
+   "f": 18.93,
+   "q": true
+  },
+  {
+   "p": "meu",
+   "i": 18.93,
+   "f": 19.117
+  },
+  {
+   "p": "coração",
+   "i": 19.117,
+   "f": 19.58
+  },
+  {
+   "p": "essa",
+   "i": 19.58,
+   "f": 19.905,
+   "q": true
+  },
+  {
+   "p": "noite.",
+   "i": 19.905,
+   "f": 20.23
+  },
+  {
+   "p": "Boa",
+   "i": 21.1,
+   "f": 21.403
+  },
+  {
+   "p": "noite.",
+   "i": 21.403,
+   "f": 21.93
+  },
+  {
+   "p": "Se",
+   "i": 22.5,
+   "f": 22.772
+  },
+  {
+   "p": "você",
+   "i": 22.772,
+   "f": 23.245
+  },
+  {
+   "p": "recebe,",
+   "i": 23.245,
+   "f": 23.92
+  },
+  {
+   "p": "escreve",
+   "i": 24.17,
+   "f": 24.822
+  },
+  {
+   "p": "amém.",
+   "i": 24.822,
+   "f": 25.28
+  },
+  {
+   "p": "E",
+   "i": 25.86,
+   "f": 26.05
+  },
+  {
+   "p": "manda",
+   "i": 26.05,
+   "f": 26.38
+  },
+  {
+   "p": "pra",
+   "i": 26.38,
+   "f": 26.57,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 26.57,
+   "f": 26.9
+  },
+  {
+   "p": "que",
+   "i": 27.14,
+   "f": 27.31,
+   "q": true
+  },
+  {
+   "p": "vai",
+   "i": 27.31,
+   "f": 27.479
+  },
+  {
+   "p": "passar",
+   "i": 27.479,
+   "f": 27.775
+  },
+  {
+   "p": "o",
+   "i": 27.775,
+   "f": 27.944,
+   "q": true
+  },
+  {
+   "p": "Natal",
+   "i": 27.944,
+   "f": 28.239
+  },
+  {
+   "p": "com",
+   "i": 28.239,
+   "f": 28.409,
+   "q": true
+  },
+  {
+   "p": "saudade.",
+   "i": 28.409,
+   "f": 28.83
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 19,
+  "referencia": "Mateus 5:4"
+ },
+ "fecho": {
+  "inicio": 29.45,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Benditos são os que choram, porque eles serão consolados.",
+   "referencia": "Mateus 5:4"
+  }
+ ],
+ "roteiro": "Vai faltar alguém na sua mesa esse Natal? Jesus disse: Benditos são os que choram, porque eles serão consolados. A saudade é o amor que ficou... e Deus não te deixa sozinho nela. Senhor, consola o meu coração essa noite. Boa noite. Se você recebe, escreve amém. E manda pra alguém que vai passar o Natal com saudade.",
+ "gancho": {
+  "palavras": 8
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "voz": "oracao/2026-12-24-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 40.03,
+ "clipes": [
+  "oracao/banco-noite/14813142.mp4",
+  "oracao/banco-noite/12335094.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/15634329.mp4",
+  "oracao/banco-noite/19675280.mp4",
+  "oracao/banco-noite/15215243.mp4",
+  "oracao/banco-noite/10489477.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.15,
+  7.6,
+  14.65,
+  20.1,
+  23.9,
+  28.6,
+  34.35
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Quinta-feira, 24 de dezembro",
+ "palavras": [
+  {
+   "p": "Antes",
+   "i": 0.0,
+   "f": 0.498
+  },
+  {
+   "p": "da",
+   "i": 0.498,
+   "f": 0.784
+  },
+  {
+   "p": "ceia...",
+   "i": 0.784,
+   "f": 1.07
+  },
+  {
+   "p": "lembra",
+   "i": 1.75,
+   "f": 2.12
+  },
+  {
+   "p": "por",
+   "i": 2.12,
+   "f": 2.332
+  },
+  {
+   "p": "que",
+   "i": 2.332,
+   "f": 2.544
+  },
+  {
+   "p": "essa",
+   "i": 2.544,
+   "f": 2.914
+  },
+  {
+   "p": "noite",
+   "i": 2.914,
+   "f": 3.283
+  },
+  {
+   "p": "existe?",
+   "i": 3.283,
+   "f": 3.81
+  },
+  {
+   "p": "Séculos",
+   "i": 4.43,
+   "f": 5.253
+  },
+  {
+   "p": "antes,",
+   "i": 5.253,
+   "f": 5.83
+  },
+  {
+   "p": "Isaías",
+   "i": 6.03,
+   "f": 6.529
+  },
+  {
+   "p": "escreveu:",
+   "i": 6.529,
+   "f": 7.24
+  },
+  {
+   "p": "Porque",
+   "i": 7.89,
+   "f": 8.264
+  },
+  {
+   "p": "um",
+   "i": 8.264,
+   "f": 8.479
+  },
+  {
+   "p": "menino",
+   "i": 8.479,
+   "f": 9.011
+  },
+  {
+   "p": "nos",
+   "i": 9.011,
+   "f": 9.226
+  },
+  {
+   "p": "nasceu,",
+   "i": 9.226,
+   "f": 9.6
+  },
+  {
+   "p": "um",
+   "i": 10.08,
+   "f": 10.302
+  },
+  {
+   "p": "filho",
+   "i": 10.302,
+   "f": 10.689
+  },
+  {
+   "p": "nos",
+   "i": 10.689,
+   "f": 10.911
+  },
+  {
+   "p": "foi",
+   "i": 10.911,
+   "f": 11.133
+  },
+  {
+   "p": "dado;",
+   "i": 11.133,
+   "f": 11.52
+  },
+  {
+   "p": "e",
+   "i": 12.09,
+   "f": 12.299
+  },
+  {
+   "p": "o",
+   "i": 12.299,
+   "f": 12.509
+  },
+  {
+   "p": "governo",
+   "i": 12.509,
+   "f": 13.028
+  },
+  {
+   "p": "está",
+   "i": 13.028,
+   "f": 13.392
+  },
+  {
+   "p": "sobre",
+   "i": 13.392,
+   "f": 13.756
+  },
+  {
+   "p": "seus",
+   "i": 13.756,
+   "f": 13.966
+  },
+  {
+   "p": "ombros;",
+   "i": 13.966,
+   "f": 14.33
+  },
+  {
+   "p": "e",
+   "i": 14.99,
+   "f": 15.207
+  },
+  {
+   "p": "seu",
+   "i": 15.207,
+   "f": 15.425
+  },
+  {
+   "p": "nome",
+   "i": 15.425,
+   "f": 15.803
+  },
+  {
+   "p": "se",
+   "i": 15.803,
+   "f": 16.02
+  },
+  {
+   "p": "chama",
+   "i": 16.02,
+   "f": 16.399
+  },
+  {
+   "p": "Maravilhoso,",
+   "i": 16.399,
+   "f": 17.26
+  },
+  {
+   "p": "Conselheiro,",
+   "i": 17.58,
+   "f": 18.34
+  },
+  {
+   "p": "Deus",
+   "i": 19.02,
+   "f": 19.316
+  },
+  {
+   "p": "Forte,",
+   "i": 19.316,
+   "f": 19.83
+  },
+  {
+   "p": "Pai",
+   "i": 20.33,
+   "f": 20.543,
+   "q": true
+  },
+  {
+   "p": "da",
+   "i": 20.543,
+   "f": 20.756
+  },
+  {
+   "p": "Eternidade,",
+   "i": 20.756,
+   "f": 21.6
+  },
+  {
+   "p": "Príncipe",
+   "i": 22.16,
+   "f": 22.858,
+   "j": true
+  },
+  {
+   "p": "da",
+   "i": 22.858,
+   "f": 23.139
+  },
+  {
+   "p": "Paz.",
+   "i": 23.139,
+   "f": 23.42
+  },
+  {
+   "p": "Senhor,",
+   "i": 24.3,
+   "f": 24.67
+  },
+  {
+   "p": "seja",
+   "i": 24.67,
+   "f": 25.04
+  },
+  {
+   "p": "bem-vindo",
+   "i": 25.04,
+   "f": 25.567
+  },
+  {
+   "p": "na",
+   "i": 25.567,
+   "f": 25.78,
+   "q": true
+  },
+  {
+   "p": "minha",
+   "i": 25.78,
+   "f": 26.15
+  },
+  {
+   "p": "casa",
+   "i": 26.15,
+   "f": 26.52
+  },
+  {
+   "p": "essa",
+   "i": 26.52,
+   "f": 26.89,
+   "q": true
+  },
+  {
+   "p": "noite.",
+   "i": 26.89,
+   "f": 27.26
+  },
+  {
+   "p": "Boa",
+   "i": 28.94,
+   "f": 29.199
+  },
+  {
+   "p": "noite...",
+   "i": 29.199,
+   "f": 29.65
+  },
+  {
+   "p": "e",
+   "i": 30.11,
+   "f": 30.309
+  },
+  {
+   "p": "feliz",
+   "i": 30.309,
+   "f": 30.654
+  },
+  {
+   "p": "Natal.",
+   "i": 30.654,
+   "f": 31.0
+  },
+  {
+   "p": "Se",
+   "i": 31.85,
+   "f": 32.043
+  },
+  {
+   "p": "você",
+   "i": 32.043,
+   "f": 32.38
+  },
+  {
+   "p": "recebe,",
+   "i": 32.38,
+   "f": 32.86
+  },
+  {
+   "p": "escreve",
+   "i": 33.23,
+   "f": 33.759
+  },
+  {
+   "p": "amém.",
+   "i": 33.759,
+   "f": 34.13
+  },
+  {
+   "p": "E",
+   "i": 34.6,
+   "f": 34.771
+  },
+  {
+   "p": "manda",
+   "i": 34.771,
+   "f": 35.07
+  },
+  {
+   "p": "pra",
+   "i": 35.07,
+   "f": 35.241
+  },
+  {
+   "p": "quem",
+   "i": 35.241,
+   "f": 35.413
+  },
+  {
+   "p": "você",
+   "i": 35.413,
+   "f": 35.711
+  },
+  {
+   "p": "ama.",
+   "i": 35.711,
+   "f": 36.01
+  }
+ ],
+ "versiculo": {
+  "de": 13,
+  "ate": 45,
+  "referencia": "Isaías 9:6"
+ },
+ "fecho": {
+  "inicio": 36.63,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Porque um menino nos nasceu, um filho nos foi dado; e o governo está sobre seus ombros; e seu nome se chama Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.",
+   "referencia": "Isaías 9:6"
+  }
+ ],
+ "roteiro": "Antes da ceia... lembra por que essa noite existe? Séculos antes, Isaías escreveu: Porque um menino nos nasceu, um filho nos foi dado; e o governo está sobre seus ombros; e seu nome se chama Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz. Senhor, seja bem-vindo na minha casa essa noite. Boa noite... e feliz Natal. Se você recebe, escreve amém. E manda pra quem você ama.",
+ "gancho": {
+  "palavras": 9
+ }
+}
