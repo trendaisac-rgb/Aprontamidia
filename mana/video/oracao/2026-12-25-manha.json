@@ -1,0 +1,417 @@
+{
+ "voz": "oracao/2026-12-25-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 36.61,
+ "clipes": [
+  "oracao/banco-manha/18675414.mp4",
+  "oracao/banco-manha/15499818.mp4",
+  "oracao/banco-manha/12098241.mp4",
+  "oracao/banco-manha/15365448.mp4",
+  "oracao/banco-manha/7220097.mp4",
+  "oracao/banco-manha/14235938.mp4",
+  "oracao/banco-manha/8297921.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.4,
+  8.5,
+  13.35,
+  18.15,
+  22.05,
+  28.43
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Sexta-feira, 25 de dezembro",
+ "palavras": [
+  {
+   "p": "Sabe",
+   "i": 0.0,
+   "f": 0.394
+  },
+  {
+   "p": "o",
+   "i": 0.394,
+   "f": 0.62
+  },
+  {
+   "p": "que",
+   "i": 0.62,
+   "f": 0.847
+  },
+  {
+   "p": "os",
+   "i": 0.847,
+   "f": 1.073
+  },
+  {
+   "p": "anjos",
+   "i": 1.073,
+   "f": 1.467
+  },
+  {
+   "p": "disseram",
+   "i": 1.467,
+   "f": 2.028
+  },
+  {
+   "p": "quando",
+   "i": 2.028,
+   "f": 2.422
+  },
+  {
+   "p": "Jesus",
+   "i": 2.422,
+   "f": 2.816
+  },
+  {
+   "p": "nasceu?",
+   "i": 2.816,
+   "f": 3.21
+  },
+  {
+   "p": "Eles",
+   "i": 3.55,
+   "f": 4.082
+  },
+  {
+   "p": "louvavam",
+   "i": 4.082,
+   "f": 4.841
+  },
+  {
+   "p": "a",
+   "i": 4.841,
+   "f": 5.147,
+   "q": true
+  },
+  {
+   "p": "Deus,",
+   "i": 5.147,
+   "f": 5.453
+  },
+  {
+   "p": "dizendo:",
+   "i": 5.453,
+   "f": 6.212
+  },
+  {
+   "p": "Glória",
+   "i": 6.212,
+   "f": 6.744
+  },
+  {
+   "p": "nas",
+   "i": 6.744,
+   "f": 7.05
+  },
+  {
+   "p": "alturas",
+   "i": 7.05,
+   "f": 7.808
+  },
+  {
+   "p": "a",
+   "i": 7.808,
+   "f": 8.114
+  },
+  {
+   "p": "Deus,",
+   "i": 8.114,
+   "f": 8.42
+  },
+  {
+   "p": "paz",
+   "i": 8.66,
+   "f": 8.967
+  },
+  {
+   "p": "na",
+   "i": 8.967,
+   "f": 9.275
+  },
+  {
+   "p": "terra,",
+   "i": 9.275,
+   "f": 9.81
+  },
+  {
+   "p": "e",
+   "i": 10.27,
+   "f": 10.519
+  },
+  {
+   "p": "aos",
+   "i": 10.519,
+   "f": 10.769
+  },
+  {
+   "p": "seres",
+   "i": 10.769,
+   "f": 11.203
+  },
+  {
+   "p": "humanos",
+   "i": 11.203,
+   "f": 11.822
+  },
+  {
+   "p": "boa",
+   "i": 11.822,
+   "f": 12.071
+  },
+  {
+   "p": "vontade.",
+   "i": 12.071,
+   "f": 12.69
+  },
+  {
+   "p": "A",
+   "i": 13.51,
+   "f": 13.677
+  },
+  {
+   "p": "paz",
+   "i": 13.677,
+   "f": 13.845
+  },
+  {
+   "p": "que",
+   "i": 13.845,
+   "f": 14.012
+  },
+  {
+   "p": "você",
+   "i": 14.012,
+   "f": 14.304
+  },
+  {
+   "p": "pediu",
+   "i": 14.304,
+   "f": 14.595
+  },
+  {
+   "p": "o",
+   "i": 14.595,
+   "f": 14.763,
+   "q": true
+  },
+  {
+   "p": "ano",
+   "i": 14.763,
+   "f": 15.054
+  },
+  {
+   "p": "inteiro...",
+   "i": 15.054,
+   "f": 15.47
+  },
+  {
+   "p": "chegou",
+   "i": 15.9,
+   "f": 16.258
+  },
+  {
+   "p": "numa",
+   "i": 16.258,
+   "f": 16.617
+  },
+  {
+   "p": "manjedoura.",
+   "i": 16.617,
+   "f": 17.28
+  },
+  {
+   "p": "Senhor,",
+   "i": 18.3,
+   "f": 18.78
+  },
+  {
+   "p": "que",
+   "i": 19.19,
+   "f": 19.406
+  },
+  {
+   "p": "a",
+   "i": 19.406,
+   "f": 19.622
+  },
+  {
+   "p": "tua",
+   "i": 19.622,
+   "f": 19.839
+  },
+  {
+   "p": "paz",
+   "i": 19.839,
+   "f": 20.055
+  },
+  {
+   "p": "encha",
+   "i": 20.055,
+   "f": 20.431
+  },
+  {
+   "p": "a",
+   "i": 20.431,
+   "f": 20.647,
+   "q": true
+  },
+  {
+   "p": "minha",
+   "i": 20.647,
+   "f": 21.024
+  },
+  {
+   "p": "casa.",
+   "i": 21.024,
+   "f": 21.4
+  },
+  {
+   "p": "Bom",
+   "i": 22.22,
+   "f": 22.805
+  },
+  {
+   "p": "dia...",
+   "i": 22.805,
+   "f": 23.39
+  },
+  {
+   "p": "e",
+   "i": 23.66,
+   "f": 23.89
+  },
+  {
+   "p": "feliz",
+   "i": 23.89,
+   "f": 24.29
+  },
+  {
+   "p": "Natal.",
+   "i": 24.29,
+   "f": 24.69
+  },
+  {
+   "p": "Se",
+   "i": 25.68,
+   "f": 25.858
+  },
+  {
+   "p": "você",
+   "i": 25.858,
+   "f": 26.168
+  },
+  {
+   "p": "recebe,",
+   "i": 26.168,
+   "f": 26.61
+  },
+  {
+   "p": "escreve",
+   "i": 27.03,
+   "f": 27.518
+  },
+  {
+   "p": "amém.",
+   "i": 27.518,
+   "f": 27.86
+  },
+  {
+   "p": "E",
+   "i": 28.58,
+   "f": 28.804
+  },
+  {
+   "p": "manda",
+   "i": 28.804,
+   "f": 29.193
+  },
+  {
+   "p": "esse",
+   "i": 29.193,
+   "f": 29.582
+  },
+  {
+   "p": "bom",
+   "i": 29.582,
+   "f": 29.806
+  },
+  {
+   "p": "dia",
+   "i": 29.806,
+   "f": 30.03
+  },
+  {
+   "p": "pra",
+   "i": 30.03,
+   "f": 30.254
+  },
+  {
+   "p": "alguém",
+   "i": 30.254,
+   "f": 30.643
+  },
+  {
+   "p": "que",
+   "i": 30.643,
+   "f": 30.867
+  },
+  {
+   "p": "você",
+   "i": 30.867,
+   "f": 31.256,
+   "q": true
+  },
+  {
+   "p": "queria",
+   "i": 31.256,
+   "f": 31.645
+  },
+  {
+   "p": "abraçar",
+   "i": 31.645,
+   "f": 32.201,
+   "q": true
+  },
+  {
+   "p": "hoje.",
+   "i": 32.201,
+   "f": 32.59
+  }
+ ],
+ "versiculo": {
+  "de": 14,
+  "ate": 28,
+  "referencia": "Lucas 2:14"
+ },
+ "fecho": {
+  "inicio": 33.21,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Glória nas alturas a Deus, paz na terra, e aos seres humanos boa vontade.",
+   "referencia": "Lucas 2:14"
+  }
+ ],
+ "roteiro": "Sabe o que os anjos disseram quando Jesus nasceu? Eles louvavam a Deus, dizendo: Glória nas alturas a Deus, paz na terra, e aos seres humanos boa vontade. A paz que você pediu o ano inteiro... chegou numa manjedoura. Senhor, que a tua paz encha a minha casa. Bom dia... e feliz Natal. Se você recebe, escreve amém. E manda esse bom dia pra alguém que você queria abraçar hoje.",
+ "gancho": {
+  "palavras": 9
+ }
+}

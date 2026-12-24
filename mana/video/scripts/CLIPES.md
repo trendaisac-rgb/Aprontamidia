@@ -33,7 +33,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - manha/6381035 (10.0 s): mulher preocupada, com as mãos no rosto
 - manha/6503215 (13.0 s): duas pessoas de mãos dadas na neve
 - manha/6646056 (9.0 s): mulher caminhando no parque, de frente
-- manha/6693824 (13.0 s): mulher sentada diante de uma janela grande
+- manha/6693824 (13.0 s): mulher de pijama branco sentada no parapeito de uma janela grande, tomando café, com prédios ao fundo (cena de cidade, não combina com fala de campo ou manjedoura)
 - manha/6860448 (13.0 s): mãos sobre uma Bíblia aberta na cama
 - manha/6860760 (13.0 s): mulher orando
 - manha/6860999 (13.0 s): mulher de jaqueta clara lendo a Bíblia sobre a mesa
@@ -41,7 +41,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - manha/7220097 (13.0 s): a mesma mulher de cabelo escuro orando numa igreja, de mãos juntas
 - manha/7597968 (10.0 s): mulher acordando com o celular na mão, na cama
 - manha/8233932 (10.4 s): mulher em pose de ioga diante do mar. NÃO USAR em oração
-- manha/8297921 (13.0 s): pai caminhando com a filha, puxando uma malinha
+- manha/8297921 (13.0 s): pai com a filha e uma malinha numa estação, com uma pessoa de máscara ao fundo
 - manha/8298066 (12.8 s): mulher se espreguiçando na cama ao acordar
 
 ## noite
@@ -58,18 +58,18 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - noite/15215243 (13.0 s): cortina com luz por trás
 - noite/15634329 (13.0 s): mar ao entardecer
 - noite/15859889 (10.4 s): casa iluminada vista de cima, ao anoitecer
-- noite/16839840 (8.1 s): notebook entre velas e café
+- noite/16839840 (8.1 s): notebook com a tela acesa (imagem colorida), velas vermelhas e café, num quarto escuro
 - noite/16998437 (9.0 s): céu estrelado sobre uma praia, com um carro e duas pessoas de longe
 - noite/17119564 (13.0 s): luzes da cidade à noite
 - noite/19095583 (10.3 s): vela na janela com chuva
 - noite/19675280 (11.5 s): porta iluminada à noite
 - noite/20393311 (13.0 s): velas numa janela, com luz de dia lá fora
-- noite/6173759 (13.0 s): silhueta de um homem caminhando no fim do dia
+- noite/6173759 (13.0 s): silhueta de um homem no pôr do sol. Perto de 3,5 s ele se abaixa com a mão estendida, como quem brinca de pegar o sol... usar só os 3 primeiros segundos
 - noite/6227239 (12.5 s): vela que vira labareda depois de 3,5 s. NÃO USAR
 - noite/6297714 (10.0 s): enfermeira cansada olhando a chuva pela janela
-- noite/6598883 (13.0 s): mulher deitada sorrindo com o celular na cama
+- noite/6598883 (13.0 s): mulher deitada sorrindo com o celular na cama, abajur azulado (boa pro trecho de mandar a mensagem)
 - noite/6624511 (10.0 s): mão no ombro de alguém
-- noite/6670423 (9.2 s): mulher preocupada à noite
+- noite/6670423 (9.2 s): mulher com o rosto encostado no vidro, triste e cansada, à noite
 - noite/6718232 (13.0 s): mulher dormindo (a câmera sai dela depois de uns 6 s)
 - noite/7593903 (10.0 s): mulher dormindo só até 4,5 s, depois acorda e pega o despertador
 - noite/8343577 (13.0 s): mãe abraçando a filha

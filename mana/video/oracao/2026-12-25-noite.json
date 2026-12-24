@@ -1,0 +1,364 @@
+{
+ "voz": "oracao/2026-12-25-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 33.43,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/10879862.mp4",
+  "oracao/banco-noite/8343577.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/6718232.mp4",
+  "oracao/banco-noite/12456660.mp4",
+  "oracao/banco-noite/6598883.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.44,
+  11.37,
+  14.09,
+  17.48,
+  22.35,
+  26.88
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Sexta-feira, 25 de dezembro",
+ "palavras": [
+  {
+   "p": "A",
+   "i": 0.0,
+   "f": 0.257
+  },
+  {
+   "p": "casa",
+   "i": 0.257,
+   "f": 0.703
+  },
+  {
+   "p": "esvaziou",
+   "i": 0.703,
+   "f": 1.34
+  },
+  {
+   "p": "e",
+   "i": 1.65,
+   "f": 1.833
+  },
+  {
+   "p": "o",
+   "i": 1.833,
+   "f": 2.016
+  },
+  {
+   "p": "cansaço",
+   "i": 2.016,
+   "f": 2.471
+  },
+  {
+   "p": "chegou?",
+   "i": 2.471,
+   "f": 2.79
+  },
+  {
+   "p": "O",
+   "i": 3.59,
+   "f": 3.946
+  },
+  {
+   "p": "salmo",
+   "i": 3.946,
+   "f": 4.564
+  },
+  {
+   "p": "diz:",
+   "i": 4.564,
+   "f": 4.92
+  },
+  {
+   "p": "Minha",
+   "i": 5.38,
+   "f": 5.805
+  },
+  {
+   "p": "alma,",
+   "i": 5.805,
+   "f": 6.23
+  },
+  {
+   "p": "volta",
+   "i": 6.61,
+   "f": 7.021
+  },
+  {
+   "p": "ao",
+   "i": 7.021,
+   "f": 7.258
+  },
+  {
+   "p": "teu",
+   "i": 7.258,
+   "f": 7.494
+  },
+  {
+   "p": "descanso,",
+   "i": 7.494,
+   "f": 8.08
+  },
+  {
+   "p": "pois",
+   "i": 8.7,
+   "f": 8.9
+  },
+  {
+   "p": "o",
+   "i": 8.9,
+   "f": 9.099
+  },
+  {
+   "p": "Senhor",
+   "i": 9.099,
+   "f": 9.446,
+   "t": "SENHOR"
+  },
+  {
+   "p": "tem",
+   "i": 9.446,
+   "f": 9.646
+  },
+  {
+   "p": "te",
+   "i": 9.646,
+   "f": 9.845
+  },
+  {
+   "p": "tratado",
+   "i": 9.845,
+   "f": 10.34
+  },
+  {
+   "p": "bem.",
+   "i": 10.34,
+   "f": 10.54
+  },
+  {
+   "p": "Você",
+   "i": 11.52,
+   "f": 11.875
+  },
+  {
+   "p": "cuidou",
+   "i": 11.875,
+   "f": 12.23
+  },
+  {
+   "p": "de",
+   "i": 12.23,
+   "f": 12.434,
+   "q": true
+  },
+  {
+   "p": "todo",
+   "i": 12.434,
+   "f": 12.79
+  },
+  {
+   "p": "mundo",
+   "i": 12.79,
+   "f": 13.145
+  },
+  {
+   "p": "hoje...",
+   "i": 13.145,
+   "f": 13.5,
+   "q": true
+  },
+  {
+   "p": "agora",
+   "i": 14.24,
+   "f": 14.7
+  },
+  {
+   "p": "deixa",
+   "i": 15.17,
+   "f": 15.493
+  },
+  {
+   "p": "Deus",
+   "i": 15.493,
+   "f": 15.679
+  },
+  {
+   "p": "cuidar",
+   "i": 15.679,
+   "f": 16.001,
+   "q": true
+  },
+  {
+   "p": "de",
+   "i": 16.001,
+   "f": 16.187
+  },
+  {
+   "p": "você.",
+   "i": 16.187,
+   "f": 16.51
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.63,
+   "f": 18.15
+  },
+  {
+   "p": "eu",
+   "i": 18.97,
+   "f": 19.207
+  },
+  {
+   "p": "entrego",
+   "i": 19.207,
+   "f": 19.796
+  },
+  {
+   "p": "o",
+   "i": 19.796,
+   "f": 20.033,
+   "q": true
+  },
+  {
+   "p": "meu",
+   "i": 20.033,
+   "f": 20.27
+  },
+  {
+   "p": "cansaço",
+   "i": 20.27,
+   "f": 20.859
+  },
+  {
+   "p": "em",
+   "i": 20.859,
+   "f": 21.096,
+   "q": true
+  },
+  {
+   "p": "tuas",
+   "i": 21.096,
+   "f": 21.333
+  },
+  {
+   "p": "mãos.",
+   "i": 21.333,
+   "f": 21.57
+  },
+  {
+   "p": "Boa",
+   "i": 22.5,
+   "f": 22.777
+  },
+  {
+   "p": "noite.",
+   "i": 22.777,
+   "f": 23.26
+  },
+  {
+   "p": "Se",
+   "i": 24.2,
+   "f": 24.43
+  },
+  {
+   "p": "você",
+   "i": 24.43,
+   "f": 24.83
+  },
+  {
+   "p": "recebe,",
+   "i": 24.83,
+   "f": 25.4
+  },
+  {
+   "p": "escreve",
+   "i": 25.4,
+   "f": 25.97
+  },
+  {
+   "p": "amém.",
+   "i": 25.97,
+   "f": 26.37
+  },
+  {
+   "p": "E",
+   "i": 27.03,
+   "f": 27.211
+  },
+  {
+   "p": "manda",
+   "i": 27.211,
+   "f": 27.525
+  },
+  {
+   "p": "pra",
+   "i": 27.525,
+   "f": 27.705
+  },
+  {
+   "p": "quem",
+   "i": 27.705,
+   "f": 27.886
+  },
+  {
+   "p": "cozinhou",
+   "i": 27.886,
+   "f": 28.334
+  },
+  {
+   "p": "pra",
+   "i": 28.334,
+   "f": 28.514,
+   "q": true
+  },
+  {
+   "p": "família",
+   "i": 28.514,
+   "f": 28.962
+  },
+  {
+   "p": "inteira.",
+   "i": 28.962,
+   "f": 29.41
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 23,
+  "referencia": "Salmos 116:7"
+ },
+ "fecho": {
+  "inicio": 30.03,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Minha alma, volta ao teu descanso, pois o SENHOR tem te tratado bem.",
+   "referencia": "Salmos 116:7"
+  }
+ ],
+ "roteiro": "A casa esvaziou e o cansaço chegou? O salmo diz: Minha alma, volta ao teu descanso, pois o Senhor tem te tratado bem. Você cuidou de todo mundo hoje... agora deixa Deus cuidar de você. Senhor, eu entrego o meu cansaço em tuas mãos. Boa noite. Se você recebe, escreve amém. E manda pra quem cozinhou pra família inteira.",
+ "gancho": {
+  "palavras": 7
+ }
+}

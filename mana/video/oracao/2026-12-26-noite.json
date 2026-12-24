@@ -1,0 +1,337 @@
+{
+ "voz": "oracao/2026-12-26-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 33.07,
+ "clipes": [
+  "oracao/banco-noite/16839840.mp4",
+  "oracao/banco-noite/6297714.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/15634329.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/17119564.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.17,
+  9.17,
+  12.81,
+  17.7,
+  22.13,
+  26.61
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Sábado, 26 de dezembro",
+ "palavras": [
+  {
+   "p": "Já",
+   "i": 0.0,
+   "f": 0.203
+  },
+  {
+   "p": "está",
+   "i": 0.203,
+   "f": 0.556
+  },
+  {
+   "p": "pensando",
+   "i": 0.556,
+   "f": 1.059
+  },
+  {
+   "p": "nas",
+   "i": 1.059,
+   "f": 1.261
+  },
+  {
+   "p": "contas",
+   "i": 1.261,
+   "f": 1.614
+  },
+  {
+   "p": "de",
+   "i": 1.614,
+   "f": 1.817
+  },
+  {
+   "p": "janeiro?",
+   "i": 1.817,
+   "f": 2.32
+  },
+  {
+   "p": "O",
+   "i": 3.32,
+   "f": 3.566
+  },
+  {
+   "p": "salmo",
+   "i": 3.566,
+   "f": 3.994
+  },
+  {
+   "p": "diz:",
+   "i": 3.994,
+   "f": 4.24
+  },
+  {
+   "p": "Quando",
+   "i": 4.97,
+   "f": 5.395
+  },
+  {
+   "p": "minhas",
+   "i": 5.395,
+   "f": 5.82
+  },
+  {
+   "p": "preocupações",
+   "i": 5.82,
+   "f": 6.606
+  },
+  {
+   "p": "se",
+   "i": 6.606,
+   "f": 6.85
+  },
+  {
+   "p": "multiplicavam",
+   "i": 6.85,
+   "f": 7.817
+  },
+  {
+   "p": "dentro",
+   "i": 7.817,
+   "f": 8.242
+  },
+  {
+   "p": "de",
+   "i": 8.242,
+   "f": 8.486
+  },
+  {
+   "p": "mim,",
+   "i": 8.486,
+   "f": 8.73
+  },
+  {
+   "p": "teus",
+   "i": 9.32,
+   "f": 9.574,
+   "q": true
+  },
+  {
+   "p": "consolos",
+   "i": 9.574,
+   "f": 10.204
+  },
+  {
+   "p": "confortaram",
+   "i": 10.204,
+   "f": 11.022
+  },
+  {
+   "p": "a",
+   "i": 11.022,
+   "f": 11.276
+  },
+  {
+   "p": "minha",
+   "i": 11.276,
+   "f": 11.718
+  },
+  {
+   "p": "alma.",
+   "i": 11.718,
+   "f": 12.16
+  },
+  {
+   "p": "Janeiro",
+   "i": 12.96,
+   "f": 13.52
+  },
+  {
+   "p": "ainda",
+   "i": 13.52,
+   "f": 13.912
+  },
+  {
+   "p": "nem",
+   "i": 13.912,
+   "f": 14.137,
+   "q": true
+  },
+  {
+   "p": "chegou...",
+   "i": 14.137,
+   "f": 14.53
+  },
+  {
+   "p": "e",
+   "i": 15.17,
+   "f": 15.51
+  },
+  {
+   "p": "Deus",
+   "i": 15.51,
+   "f": 15.85
+  },
+  {
+   "p": "já",
+   "i": 16.11,
+   "f": 16.297,
+   "q": true
+  },
+  {
+   "p": "está",
+   "i": 16.297,
+   "f": 16.623
+  },
+  {
+   "p": "lá.",
+   "i": 16.623,
+   "f": 16.81
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.85,
+   "f": 18.44
+  },
+  {
+   "p": "acalma",
+   "i": 19.07,
+   "f": 19.58
+  },
+  {
+   "p": "os",
+   "i": 19.58,
+   "f": 19.786
+  },
+  {
+   "p": "meus",
+   "i": 19.786,
+   "f": 19.992
+  },
+  {
+   "p": "pensamentos",
+   "i": 19.992,
+   "f": 20.654
+  },
+  {
+   "p": "essa",
+   "i": 20.654,
+   "f": 21.012,
+   "q": true
+  },
+  {
+   "p": "noite.",
+   "i": 21.012,
+   "f": 21.37
+  },
+  {
+   "p": "Boa",
+   "i": 22.28,
+   "f": 22.506
+  },
+  {
+   "p": "noite.",
+   "i": 22.506,
+   "f": 22.9
+  },
+  {
+   "p": "Se",
+   "i": 23.83,
+   "f": 24.025
+  },
+  {
+   "p": "você",
+   "i": 24.025,
+   "f": 24.365
+  },
+  {
+   "p": "recebe,",
+   "i": 24.365,
+   "f": 24.85
+  },
+  {
+   "p": "escreve",
+   "i": 25.37,
+   "f": 25.752
+  },
+  {
+   "p": "amém.",
+   "i": 25.752,
+   "f": 26.02
+  },
+  {
+   "p": "E",
+   "i": 26.76,
+   "f": 26.933
+  },
+  {
+   "p": "manda",
+   "i": 26.933,
+   "f": 27.235
+  },
+  {
+   "p": "pra",
+   "i": 27.235,
+   "f": 27.408,
+   "q": true
+  },
+  {
+   "p": "alguém",
+   "i": 27.408,
+   "f": 27.71
+  },
+  {
+   "p": "que",
+   "i": 28.07,
+   "f": 28.234
+  },
+  {
+   "p": "anda",
+   "i": 28.234,
+   "f": 28.52
+  },
+  {
+   "p": "preocupado.",
+   "i": 28.52,
+   "f": 29.05
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 24,
+  "referencia": "Salmos 94:19"
+ },
+ "fecho": {
+  "inicio": 29.67,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Quando minhas preocupações se multiplicavam dentro de mim, teus consolos confortaram a minha alma.",
+   "referencia": "Salmos 94:19"
+  }
+ ],
+ "roteiro": "Já está pensando nas contas de janeiro? O salmo diz: Quando minhas preocupações se multiplicavam dentro de mim, teus consolos confortaram a minha alma. Janeiro ainda nem chegou... e Deus já está lá. Senhor, acalma os meus pensamentos essa noite. Boa noite. Se você recebe, escreve amém. E manda pra alguém que anda preocupado.",
+ "gancho": {
+  "palavras": 7
+ }
+}

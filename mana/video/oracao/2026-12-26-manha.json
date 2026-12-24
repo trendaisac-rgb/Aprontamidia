@@ -1,0 +1,450 @@
+{
+ "voz": "oracao/2026-12-26-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 38.58,
+ "clipes": [
+  "oracao/banco-manha/13988729.mp4",
+  "oracao/banco-manha/16817667.mp4",
+  "oracao/banco-manha/12212769.mp4",
+  "oracao/banco-manha/14280154.mp4",
+  "oracao/banco-manha/6503215.mp4",
+  "oracao/banco-manha/6860448.mp4",
+  "oracao/banco-manha/12008400.mp4",
+  "oracao/banco-manha/15725823.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.48,
+  9.26,
+  15.86,
+  18.75,
+  22.78,
+  26.59,
+  30.87
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Sábado, 26 de dezembro",
+ "palavras": [
+  {
+   "p": "Qual",
+   "i": 0.0,
+   "f": 0.245
+  },
+  {
+   "p": "presente",
+   "i": 0.245,
+   "f": 0.854
+  },
+  {
+   "p": "desse",
+   "i": 0.854,
+   "f": 1.281
+  },
+  {
+   "p": "ano",
+   "i": 1.281,
+   "f": 1.709
+  },
+  {
+   "p": "não",
+   "i": 1.709,
+   "f": 1.954
+  },
+  {
+   "p": "veio",
+   "i": 1.954,
+   "f": 2.199
+  },
+  {
+   "p": "embrulhado?",
+   "i": 2.199,
+   "f": 2.99
+  },
+  {
+   "p": "Tiago",
+   "i": 3.63,
+   "f": 4.187
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.187,
+   "f": 4.98
+  },
+  {
+   "p": "Toda",
+   "i": 5.42,
+   "f": 5.849
+  },
+  {
+   "p": "boa",
+   "i": 5.849,
+   "f": 6.095
+  },
+  {
+   "p": "dádiva",
+   "i": 6.095,
+   "f": 6.706
+  },
+  {
+   "p": "e",
+   "i": 6.706,
+   "f": 6.952
+  },
+  {
+   "p": "todo",
+   "i": 6.952,
+   "f": 7.381
+  },
+  {
+   "p": "dom",
+   "i": 7.381,
+   "f": 7.628
+  },
+  {
+   "p": "perfeito",
+   "i": 7.628,
+   "f": 8.239
+  },
+  {
+   "p": "vem",
+   "i": 8.239,
+   "f": 8.485
+  },
+  {
+   "p": "do",
+   "i": 8.485,
+   "f": 8.731
+  },
+  {
+   "p": "alto,",
+   "i": 8.731,
+   "f": 9.16
+  },
+  {
+   "p": "e",
+   "i": 9.41,
+   "f": 9.668
+  },
+  {
+   "p": "desce",
+   "i": 9.668,
+   "f": 10.117
+  },
+  {
+   "p": "do",
+   "i": 10.117,
+   "f": 10.375
+  },
+  {
+   "p": "Pai",
+   "i": 10.375,
+   "f": 10.633
+  },
+  {
+   "p": "das",
+   "i": 10.633,
+   "f": 10.891
+  },
+  {
+   "p": "luzes,",
+   "i": 10.891,
+   "f": 11.34
+  },
+  {
+   "p": "em",
+   "i": 11.63,
+   "f": 11.852
+  },
+  {
+   "p": "quem",
+   "i": 11.852,
+   "f": 12.074
+  },
+  {
+   "p": "não",
+   "i": 12.074,
+   "f": 12.297
+  },
+  {
+   "p": "há",
+   "i": 12.297,
+   "f": 12.519
+  },
+  {
+   "p": "mudança",
+   "i": 12.519,
+   "f": 13.07
+  },
+  {
+   "p": "nem",
+   "i": 13.31,
+   "f": 13.533
+  },
+  {
+   "p": "sombra",
+   "i": 13.533,
+   "f": 13.922
+  },
+  {
+   "p": "de",
+   "i": 13.922,
+   "f": 14.146
+  },
+  {
+   "p": "variação.",
+   "i": 14.146,
+   "f": 14.7
+  },
+  {
+   "p": "O",
+   "i": 16.01,
+   "f": 16.288
+  },
+  {
+   "p": "pão",
+   "i": 16.288,
+   "f": 16.567
+  },
+  {
+   "p": "na",
+   "i": 16.567,
+   "f": 16.845
+  },
+  {
+   "p": "mesa,",
+   "i": 16.845,
+   "f": 17.33,
+   "j": true
+  },
+  {
+   "p": "o",
+   "i": 17.67,
+   "f": 17.962
+  },
+  {
+   "p": "teto,",
+   "i": 17.962,
+   "f": 18.47
+  },
+  {
+   "p": "quem",
+   "i": 18.9,
+   "f": 19.144
+  },
+  {
+   "p": "ficou",
+   "i": 19.144,
+   "f": 19.568
+  },
+  {
+   "p": "do",
+   "i": 19.568,
+   "f": 19.812,
+   "q": true
+  },
+  {
+   "p": "seu",
+   "i": 19.812,
+   "f": 20.056
+  },
+  {
+   "p": "lado...",
+   "i": 20.056,
+   "f": 20.48
+  },
+  {
+   "p": "tudo",
+   "i": 20.9,
+   "f": 21.176
+  },
+  {
+   "p": "veio",
+   "i": 21.176,
+   "f": 21.334
+  },
+  {
+   "p": "dele.",
+   "i": 21.334,
+   "f": 21.61
+  },
+  {
+   "p": "Senhor,",
+   "i": 22.93,
+   "f": 23.6
+  },
+  {
+   "p": "obrigado",
+   "i": 24.03,
+   "f": 24.631
+  },
+  {
+   "p": "pelo",
+   "i": 24.631,
+   "f": 24.956,
+   "q": true
+  },
+  {
+   "p": "que",
+   "i": 24.956,
+   "f": 25.142
+  },
+  {
+   "p": "eu",
+   "i": 25.142,
+   "f": 25.329
+  },
+  {
+   "p": "nem",
+   "i": 25.329,
+   "f": 25.515,
+   "q": true
+  },
+  {
+   "p": "pedi.",
+   "i": 25.515,
+   "f": 25.84
+  },
+  {
+   "p": "Bom",
+   "i": 26.74,
+   "f": 27.22
+  },
+  {
+   "p": "dia.",
+   "i": 27.22,
+   "f": 27.7
+  },
+  {
+   "p": "Se",
+   "i": 28.04,
+   "f": 28.282
+  },
+  {
+   "p": "você",
+   "i": 28.282,
+   "f": 28.705
+  },
+  {
+   "p": "recebe,",
+   "i": 28.705,
+   "f": 29.306
+  },
+  {
+   "p": "escreve",
+   "i": 29.306,
+   "f": 29.908
+  },
+  {
+   "p": "amém.",
+   "i": 29.908,
+   "f": 30.33
+  },
+  {
+   "p": "E",
+   "i": 31.02,
+   "f": 31.212
+  },
+  {
+   "p": "manda",
+   "i": 31.212,
+   "f": 31.546
+  },
+  {
+   "p": "esse",
+   "i": 31.546,
+   "f": 31.88
+  },
+  {
+   "p": "bom",
+   "i": 31.88,
+   "f": 32.072
+  },
+  {
+   "p": "dia",
+   "i": 32.072,
+   "f": 32.264
+  },
+  {
+   "p": "pra",
+   "i": 32.264,
+   "f": 32.456
+  },
+  {
+   "p": "alguém",
+   "i": 32.456,
+   "f": 32.79
+  },
+  {
+   "p": "que",
+   "i": 32.79,
+   "f": 32.982
+  },
+  {
+   "p": "foi",
+   "i": 32.982,
+   "f": 33.174
+  },
+  {
+   "p": "um",
+   "i": 33.174,
+   "f": 33.366
+  },
+  {
+   "p": "presente",
+   "i": 33.366,
+   "f": 33.842
+  },
+  {
+   "p": "na",
+   "i": 33.842,
+   "f": 34.034
+  },
+  {
+   "p": "sua",
+   "i": 34.034,
+   "f": 34.226
+  },
+  {
+   "p": "vida.",
+   "i": 34.226,
+   "f": 34.56
+  }
+ ],
+ "versiculo": {
+  "de": 9,
+  "ate": 34,
+  "referencia": "Tiago 1:17"
+ },
+ "fecho": {
+  "inicio": 35.18,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Toda boa dádiva e todo dom perfeito vem do alto, e desce do Pai das luzes, em quem não há mudança nem sombra de variação.",
+   "referencia": "Tiago 1:17"
+  }
+ ],
+ "roteiro": "Qual presente desse ano não veio embrulhado? Tiago escreveu: Toda boa dádiva e todo dom perfeito vem do alto, e desce do Pai das luzes, em quem não há mudança nem sombra de variação. O pão na mesa, o teto, quem ficou do seu lado... tudo veio dele. Senhor, obrigado pelo que eu nem pedi. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que foi um presente na sua vida.",
+ "gancho": {
+  "palavras": 7,
+  "tamanho": 106
+ }
+}
