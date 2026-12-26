@@ -1,0 +1,401 @@
+{
+ "voz": "oracao/2026-12-28-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 32.33,
+ "clipes": [
+  "oracao/banco-manha/8298066.mp4",
+  "oracao/banco-manha/5199836.mp4",
+  "oracao/banco-manha/12814510.mp4",
+  "oracao/banco-manha/15499822.mp4",
+  "oracao/banco-manha/6693824.mp4",
+  "oracao/banco-manha/7218286.mp4",
+  "oracao/banco-manha/14235938.mp4",
+  "oracao/banco-manha/12863074.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.23,
+  7.53,
+  11.96,
+  14.49,
+  19.33,
+  22.52,
+  25.45
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Segunda-feira, 28 de dezembro",
+ "palavras": [
+  {
+   "p": "Quer",
+   "i": 0.0,
+   "f": 0.181
+  },
+  {
+   "p": "ser",
+   "i": 0.181,
+   "f": 0.363
+  },
+  {
+   "p": "uma",
+   "i": 0.363,
+   "f": 0.679
+  },
+  {
+   "p": "pessoa",
+   "i": 0.679,
+   "f": 0.995
+  },
+  {
+   "p": "diferente",
+   "i": 0.995,
+   "f": 1.58
+  },
+  {
+   "p": "no",
+   "i": 1.58,
+   "f": 1.761
+  },
+  {
+   "p": "ano",
+   "i": 1.761,
+   "f": 2.077
+  },
+  {
+   "p": "que",
+   "i": 2.077,
+   "f": 2.259
+  },
+  {
+   "p": "vem?",
+   "i": 2.259,
+   "f": 2.44
+  },
+  {
+   "p": "Paulo",
+   "i": 3.38,
+   "f": 3.722
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.722,
+   "f": 4.21
+  },
+  {
+   "p": "Portanto,",
+   "i": 4.7,
+   "f": 5.45
+  },
+  {
+   "p": "se",
+   "i": 5.67,
+   "f": 5.911
+  },
+  {
+   "p": "alguém",
+   "i": 5.911,
+   "f": 6.33
+  },
+  {
+   "p": "está",
+   "i": 6.33,
+   "f": 6.75
+  },
+  {
+   "p": "em",
+   "i": 6.75,
+   "f": 6.991
+  },
+  {
+   "p": "Cristo,",
+   "i": 6.991,
+   "f": 7.41
+  },
+  {
+   "p": "uma",
+   "i": 7.68,
+   "f": 8.164
+  },
+  {
+   "p": "nova",
+   "i": 8.164,
+   "f": 8.648
+  },
+  {
+   "p": "criatura",
+   "i": 8.648,
+   "f": 9.338
+  },
+  {
+   "p": "é;",
+   "i": 9.338,
+   "f": 9.616
+  },
+  {
+   "p": "as",
+   "i": 9.616,
+   "f": 9.894
+  },
+  {
+   "p": "coisas",
+   "i": 9.894,
+   "f": 10.378
+  },
+  {
+   "p": "velhas",
+   "i": 10.378,
+   "f": 10.862
+  },
+  {
+   "p": "já",
+   "i": 10.862,
+   "f": 11.14
+  },
+  {
+   "p": "passaram,",
+   "i": 11.14,
+   "f": 11.83
+  },
+  {
+   "p": "eis",
+   "i": 12.11,
+   "f": 12.36
+  },
+  {
+   "p": "que",
+   "i": 12.36,
+   "f": 12.61
+  },
+  {
+   "p": "tudo",
+   "i": 12.82,
+   "f": 13.201
+  },
+  {
+   "p": "se",
+   "i": 13.201,
+   "f": 13.42
+  },
+  {
+   "p": "fez",
+   "i": 13.42,
+   "f": 13.639
+  },
+  {
+   "p": "novo.",
+   "i": 13.639,
+   "f": 14.02
+  },
+  {
+   "p": "Não",
+   "i": 14.64,
+   "f": 14.803
+  },
+  {
+   "p": "precisa",
+   "i": 14.803,
+   "f": 15.208
+  },
+  {
+   "p": "esperar",
+   "i": 15.208,
+   "f": 15.612,
+   "q": true
+  },
+  {
+   "p": "a",
+   "i": 15.612,
+   "f": 15.775
+  },
+  {
+   "p": "virada...",
+   "i": 15.775,
+   "f": 16.18
+  },
+  {
+   "p": "em",
+   "i": 16.52,
+   "f": 16.733
+  },
+  {
+   "p": "Cristo,",
+   "i": 16.733,
+   "f": 17.105
+  },
+  {
+   "p": "o",
+   "i": 17.105,
+   "f": 17.318
+  },
+  {
+   "p": "novo",
+   "i": 17.318,
+   "f": 17.689
+  },
+  {
+   "p": "começa",
+   "i": 17.689,
+   "f": 18.219,
+   "q": true
+  },
+  {
+   "p": "hoje.",
+   "i": 18.219,
+   "f": 18.59
+  },
+  {
+   "p": "Senhor,",
+   "i": 19.48,
+   "f": 20.07
+  },
+  {
+   "p": "faz",
+   "i": 20.35,
+   "f": 20.603
+  },
+  {
+   "p": "tudo",
+   "i": 20.603,
+   "f": 21.043
+  },
+  {
+   "p": "novo",
+   "i": 21.043,
+   "f": 21.484
+  },
+  {
+   "p": "em",
+   "i": 21.484,
+   "f": 21.737
+  },
+  {
+   "p": "mim.",
+   "i": 21.737,
+   "f": 21.99
+  },
+  {
+   "p": "Bom",
+   "i": 22.67,
+   "f": 22.98
+  },
+  {
+   "p": "dia.",
+   "i": 22.98,
+   "f": 23.29
+  },
+  {
+   "p": "Se",
+   "i": 23.81,
+   "f": 23.998
+  },
+  {
+   "p": "você",
+   "i": 23.998,
+   "f": 24.326
+  },
+  {
+   "p": "recebe,",
+   "i": 24.326,
+   "f": 24.794
+  },
+  {
+   "p": "escreve",
+   "i": 24.794,
+   "f": 25.261
+  },
+  {
+   "p": "amém.",
+   "i": 25.261,
+   "f": 25.589
+  },
+  {
+   "p": "E",
+   "i": 25.589,
+   "f": 25.777
+  },
+  {
+   "p": "manda",
+   "i": 25.777,
+   "f": 26.105
+  },
+  {
+   "p": "esse",
+   "i": 26.105,
+   "f": 26.433
+  },
+  {
+   "p": "bom",
+   "i": 26.433,
+   "f": 26.622
+  },
+  {
+   "p": "dia",
+   "i": 26.622,
+   "f": 26.81
+  },
+  {
+   "p": "pra",
+   "i": 26.81,
+   "f": 26.998
+  },
+  {
+   "p": "alguém",
+   "i": 26.998,
+   "f": 27.326
+  },
+  {
+   "p": "que",
+   "i": 27.326,
+   "f": 27.515
+  },
+  {
+   "p": "quer",
+   "i": 27.515,
+   "f": 27.703
+  },
+  {
+   "p": "recomeçar.",
+   "i": 27.703,
+   "f": 28.31
+  }
+ ],
+ "versiculo": {
+  "de": 11,
+  "ate": 32,
+  "referencia": "2 Coríntios 5:17"
+ },
+ "fecho": {
+  "inicio": 28.93,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Portanto, se alguém está em Cristo, uma nova criatura é; as coisas velhas já passaram, eis que tudo se fez novo.",
+   "referencia": "2 Coríntios 5:17"
+  }
+ ],
+ "roteiro": "Quer ser uma pessoa diferente no ano que vem? Paulo escreveu: Portanto, se alguém está em Cristo, uma nova criatura é; as coisas velhas já passaram, eis que tudo se fez novo. Não precisa esperar a virada... em Cristo, o novo começa hoje. Senhor, faz tudo novo em mim. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que quer recomeçar.",
+ "gancho": {
+  "palavras": 9,
+  "quebras": [
+   3,
+   5
+  ]
+ }
+}

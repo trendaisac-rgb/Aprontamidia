@@ -10,11 +10,11 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - manha/12098241 (13.0 s): homem caminhando num campo com neblina
 - manha/12157798 (13.0 s): sol nascendo sobre um campo com neblina (não é café)
 - manha/12212769 (10.4 s): capim com orvalho contra o sol
-- manha/12814510 (10.2 s): sol nascendo sobre uma estrada de terra
+- manha/12814510 (10.2 s): sol nascendo sobre uma estrada de terra em obras
 - manha/12863074 (13.0 s): cerca diante do céu rosa do amanhecer
 - manha/13265115 (7.3 s): cortina com a luz laranja do amanhecer
 - manha/13988729 (7.9 s): adulto segurando a mão de uma criança na praia
-- manha/14227807 (10.2 s): morros ao amanhecer
+- manha/14227807 (10.2 s): morros escuros ao amanhecer, com mato na frente (imagem escura, boa pra versículo)
 - manha/14235938 (12.5 s): xícara de café com flores na janela
 - manha/14280154 (7.5 s): xícara de café na janela com uma planta
 - manha/14453759 (13.0 s): floresta com neblina
@@ -27,12 +27,12 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - manha/16676616 (10.0 s): ovelhas pastando
 - manha/16817667 (13.0 s): sol nascendo atrás das montanhas
 - manha/18675414 (13.0 s): vale com neblina ao amanhecer
-- manha/19688504 (13.0 s): avenida ao amanhecer
+- manha/19688504 (13.0 s): avenida ao amanhecer, com carros e um prédio alto ao fundo
 - manha/5199836 (13.0 s): mulher de óculos lendo a Bíblia aberta sobre a mesa, com uma caneca (lendo, não orando)
 - manha/5974539 (10.0 s): mulher apressada falando ao celular, de bolsa na mão, na rua
 - manha/6381035 (10.0 s): mulher preocupada, com as mãos no rosto
 - manha/6503215 (13.0 s): duas pessoas de mãos dadas na neve
-- manha/6646056 (9.0 s): mulher caminhando no parque, de frente
+- manha/6646056 (9.0 s): mulher de casaco caminhando num parque de cidade, de frente, com prédios ao fundo (inverno)
 - manha/6693824 (13.0 s): mulher de pijama branco sentada no parapeito de uma janela grande, tomando café, com prédios ao fundo (cena de cidade, não combina com fala de campo ou manjedoura)
 - manha/6860448 (13.0 s): mãos sobre uma Bíblia aberta na cama
 - manha/6860760 (13.0 s): mulher orando
@@ -42,7 +42,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - manha/7597968 (10.0 s): mulher acordando com o celular na mão, na cama
 - manha/8233932 (10.4 s): mulher em pose de ioga diante do mar. NÃO USAR em oração
 - manha/8297921 (13.0 s): pai com a filha e uma malinha numa estação, com uma pessoa de máscara ao fundo
-- manha/8298066 (12.8 s): mulher se espreguiçando na cama ao acordar
+- manha/8298066 (12.8 s): mulher se espreguiçando sentada na cama, com uma caneca amarela na frente
 
 ## noite
 
@@ -62,7 +62,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - noite/16998437 (9.0 s): céu estrelado sobre uma praia, com um carro e duas pessoas de longe
 - noite/17119564 (13.0 s): luzes da cidade à noite
 - noite/19095583 (10.3 s): vela na janela com chuva
-- noite/19675280 (11.5 s): porta iluminada à noite
+- noite/19675280 (11.5 s): porta em arco iluminada num muro de pedra, à noite (boa pra fala de entrada e saída)
 - noite/20393311 (13.0 s): velas numa janela, com luz de dia lá fora
 - noite/6173759 (13.0 s): silhueta de um homem no pôr do sol. Perto de 3,5 s ele se abaixa com a mão estendida, como quem brinca de pegar o sol... usar só os 3 primeiros segundos
 - noite/6227239 (12.5 s): vela que vira labareda depois de 3,5 s. NÃO USAR

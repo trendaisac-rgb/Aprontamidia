@@ -1,0 +1,363 @@
+{
+ "voz": "oracao/2026-12-28-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 31.14,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/12335094.mp4",
+  "oracao/banco-noite/14813142.mp4",
+  "oracao/banco-noite/8343577.mp4",
+  "oracao/banco-noite/10879862.mp4",
+  "oracao/banco-noite/6718232.mp4",
+  "oracao/banco-noite/15859889.mp4",
+  "oracao/banco-noite/12456660.mp4"
+ ],
+ "trocas": [
+  0.0,
+  2.59,
+  6.79,
+  10.76,
+  13.98,
+  17.07,
+  20.72,
+  25.22
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Segunda-feira, 28 de dezembro",
+ "palavras": [
+  {
+   "p": "Chegou",
+   "i": 0.0,
+   "f": 0.385
+  },
+  {
+   "p": "no",
+   "i": 0.385,
+   "f": 0.606
+  },
+  {
+   "p": "fim",
+   "i": 0.606,
+   "f": 0.827
+  },
+  {
+   "p": "do",
+   "i": 0.827,
+   "f": 1.049
+  },
+  {
+   "p": "ano",
+   "i": 1.049,
+   "f": 1.434
+  },
+  {
+   "p": "sem",
+   "i": 1.434,
+   "f": 1.655
+  },
+  {
+   "p": "forças?",
+   "i": 1.655,
+   "f": 2.04
+  },
+  {
+   "p": "Isaías",
+   "i": 2.74,
+   "f": 3.235
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.235,
+   "f": 3.94
+  },
+  {
+   "p": "Ele",
+   "i": 4.72,
+   "f": 5.116
+  },
+  {
+   "p": "dá",
+   "i": 5.116,
+   "f": 5.343
+  },
+  {
+   "p": "força",
+   "i": 5.343,
+   "f": 5.739
+  },
+  {
+   "p": "ao",
+   "i": 5.739,
+   "f": 5.966
+  },
+  {
+   "p": "cansado,",
+   "i": 5.966,
+   "f": 6.53
+  },
+  {
+   "p": "e",
+   "i": 6.94,
+   "f": 7.173
+  },
+  {
+   "p": "multiplica",
+   "i": 7.173,
+   "f": 7.925
+  },
+  {
+   "p": "as",
+   "i": 7.925,
+   "f": 8.159
+  },
+  {
+   "p": "forças",
+   "i": 8.159,
+   "f": 8.565
+  },
+  {
+   "p": "daquele",
+   "i": 8.565,
+   "f": 9.144
+  },
+  {
+   "p": "que",
+   "i": 9.144,
+   "f": 9.377
+  },
+  {
+   "p": "não",
+   "i": 9.377,
+   "f": 9.61
+  },
+  {
+   "p": "tem",
+   "i": 9.61,
+   "f": 9.844
+  },
+  {
+   "p": "vigor.",
+   "i": 9.844,
+   "f": 10.25
+  },
+  {
+   "p": "Você",
+   "i": 10.91,
+   "f": 11.273
+  },
+  {
+   "p": "não",
+   "i": 11.273,
+   "f": 11.482
+  },
+  {
+   "p": "precisa",
+   "i": 11.482,
+   "f": 11.999
+  },
+  {
+   "p": "dar",
+   "i": 11.999,
+   "f": 12.208
+  },
+  {
+   "p": "conta",
+   "i": 12.208,
+   "f": 12.571
+  },
+  {
+   "p": "de",
+   "i": 12.571,
+   "f": 12.779
+  },
+  {
+   "p": "tudo",
+   "i": 12.779,
+   "f": 13.142
+  },
+  {
+   "p": "sozinho...",
+   "i": 13.142,
+   "f": 13.66
+  },
+  {
+   "p": "a",
+   "i": 14.13,
+   "f": 14.365
+  },
+  {
+   "p": "força",
+   "i": 14.365,
+   "f": 14.775
+  },
+  {
+   "p": "que",
+   "i": 14.775,
+   "f": 15.01,
+   "q": true
+  },
+  {
+   "p": "falta,",
+   "i": 15.01,
+   "f": 15.42
+  },
+  {
+   "p": "ele",
+   "i": 15.81,
+   "f": 16.21
+  },
+  {
+   "p": "dá.",
+   "i": 16.21,
+   "f": 16.44
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.22,
+   "f": 17.84
+  },
+  {
+   "p": "renova",
+   "i": 18.06,
+   "f": 18.538
+  },
+  {
+   "p": "as",
+   "i": 18.538,
+   "f": 18.73,
+   "q": true
+  },
+  {
+   "p": "minhas",
+   "i": 18.73,
+   "f": 19.065
+  },
+  {
+   "p": "forças",
+   "i": 19.065,
+   "f": 19.4
+  },
+  {
+   "p": "essa",
+   "i": 19.4,
+   "f": 19.735,
+   "q": true
+  },
+  {
+   "p": "noite.",
+   "i": 19.735,
+   "f": 20.07
+  },
+  {
+   "p": "Boa",
+   "i": 20.87,
+   "f": 21.1
+  },
+  {
+   "p": "noite.",
+   "i": 21.1,
+   "f": 21.5
+  },
+  {
+   "p": "Se",
+   "i": 22.2,
+   "f": 22.384
+  },
+  {
+   "p": "você",
+   "i": 22.384,
+   "f": 22.704
+  },
+  {
+   "p": "recebe,",
+   "i": 22.704,
+   "f": 23.16
+  },
+  {
+   "p": "escreve",
+   "i": 23.51,
+   "f": 24.303
+  },
+  {
+   "p": "amém.",
+   "i": 24.303,
+   "f": 24.86
+  },
+  {
+   "p": "E",
+   "i": 25.37,
+   "f": 25.52
+  },
+  {
+   "p": "manda",
+   "i": 25.52,
+   "f": 25.78
+  },
+  {
+   "p": "pra",
+   "i": 25.78,
+   "f": 25.929
+  },
+  {
+   "p": "alguém",
+   "i": 25.929,
+   "f": 26.19
+  },
+  {
+   "p": "que",
+   "i": 26.19,
+   "f": 26.339
+  },
+  {
+   "p": "está",
+   "i": 26.339,
+   "f": 26.599
+  },
+  {
+   "p": "no",
+   "i": 26.599,
+   "f": 26.749
+  },
+  {
+   "p": "limite.",
+   "i": 26.749,
+   "f": 27.12
+  }
+ ],
+ "versiculo": {
+  "de": 9,
+  "ate": 23,
+  "referencia": "Isaías 40:29"
+ },
+ "fecho": {
+  "inicio": 27.74,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Ele dá força ao cansado, e multiplica as forças daquele que não tem vigor.",
+   "referencia": "Isaías 40:29"
+  }
+ ],
+ "roteiro": "Chegou no fim do ano sem forças? Isaías escreveu: Ele dá força ao cansado, e multiplica as forças daquele que não tem vigor. Você não precisa dar conta de tudo sozinho... a força que falta, ele dá. Senhor, renova as minhas forças essa noite. Boa noite. Se você recebe, escreve amém. E manda pra alguém que está no limite.",
+ "gancho": {
+  "palavras": 7
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "voz": "oracao/2026-12-27-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 31.01,
+ "clipes": [
+  "oracao/banco-noite/6173759.mp4",
+  "oracao/banco-noite/19675280.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/10489477.mp4",
+  "oracao/banco-noite/20393311.mp4",
+  "oracao/banco-noite/13203979.mp4"
+ ],
+ "trocas": [
+  0.0,
+  2.89,
+  8.39,
+  11.27,
+  16.01,
+  19.56,
+  23.77
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Domingo, 27 de dezembro",
+ "palavras": [
+  {
+   "p": "Tem",
+   "i": 0.0,
+   "f": 0.196
+  },
+  {
+   "p": "medo",
+   "i": 0.196,
+   "f": 0.536
+  },
+  {
+   "p": "do",
+   "i": 0.536,
+   "f": 0.732
+  },
+  {
+   "p": "que",
+   "i": 0.732,
+   "f": 0.927
+  },
+  {
+   "p": "o",
+   "i": 0.927,
+   "f": 1.123
+  },
+  {
+   "p": "ano",
+   "i": 1.123,
+   "f": 1.463
+  },
+  {
+   "p": "novo",
+   "i": 1.463,
+   "f": 1.804
+  },
+  {
+   "p": "vai",
+   "i": 1.804,
+   "f": 2.0
+  },
+  {
+   "p": "trazer?",
+   "i": 2.0,
+   "f": 2.34
+  },
+  {
+   "p": "O",
+   "i": 3.04,
+   "f": 3.318
+  },
+  {
+   "p": "salmo",
+   "i": 3.318,
+   "f": 3.802
+  },
+  {
+   "p": "diz:",
+   "i": 3.802,
+   "f": 4.08
+  },
+  {
+   "p": "O",
+   "i": 4.72,
+   "f": 5.004
+  },
+  {
+   "p": "Senhor",
+   "i": 5.004,
+   "f": 5.498,
+   "t": "SENHOR"
+  },
+  {
+   "p": "guardará",
+   "i": 5.498,
+   "f": 6.202
+  },
+  {
+   "p": "tua",
+   "i": 6.202,
+   "f": 6.486
+  },
+  {
+   "p": "saída",
+   "i": 6.486,
+   "f": 6.98
+  },
+  {
+   "p": "e",
+   "i": 7.21,
+   "f": 7.389
+  },
+  {
+   "p": "tua",
+   "i": 7.389,
+   "f": 7.567
+  },
+  {
+   "p": "entrada,",
+   "i": 7.567,
+   "f": 8.01
+  },
+  {
+   "p": "desde",
+   "i": 8.54,
+   "f": 8.915
+  },
+  {
+   "p": "agora",
+   "i": 8.915,
+   "f": 9.45
+  },
+  {
+   "p": "e",
+   "i": 9.74,
+   "f": 9.91
+  },
+  {
+   "p": "para",
+   "i": 9.91,
+   "f": 10.205
+  },
+  {
+   "p": "sempre.",
+   "i": 10.205,
+   "f": 10.5
+  },
+  {
+   "p": "Você",
+   "i": 11.42,
+   "f": 11.699
+  },
+  {
+   "p": "não",
+   "i": 11.699,
+   "f": 11.86
+  },
+  {
+   "p": "sabe",
+   "i": 11.86,
+   "f": 12.139
+  },
+  {
+   "p": "o",
+   "i": 12.139,
+   "f": 12.299
+  },
+  {
+   "p": "que",
+   "i": 12.299,
+   "f": 12.46
+  },
+  {
+   "p": "vem...",
+   "i": 12.46,
+   "f": 12.62
+  },
+  {
+   "p": "mas",
+   "i": 13.34,
+   "f": 13.577
+  },
+  {
+   "p": "sabe",
+   "i": 13.577,
+   "f": 13.988
+  },
+  {
+   "p": "quem",
+   "i": 13.988,
+   "f": 14.225
+  },
+  {
+   "p": "vai",
+   "i": 14.225,
+   "f": 14.462
+  },
+  {
+   "p": "com",
+   "i": 14.462,
+   "f": 14.698
+  },
+  {
+   "p": "você.",
+   "i": 14.698,
+   "f": 15.11
+  },
+  {
+   "p": "Senhor,",
+   "i": 16.16,
+   "f": 16.72
+  },
+  {
+   "p": "vai",
+   "i": 17.05,
+   "f": 17.207
+  },
+  {
+   "p": "na",
+   "i": 17.207,
+   "f": 17.363
+  },
+  {
+   "p": "minha",
+   "i": 17.363,
+   "f": 17.636,
+   "q": true
+  },
+  {
+   "p": "frente",
+   "i": 17.636,
+   "f": 17.908
+  },
+  {
+   "p": "no",
+   "i": 17.908,
+   "f": 18.064,
+   "q": true
+  },
+  {
+   "p": "ano",
+   "i": 18.064,
+   "f": 18.337
+  },
+  {
+   "p": "que",
+   "i": 18.337,
+   "f": 18.493
+  },
+  {
+   "p": "vem.",
+   "i": 18.493,
+   "f": 18.65,
+   "j": true
+  },
+  {
+   "p": "Boa",
+   "i": 19.71,
+   "f": 19.951
+  },
+  {
+   "p": "noite.",
+   "i": 19.951,
+   "f": 20.37
+  },
+  {
+   "p": "Se",
+   "i": 21.13,
+   "f": 21.32
+  },
+  {
+   "p": "você",
+   "i": 21.32,
+   "f": 21.65
+  },
+  {
+   "p": "recebe,",
+   "i": 21.65,
+   "f": 22.12
+  },
+  {
+   "p": "escreve",
+   "i": 22.32,
+   "f": 23.09
+  },
+  {
+   "p": "amém.",
+   "i": 23.09,
+   "f": 23.63
+  },
+  {
+   "p": "E",
+   "i": 23.92,
+   "f": 24.096
+  },
+  {
+   "p": "manda",
+   "i": 24.096,
+   "f": 24.402
+  },
+  {
+   "p": "pra",
+   "i": 24.402,
+   "f": 24.578
+  },
+  {
+   "p": "alguém",
+   "i": 24.578,
+   "f": 24.885
+  },
+  {
+   "p": "que",
+   "i": 24.885,
+   "f": 25.061
+  },
+  {
+   "p": "está",
+   "i": 25.061,
+   "f": 25.367
+  },
+  {
+   "p": "com",
+   "i": 25.367,
+   "f": 25.543
+  },
+  {
+   "p": "medo",
+   "i": 25.543,
+   "f": 25.849
+  },
+  {
+   "p": "do",
+   "i": 25.849,
+   "f": 26.025,
+   "q": true
+  },
+  {
+   "p": "que",
+   "i": 26.025,
+   "f": 26.201
+  },
+  {
+   "p": "vem",
+   "i": 26.201,
+   "f": 26.377
+  },
+  {
+   "p": "pela",
+   "i": 26.377,
+   "f": 26.684,
+   "q": true
+  },
+  {
+   "p": "frente.",
+   "i": 26.684,
+   "f": 26.99
+  }
+ ],
+ "versiculo": {
+  "de": 12,
+  "ate": 25,
+  "referencia": "Salmos 121:8"
+ },
+ "fecho": {
+  "inicio": 27.61,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "O SENHOR guardará tua saída e tua entrada, desde agora e para sempre.",
+   "referencia": "Salmos 121:8"
+  }
+ ],
+ "roteiro": "Tem medo do que o ano novo vai trazer? O salmo diz: O Senhor guardará tua saída e tua entrada, desde agora e para sempre. Você não sabe o que vem... mas sabe quem vai com você. Senhor, vai na minha frente no ano que vem. Boa noite. Se você recebe, escreve amém. E manda pra alguém que está com medo do que vem pela frente.",
+ "gancho": {
+  "palavras": 9,
+  "quebras": [
+   4,
+   7
+  ]
+ }
+}

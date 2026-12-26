@@ -29,7 +29,7 @@ export type PropsOracao = {
   filtros?: (string | null)[]; // por clipe, no lugar do filtro geral (clipe claro demais pede escurecer)
   abertura: { titulo: string; dia: string; ate: number; tamanho?: number; subir?: number }; // "Bom dia!" + data, até esse segundo. subir: px para erguer o cartão
   etiqueta: string; // fica pequena no topo depois da abertura
-  gancho?: { palavras: number; tamanho?: number }; // as N primeiras palavras já ficam inteiras e grandes na tela desde o quadro 0
+  gancho?: { palavras: number; tamanho?: number; quebras?: number[] }; // as N primeiras palavras já ficam inteiras e grandes na tela desde o quadro 0; quebras = índices de palavra que abrem linha nova
   palavras: Palavra[];
   versiculo: { de: number; ate: number; referencia: string } | null; // índices em palavras (ate exclusivo)
   fecho: { inicio: number; sub: string; arroba: string };
@@ -215,7 +215,10 @@ export const Oracao: React.FC<PropsOracao> = (p) => {
               transform: `scale(${interpolate(t, [0, 0.7], [1.04, 1], { extrapolateRight: 'clamp', easing: suave })})`,
             } as React.CSSProperties}>
               {p.palavras.slice(0, gN).map((w, k) => (
-                <span key={k} style={{ opacity: 0.74 + 0.26 * rampa(t, w.i - 0.1, w.i + 0.15), display: 'inline-block' }}>{w.t ?? w.p}</span>
+                <React.Fragment key={k}>
+                  {p.gancho?.quebras?.includes(k) && <span style={{ flexBasis: '100%', height: 0 }} />}
+                  <span style={{ opacity: 0.74 + 0.26 * rampa(t, w.i - 0.1, w.i + 0.15), display: 'inline-block' }}>{w.t ?? w.p}</span>
+                </React.Fragment>
               ))}
             </div>
           </AbsoluteFill>

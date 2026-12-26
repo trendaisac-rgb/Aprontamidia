@@ -1,0 +1,373 @@
+{
+ "voz": "oracao/2026-12-27-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 31.78,
+ "clipes": [
+  "oracao/banco-manha/6646056.mp4",
+  "oracao/banco-manha/14227807.mp4",
+  "oracao/banco-manha/19688504.mp4",
+  "oracao/banco-manha/8297921.mp4",
+  "oracao/banco-manha/6860760.mp4",
+  "oracao/banco-manha/13265115.mp4",
+  "oracao/banco-manha/12157798.mp4"
+ ],
+ "trocas": [
+  0.0,
+  2.93,
+  10.53,
+  13.74,
+  17.11,
+  20.58,
+  24.38
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Domingo, 27 de dezembro",
+ "palavras": [
+  {
+   "p": "Muita",
+   "i": 0.0,
+   "f": 0.355
+  },
+  {
+   "p": "coisa",
+   "i": 0.355,
+   "f": 0.711
+  },
+  {
+   "p": "mudou",
+   "i": 0.711,
+   "f": 1.066
+  },
+  {
+   "p": "na",
+   "i": 1.066,
+   "f": 1.27
+  },
+  {
+   "p": "sua",
+   "i": 1.27,
+   "f": 1.474
+  },
+  {
+   "p": "vida",
+   "i": 1.474,
+   "f": 1.829
+  },
+  {
+   "p": "esse",
+   "i": 1.829,
+   "f": 2.185
+  },
+  {
+   "p": "ano?",
+   "i": 2.185,
+   "f": 2.54
+  },
+  {
+   "p": "A",
+   "i": 3.08,
+   "f": 3.342
+  },
+  {
+   "p": "carta",
+   "i": 3.342,
+   "f": 3.799
+  },
+  {
+   "p": "aos",
+   "i": 3.799,
+   "f": 4.061
+  },
+  {
+   "p": "Hebreus",
+   "i": 4.061,
+   "f": 4.518
+  },
+  {
+   "p": "diz:",
+   "i": 4.518,
+   "f": 4.78
+  },
+  {
+   "p": "Jesus",
+   "i": 5.04,
+   "f": 5.493
+  },
+  {
+   "p": "Cristo",
+   "i": 5.493,
+   "f": 5.946
+  },
+  {
+   "p": "é",
+   "i": 5.946,
+   "f": 6.207
+  },
+  {
+   "p": "o",
+   "i": 6.207,
+   "f": 6.467
+  },
+  {
+   "p": "mesmo",
+   "i": 6.467,
+   "f": 6.92
+  },
+  {
+   "p": "ontem,",
+   "i": 7.12,
+   "f": 7.68
+  },
+  {
+   "p": "hoje,",
+   "i": 8.09,
+   "f": 8.65
+  },
+  {
+   "p": "e",
+   "i": 8.87,
+   "f": 9.096
+  },
+  {
+   "p": "eternamente.",
+   "i": 9.096,
+   "f": 9.99
+  },
+  {
+   "p": "O",
+   "i": 10.68,
+   "f": 10.961
+  },
+  {
+   "p": "emprego",
+   "i": 10.961,
+   "f": 11.659
+  },
+  {
+   "p": "muda,",
+   "i": 11.659,
+   "f": 12.149
+  },
+  {
+   "p": "a",
+   "i": 12.149,
+   "f": 12.431
+  },
+  {
+   "p": "casa",
+   "i": 12.431,
+   "f": 12.92
+  },
+  {
+   "p": "muda,",
+   "i": 12.92,
+   "f": 13.41
+  },
+  {
+   "p": "as",
+   "i": 13.89,
+   "f": 14.08
+  },
+  {
+   "p": "pessoas",
+   "i": 14.08,
+   "f": 14.41
+  },
+  {
+   "p": "vão",
+   "i": 14.41,
+   "f": 14.599,
+   "q": true
+  },
+  {
+   "p": "embora...",
+   "i": 14.599,
+   "f": 15.07
+  },
+  {
+   "p": "ele",
+   "i": 15.83,
+   "f": 16.23
+  },
+  {
+   "p": "não.",
+   "i": 16.23,
+   "f": 16.46
+  },
+  {
+   "p": "Senhor,",
+   "i": 17.26,
+   "f": 17.92
+  },
+  {
+   "p": "que",
+   "i": 18.15,
+   "f": 18.5
+  },
+  {
+   "p": "bom",
+   "i": 18.5,
+   "f": 18.85
+  },
+  {
+   "p": "que",
+   "i": 18.85,
+   "f": 19.2
+  },
+  {
+   "p": "tu",
+   "i": 19.2,
+   "f": 19.55
+  },
+  {
+   "p": "não",
+   "i": 19.55,
+   "f": 19.901
+  },
+  {
+   "p": "mudas.",
+   "i": 19.901,
+   "f": 20.51
+  },
+  {
+   "p": "Bom",
+   "i": 20.73,
+   "f": 21.06
+  },
+  {
+   "p": "dia.",
+   "i": 21.06,
+   "f": 21.39
+  },
+  {
+   "p": "Se",
+   "i": 21.99,
+   "f": 22.176
+  },
+  {
+   "p": "você",
+   "i": 22.176,
+   "f": 22.499
+  },
+  {
+   "p": "recebe,",
+   "i": 22.499,
+   "f": 22.96
+  },
+  {
+   "p": "escreve",
+   "i": 23.18,
+   "f": 23.668
+  },
+  {
+   "p": "amém.",
+   "i": 23.668,
+   "f": 24.01
+  },
+  {
+   "p": "E",
+   "i": 24.53,
+   "f": 24.708
+  },
+  {
+   "p": "manda",
+   "i": 24.708,
+   "f": 25.017
+  },
+  {
+   "p": "esse",
+   "i": 25.017,
+   "f": 25.326
+  },
+  {
+   "p": "bom",
+   "i": 25.326,
+   "f": 25.504
+  },
+  {
+   "p": "dia",
+   "i": 25.504,
+   "f": 25.681
+  },
+  {
+   "p": "pra",
+   "i": 25.681,
+   "f": 25.859
+  },
+  {
+   "p": "alguém",
+   "i": 25.859,
+   "f": 26.168
+  },
+  {
+   "p": "que",
+   "i": 26.168,
+   "f": 26.346
+  },
+  {
+   "p": "teve",
+   "i": 26.346,
+   "f": 26.655
+  },
+  {
+   "p": "um",
+   "i": 26.655,
+   "f": 26.832
+  },
+  {
+   "p": "ano",
+   "i": 26.832,
+   "f": 27.142
+  },
+  {
+   "p": "de",
+   "i": 27.142,
+   "f": 27.319
+  },
+  {
+   "p": "mudanças.",
+   "i": 27.319,
+   "f": 27.76,
+   "j": true
+  }
+ ],
+ "versiculo": {
+  "de": 13,
+  "ate": 22,
+  "referencia": "Hebreus 13:8"
+ },
+ "fecho": {
+  "inicio": 28.38,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Jesus Cristo é o mesmo ontem, hoje, e eternamente.",
+   "referencia": "Hebreus 13:8"
+  }
+ ],
+ "roteiro": "Muita coisa mudou na sua vida esse ano? A carta aos Hebreus diz: Jesus Cristo é o mesmo ontem, hoje, e eternamente. O emprego muda, a casa muda, as pessoas vão embora... ele não. Senhor, que bom que tu não mudas. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que teve um ano de mudanças.",
+ "gancho": {
+  "palavras": 8,
+  "quebras": [
+   3,
+   6
+  ]
+ }
+}
