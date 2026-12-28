@@ -1,0 +1,356 @@
+{
+ "voz": "oracao/2026-12-30-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 30.08,
+ "clipes": [
+  "oracao/banco-manha/6381035.mp4",
+  "oracao/banco-manha/16399682.mp4",
+  "oracao/banco-manha/6503215.mp4",
+  "oracao/banco-manha/6860448.mp4",
+  "oracao/banco-manha/15725823.mp4",
+  "oracao/banco-manha/15499818.mp4"
+ ],
+ "trocas": [
+  0.0,
+  2.8,
+  9.91,
+  14.52,
+  18.35,
+  22.91
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Quarta-feira, 30 de dezembro",
+ "palavras": [
+  {
+   "p": "No",
+   "i": 0.0,
+   "f": 0.202
+  },
+  {
+   "p": "que",
+   "i": 0.202,
+   "f": 0.404
+  },
+  {
+   "p": "você",
+   "i": 0.404,
+   "f": 0.755
+  },
+  {
+   "p": "colocou",
+   "i": 0.755,
+   "f": 1.256
+  },
+  {
+   "p": "a",
+   "i": 1.256,
+   "f": 1.458
+  },
+  {
+   "p": "sua",
+   "i": 1.458,
+   "f": 1.66
+  },
+  {
+   "p": "esperança?",
+   "i": 1.66,
+   "f": 2.31
+  },
+  {
+   "p": "Davi",
+   "i": 2.95,
+   "f": 3.486
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.486,
+   "f": 4.25
+  },
+  {
+   "p": "E",
+   "i": 4.48,
+   "f": 4.721
+  },
+  {
+   "p": "agora,",
+   "i": 4.721,
+   "f": 5.32
+  },
+  {
+   "p": "Senhor,",
+   "i": 5.32,
+   "f": 5.74,
+   "t": "SENHOR,"
+  },
+  {
+   "p": "o",
+   "i": 6.07,
+   "f": 6.218
+  },
+  {
+   "p": "que",
+   "i": 6.218,
+   "f": 6.366
+  },
+  {
+   "p": "eu",
+   "i": 6.366,
+   "f": 6.513
+  },
+  {
+   "p": "espero?",
+   "i": 6.513,
+   "f": 6.88
+  },
+  {
+   "p": "Minha",
+   "i": 7.44,
+   "f": 7.766
+  },
+  {
+   "p": "esperança",
+   "i": 7.766,
+   "f": 8.369
+  },
+  {
+   "p": "está",
+   "i": 8.369,
+   "f": 8.695
+  },
+  {
+   "p": "em",
+   "i": 8.695,
+   "f": 8.883
+  },
+  {
+   "p": "ti.",
+   "i": 8.883,
+   "f": 9.07
+  },
+  {
+   "p": "Quando",
+   "i": 10.06,
+   "f": 10.338
+  },
+  {
+   "p": "a",
+   "i": 10.338,
+   "f": 10.498
+  },
+  {
+   "p": "esperança",
+   "i": 10.498,
+   "f": 11.013
+  },
+  {
+   "p": "está",
+   "i": 11.013,
+   "f": 11.292
+  },
+  {
+   "p": "nele...",
+   "i": 11.292,
+   "f": 11.57
+  },
+  {
+   "p": "o",
+   "i": 12.16,
+   "f": 12.383
+  },
+  {
+   "p": "ano",
+   "i": 12.383,
+   "f": 12.77
+  },
+  {
+   "p": "pode",
+   "i": 12.77,
+   "f": 13.157
+  },
+  {
+   "p": "vir",
+   "i": 13.157,
+   "f": 13.38
+  },
+  {
+   "p": "como",
+   "i": 13.38,
+   "f": 13.767
+  },
+  {
+   "p": "vier.",
+   "i": 13.767,
+   "f": 13.99
+  },
+  {
+   "p": "Senhor,",
+   "i": 14.67,
+   "f": 15.16
+  },
+  {
+   "p": "sustenta",
+   "i": 15.38,
+   "f": 15.861
+  },
+  {
+   "p": "a",
+   "i": 15.861,
+   "f": 16.055,
+   "q": true
+  },
+  {
+   "p": "minha",
+   "i": 16.055,
+   "f": 16.393
+  },
+  {
+   "p": "fé",
+   "i": 16.393,
+   "f": 16.587
+  },
+  {
+   "p": "nesse",
+   "i": 16.587,
+   "f": 16.925,
+   "q": true
+  },
+  {
+   "p": "ano",
+   "i": 16.925,
+   "f": 17.262
+  },
+  {
+   "p": "novo.",
+   "i": 17.262,
+   "f": 17.6
+  },
+  {
+   "p": "Bom",
+   "i": 18.5,
+   "f": 18.885
+  },
+  {
+   "p": "dia.",
+   "i": 18.885,
+   "f": 19.27
+  },
+  {
+   "p": "Se",
+   "i": 19.87,
+   "f": 20.071
+  },
+  {
+   "p": "você",
+   "i": 20.071,
+   "f": 20.421
+  },
+  {
+   "p": "recebe,",
+   "i": 20.421,
+   "f": 20.92
+  },
+  {
+   "p": "escreve",
+   "i": 21.19,
+   "f": 21.889
+  },
+  {
+   "p": "amém.",
+   "i": 21.889,
+   "f": 22.38
+  },
+  {
+   "p": "E",
+   "i": 23.06,
+   "f": 23.237
+  },
+  {
+   "p": "manda",
+   "i": 23.237,
+   "f": 23.546
+  },
+  {
+   "p": "esse",
+   "i": 23.546,
+   "f": 23.854
+  },
+  {
+   "p": "bom",
+   "i": 23.854,
+   "f": 24.032
+  },
+  {
+   "p": "dia",
+   "i": 24.032,
+   "f": 24.209
+  },
+  {
+   "p": "pra",
+   "i": 24.209,
+   "f": 24.386
+  },
+  {
+   "p": "alguém",
+   "i": 24.386,
+   "f": 24.695
+  },
+  {
+   "p": "que",
+   "i": 24.695,
+   "f": 24.872
+  },
+  {
+   "p": "precisa",
+   "i": 24.872,
+   "f": 25.312
+  },
+  {
+   "p": "de",
+   "i": 25.312,
+   "f": 25.489
+  },
+  {
+   "p": "esperança.",
+   "i": 25.489,
+   "f": 26.06
+  }
+ ],
+ "versiculo": {
+  "de": 9,
+  "ate": 21,
+  "referencia": "Salmos 39:7"
+ },
+ "fecho": {
+  "inicio": 26.68,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "E agora, SENHOR, o que eu espero? Minha esperança está em ti.",
+   "referencia": "Salmos 39:7"
+  }
+ ],
+ "roteiro": "No que você colocou a sua esperança? Davi escreveu: E agora, Senhor, o que eu espero? Minha esperança está em ti. Quando a esperança está nele... o ano pode vir como vier. Senhor, sustenta a minha fé nesse ano novo. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que precisa de esperança.",
+ "gancho": {
+  "palavras": 7,
+  "quebras": [
+   3,
+   6
+  ]
+ }
+}

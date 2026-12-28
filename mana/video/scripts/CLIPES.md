@@ -36,7 +36,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - manha/6693824 (13.0 s): mulher de pijama branco sentada no parapeito de uma janela grande, tomando café, com prédios ao fundo (cena de cidade, não combina com fala de campo ou manjedoura)
 - manha/6860448 (13.0 s): mãos sobre uma Bíblia aberta na cama
 - manha/6860760 (13.0 s): mulher orando
-- manha/6860999 (13.0 s): mulher de jaqueta clara lendo a Bíblia sobre a mesa
+- manha/6860999 (13.0 s): mulher de jaqueta clara lendo a Bíblia sobre a mesa (perto de 3 s ela fecha os olhos e levanta as mãos sobre a Bíblia, serve pra passar de leitura pra oração)
 - manha/7218286 (13.0 s): mulher de cabelo escuro orando numa igreja, olhando pra cima
 - manha/7220097 (13.0 s): a mesma mulher de cabelo escuro orando numa igreja, de mãos juntas
 - manha/7597968 (10.0 s): mulher acordando com o celular na mão, na cama
@@ -55,7 +55,7 @@ Descrição conferida nas folhas de quadros. Atualizar aqui quando entrar clipe 
 - noite/13203979 (11.0 s): cidade ao anoitecer
 - noite/14209304 (10.7 s): estrelas entre as árvores
 - noite/14813142 (8.5 s): vela acesa
-- noite/15215243 (13.0 s): cortina com luz por trás
+- noite/15215243 (13.0 s): cortina com luz por trás. Perto de 4,5 s um homem em silhueta entra pela esquerda e abre a cortina... usar só em trecho de até 3 s (com a fusão dá 3,8 s de clipe)
 - noite/15634329 (13.0 s): mar ao entardecer
 - noite/15859889 (10.4 s): casa iluminada vista de cima, ao anoitecer
 - noite/16839840 (8.1 s): notebook com a tela acesa (imagem colorida), velas vermelhas e café, num quarto escuro

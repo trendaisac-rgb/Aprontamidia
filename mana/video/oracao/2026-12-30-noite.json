@@ -1,0 +1,426 @@
+{
+ "voz": "oracao/2026-12-30-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 40.52,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/20393311.mp4",
+  "oracao/banco-noite/10489477.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/15215243.mp4",
+  "oracao/banco-noite/19675280.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/13203979.mp4"
+ ],
+ "trocas": [
+  0.0,
+  4.13,
+  9.08,
+  16.33,
+  20.9,
+  23.52,
+  28.56,
+  33.7
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Quarta-feira, 30 de dezembro",
+ "palavras": [
+  {
+   "p": "Tem",
+   "i": 0.0,
+   "f": 0.243
+  },
+  {
+   "p": "um",
+   "i": 0.243,
+   "f": 0.485
+  },
+  {
+   "p": "erro",
+   "i": 0.485,
+   "f": 0.907
+  },
+  {
+   "p": "desse",
+   "i": 0.907,
+   "f": 1.329
+  },
+  {
+   "p": "ano",
+   "i": 1.329,
+   "f": 1.751
+  },
+  {
+   "p": "que",
+   "i": 1.751,
+   "f": 1.994
+  },
+  {
+   "p": "você",
+   "i": 1.994,
+   "f": 2.416
+  },
+  {
+   "p": "ainda",
+   "i": 2.416,
+   "f": 2.838
+  },
+  {
+   "p": "carrega?",
+   "i": 2.838,
+   "f": 3.44
+  },
+  {
+   "p": "João",
+   "i": 4.28,
+   "f": 4.751
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.751,
+   "f": 5.92
+  },
+  {
+   "p": "Se",
+   "i": 6.06,
+   "f": 6.383
+  },
+  {
+   "p": "confessarmos",
+   "i": 6.383,
+   "f": 7.425
+  },
+  {
+   "p": "nossos",
+   "i": 7.425,
+   "f": 7.988
+  },
+  {
+   "p": "pecados,",
+   "i": 7.988,
+   "f": 8.79
+  },
+  {
+   "p": "ele",
+   "i": 9.18,
+   "f": 9.633,
+   "q": true
+  },
+  {
+   "p": "é",
+   "i": 9.633,
+   "f": 9.893
+  },
+  {
+   "p": "fiel",
+   "i": 9.893,
+   "f": 10.154
+  },
+  {
+   "p": "e",
+   "i": 10.154,
+   "f": 10.414
+  },
+  {
+   "p": "justo",
+   "i": 10.414,
+   "f": 10.867
+  },
+  {
+   "p": "para",
+   "i": 10.867,
+   "f": 11.32
+  },
+  {
+   "p": "nos",
+   "i": 11.32,
+   "f": 11.581
+  },
+  {
+   "p": "perdoar",
+   "i": 11.581,
+   "f": 12.034
+  },
+  {
+   "p": "os",
+   "i": 12.034,
+   "f": 12.294
+  },
+  {
+   "p": "pecados",
+   "i": 12.294,
+   "f": 12.94
+  },
+  {
+   "p": "e",
+   "i": 13.12,
+   "f": 13.345,
+   "q": true
+  },
+  {
+   "p": "nos",
+   "i": 13.345,
+   "f": 13.571
+  },
+  {
+   "p": "purificar",
+   "i": 13.571,
+   "f": 14.297
+  },
+  {
+   "p": "de",
+   "i": 14.297,
+   "f": 14.522
+  },
+  {
+   "p": "toda",
+   "i": 14.522,
+   "f": 14.914
+  },
+  {
+   "p": "injustiça.",
+   "i": 14.914,
+   "f": 15.64
+  },
+  {
+   "p": "Se",
+   "i": 16.48,
+   "f": 16.753
+  },
+  {
+   "p": "você",
+   "i": 16.753,
+   "f": 17.228
+  },
+  {
+   "p": "já",
+   "i": 17.228,
+   "f": 17.5
+  },
+  {
+   "p": "pediu",
+   "i": 17.5,
+   "f": 17.975
+  },
+  {
+   "p": "perdão...",
+   "i": 17.975,
+   "f": 18.45
+  },
+  {
+   "p": "ele",
+   "i": 18.99,
+   "f": 19.46
+  },
+  {
+   "p": "já",
+   "i": 19.46,
+   "f": 19.73
+  },
+  {
+   "p": "perdoou.",
+   "i": 19.73,
+   "f": 20.2
+  },
+  {
+   "p": "Não",
+   "i": 21.05,
+   "f": 21.226
+  },
+  {
+   "p": "leva",
+   "i": 21.226,
+   "f": 21.531
+  },
+  {
+   "p": "esse",
+   "i": 21.531,
+   "f": 21.837,
+   "q": true
+  },
+  {
+   "p": "peso",
+   "i": 21.837,
+   "f": 22.143
+  },
+  {
+   "p": "pro",
+   "i": 22.143,
+   "f": 22.319,
+   "q": true
+  },
+  {
+   "p": "ano",
+   "i": 22.319,
+   "f": 22.624
+  },
+  {
+   "p": "novo.",
+   "i": 22.624,
+   "f": 22.93
+  },
+  {
+   "p": "Senhor,",
+   "i": 23.67,
+   "f": 24.31
+  },
+  {
+   "p": "eu",
+   "i": 24.66,
+   "f": 24.976
+  },
+  {
+   "p": "deixo",
+   "i": 24.976,
+   "f": 25.526
+  },
+  {
+   "p": "a",
+   "i": 25.526,
+   "f": 25.842,
+   "q": true
+  },
+  {
+   "p": "minha",
+   "i": 25.842,
+   "f": 26.392
+  },
+  {
+   "p": "culpa",
+   "i": 26.392,
+   "f": 26.942
+  },
+  {
+   "p": "em",
+   "i": 26.942,
+   "f": 27.258,
+   "q": true
+  },
+  {
+   "p": "tuas",
+   "i": 27.258,
+   "f": 27.574
+  },
+  {
+   "p": "mãos.",
+   "i": 27.574,
+   "f": 27.89
+  },
+  {
+   "p": "Boa",
+   "i": 28.71,
+   "f": 29.016
+  },
+  {
+   "p": "noite.",
+   "i": 29.016,
+   "f": 29.55
+  },
+  {
+   "p": "Se",
+   "i": 30.4,
+   "f": 30.674
+  },
+  {
+   "p": "você",
+   "i": 30.674,
+   "f": 31.15
+  },
+  {
+   "p": "recebe,",
+   "i": 31.15,
+   "f": 31.83
+  },
+  {
+   "p": "escreve",
+   "i": 31.99,
+   "f": 32.631
+  },
+  {
+   "p": "amém.",
+   "i": 32.631,
+   "f": 33.08
+  },
+  {
+   "p": "E",
+   "i": 33.85,
+   "f": 34.076
+  },
+  {
+   "p": "manda",
+   "i": 34.076,
+   "f": 34.471
+  },
+  {
+   "p": "pra",
+   "i": 34.471,
+   "f": 34.697
+  },
+  {
+   "p": "alguém",
+   "i": 34.697,
+   "f": 35.091
+  },
+  {
+   "p": "que",
+   "i": 35.091,
+   "f": 35.318
+  },
+  {
+   "p": "precisa",
+   "i": 35.318,
+   "f": 35.879
+  },
+  {
+   "p": "se",
+   "i": 35.879,
+   "f": 36.106
+  },
+  {
+   "p": "perdoar.",
+   "i": 36.106,
+   "f": 36.5
+  }
+ ],
+ "versiculo": {
+  "de": 11,
+  "ate": 31,
+  "referencia": "1 João 1:9"
+ },
+ "fecho": {
+  "inicio": 37.12,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Se confessarmos nossos pecados, ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça.",
+   "referencia": "1 João 1:9"
+  }
+ ],
+ "roteiro": "Tem um erro desse ano que você ainda carrega? João escreveu: Se confessarmos nossos pecados, ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça. Se você já pediu perdão... ele já perdoou. Não leva esse peso pro ano novo. Senhor, eu deixo a minha culpa em tuas mãos. Boa noite. Se você recebe, escreve amém. E manda pra alguém que precisa se perdoar.",
+ "gancho": {
+  "palavras": 9,
+  "quebras": [
+   3,
+   6
+  ],
+  "tamanho": 98
+ }
+}

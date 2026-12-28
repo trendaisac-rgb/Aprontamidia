@@ -3,10 +3,10 @@ B='/home/claude/mana-biblia/mobile/assets/bible/blivre/'
 def v(book,c,vs): 
     d=json.load(open(B+book+'.bjson')); return ' '.join(d[c-1][x-1] for x in vs)
 J={
- 'm27':('2026-12-27-manha','Bom dia · Domingo, 27 de dezembro','Hebreus 13:8',v('HEB',13,[8]),8),
- 'n27':('2026-12-27-noite','Boa noite · Domingo, 27 de dezembro','Salmos 121:8',v('PSA',121,[8]),9),
- 'm28':('2026-12-28-manha','Bom dia · Segunda-feira, 28 de dezembro','2 Coríntios 5:17',v('2CO',5,[17]),9),
- 'n28':('2026-12-28-noite','Boa noite · Segunda-feira, 28 de dezembro','Isaías 40:29',v('ISA',40,[29]),7),
+ 'm29':('2026-12-29-manha','Bom dia · Terça-feira, 29 de dezembro','Salmos 37:23',v('PSA',37,[23]),8),
+ 'n29':('2026-12-29-noite','Boa noite · Terça-feira, 29 de dezembro','Eclesiastes 3:1',v('ECC',3,[1]),8),
+ 'm30':('2026-12-30-manha','Bom dia · Quarta-feira, 30 de dezembro','Salmos 39:7',v('PSA',39,[7]),7),
+ 'n30':('2026-12-30-noite','Boa noite · Quarta-feira, 30 de dezembro','1 João 1:9',v('1JN',1,[9]),9),
 }
 k=sys.argv[1]; clipes=sys.argv[2]; quebras=sys.argv[3] if len(sys.argv)>3 else ''; trocas=sys.argv[4] if len(sys.argv)>4 else ''
 pasta,etq,ref,txt,g=J[k]

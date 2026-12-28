@@ -1,0 +1,367 @@
+{
+ "voz": "oracao/2026-12-29-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 30.83,
+ "clipes": [
+  "oracao/banco-manha/5974539.mp4",
+  "oracao/banco-manha/12098241.mp4",
+  "oracao/banco-manha/6860999.mp4",
+  "oracao/banco-manha/7220097.mp4",
+  "oracao/banco-manha/16817667.mp4",
+  "oracao/banco-manha/7597968.mp4"
+ ],
+ "trocas": [
+  0.0,
+  2.97,
+  11.52,
+  15.84,
+  19.42,
+  23.84
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Terça-feira, 29 de dezembro",
+ "palavras": [
+  {
+   "p": "Já",
+   "i": 0.0,
+   "f": 0.2
+  },
+  {
+   "p": "fez",
+   "i": 0.2,
+   "f": 0.401
+  },
+  {
+   "p": "seus",
+   "i": 0.401,
+   "f": 0.601
+  },
+  {
+   "p": "planos",
+   "i": 0.601,
+   "f": 0.95
+  },
+  {
+   "p": "pro",
+   "i": 0.95,
+   "f": 1.15
+  },
+  {
+   "p": "ano",
+   "i": 1.15,
+   "f": 1.499
+  },
+  {
+   "p": "que",
+   "i": 1.499,
+   "f": 1.7
+  },
+  {
+   "p": "vem?",
+   "i": 1.7,
+   "f": 1.9
+  },
+  {
+   "p": "Davi",
+   "i": 3.12,
+   "f": 3.606
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.606,
+   "f": 4.3
+  },
+  {
+   "p": "Os",
+   "i": 4.63,
+   "f": 4.87
+  },
+  {
+   "p": "passos",
+   "i": 4.87,
+   "f": 5.287
+  },
+  {
+   "p": "do",
+   "i": 5.287,
+   "f": 5.527
+  },
+  {
+   "p": "homem",
+   "i": 5.527,
+   "f": 5.945
+  },
+  {
+   "p": "justo",
+   "i": 5.945,
+   "f": 6.362
+  },
+  {
+   "p": "são",
+   "i": 6.362,
+   "f": 6.602
+  },
+  {
+   "p": "preparados",
+   "i": 6.602,
+   "f": 7.375
+  },
+  {
+   "p": "pelo",
+   "i": 7.375,
+   "f": 7.792
+  },
+  {
+   "p": "Senhor;",
+   "i": 7.792,
+   "f": 8.21,
+   "t": "SENHOR;"
+  },
+  {
+   "p": "e",
+   "i": 8.62,
+   "f": 8.79
+  },
+  {
+   "p": "ele",
+   "i": 8.79,
+   "f": 9.085
+  },
+  {
+   "p": "tem",
+   "i": 9.085,
+   "f": 9.255
+  },
+  {
+   "p": "prazer",
+   "i": 9.255,
+   "f": 9.55
+  },
+  {
+   "p": "em",
+   "i": 9.55,
+   "f": 9.719
+  },
+  {
+   "p": "seu",
+   "i": 9.719,
+   "f": 9.889
+  },
+  {
+   "p": "caminho.",
+   "i": 9.889,
+   "f": 10.31
+  },
+  {
+   "p": "Faz",
+   "i": 11.67,
+   "f": 11.875
+  },
+  {
+   "p": "a",
+   "i": 11.875,
+   "f": 12.079
+  },
+  {
+   "p": "sua",
+   "i": 12.079,
+   "f": 12.284
+  },
+  {
+   "p": "lista...",
+   "i": 12.284,
+   "f": 12.64,
+   "j": true
+  },
+  {
+   "p": "mas",
+   "i": 13.16,
+   "f": 13.362
+  },
+  {
+   "p": "deixa",
+   "i": 13.362,
+   "f": 13.714
+  },
+  {
+   "p": "Deus",
+   "i": 13.714,
+   "f": 13.916,
+   "q": true
+  },
+  {
+   "p": "preparar",
+   "i": 13.916,
+   "f": 14.417
+  },
+  {
+   "p": "o",
+   "i": 14.417,
+   "f": 14.619,
+   "q": true
+  },
+  {
+   "p": "caminho.",
+   "i": 14.619,
+   "f": 15.12
+  },
+  {
+   "p": "Senhor,",
+   "i": 15.99,
+   "f": 16.64
+  },
+  {
+   "p": "guia",
+   "i": 17.09,
+   "f": 17.395
+  },
+  {
+   "p": "cada",
+   "i": 17.395,
+   "f": 17.925
+  },
+  {
+   "p": "passo",
+   "i": 17.925,
+   "f": 18.455,
+   "q": true
+  },
+  {
+   "p": "meu.",
+   "i": 18.455,
+   "f": 18.76
+  },
+  {
+   "p": "Bom",
+   "i": 19.57,
+   "f": 19.895
+  },
+  {
+   "p": "dia.",
+   "i": 19.895,
+   "f": 20.22
+  },
+  {
+   "p": "Se",
+   "i": 20.92,
+   "f": 21.157
+  },
+  {
+   "p": "você",
+   "i": 21.157,
+   "f": 21.571
+  },
+  {
+   "p": "recebe,",
+   "i": 21.571,
+   "f": 22.16
+  },
+  {
+   "p": "escreve",
+   "i": 22.46,
+   "f": 23.065
+  },
+  {
+   "p": "amém.",
+   "i": 23.065,
+   "f": 23.49
+  },
+  {
+   "p": "E",
+   "i": 23.99,
+   "f": 24.17
+  },
+  {
+   "p": "manda",
+   "i": 24.17,
+   "f": 24.482
+  },
+  {
+   "p": "esse",
+   "i": 24.482,
+   "f": 24.795
+  },
+  {
+   "p": "bom",
+   "i": 24.795,
+   "f": 24.974
+  },
+  {
+   "p": "dia",
+   "i": 24.974,
+   "f": 25.154
+  },
+  {
+   "p": "pra",
+   "i": 25.154,
+   "f": 25.333
+  },
+  {
+   "p": "alguém",
+   "i": 25.333,
+   "f": 25.646
+  },
+  {
+   "p": "que",
+   "i": 25.646,
+   "f": 25.826
+  },
+  {
+   "p": "está",
+   "i": 25.826,
+   "f": 26.138
+  },
+  {
+   "p": "cheio",
+   "i": 26.138,
+   "f": 26.318
+  },
+  {
+   "p": "de",
+   "i": 26.318,
+   "f": 26.497
+  },
+  {
+   "p": "planos.",
+   "i": 26.497,
+   "f": 26.81
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 26,
+  "referencia": "Salmos 37:23"
+ },
+ "fecho": {
+  "inicio": 27.43,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Os passos do homem justo são preparados pelo SENHOR; e ele tem prazer em seu caminho.",
+   "referencia": "Salmos 37:23"
+  }
+ ],
+ "roteiro": "Já fez seus planos pro ano que vem? Davi escreveu: Os passos do homem justo são preparados pelo Senhor; e ele tem prazer em seu caminho. Faz a sua lista... mas deixa Deus preparar o caminho. Senhor, guia cada passo meu. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que está cheio de planos.",
+ "gancho": {
+  "palavras": 8,
+  "quebras": [
+   4
+  ]
+ }
+}
