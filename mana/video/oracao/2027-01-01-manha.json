@@ -1,0 +1,440 @@
+{
+ "voz": "oracao/2027-01-01-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 39.55,
+ "clipes": [
+  "oracao/banco-manha/8298066.mp4",
+  "oracao/banco-manha/18675414.mp4",
+  "oracao/banco-manha/8195021.mp4",
+  "oracao/banco-manha/8745485.mp4",
+  "oracao/banco-manha/6860448.mp4",
+  "oracao/banco-manha/7218286.mp4",
+  "oracao/banco-manha/12212769.mp4",
+  "oracao/banco-manha/15499822.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.45,
+  8.35,
+  14.78,
+  20.21,
+  24.13,
+  28.49,
+  33.05
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Sexta-feira, 1º de janeiro",
+ "palavras": [
+  {
+   "p": "Já",
+   "i": 0.0,
+   "f": 0.246
+  },
+  {
+   "p": "recebeu",
+   "i": 0.246,
+   "f": 0.858
+  },
+  {
+   "p": "a",
+   "i": 0.858,
+   "f": 1.104
+  },
+  {
+   "p": "primeira",
+   "i": 1.104,
+   "f": 1.716
+  },
+  {
+   "p": "bênção",
+   "i": 1.716,
+   "f": 2.145
+  },
+  {
+   "p": "do",
+   "i": 2.145,
+   "f": 2.391
+  },
+  {
+   "p": "ano?",
+   "i": 2.391,
+   "f": 2.82
+  },
+  {
+   "p": "Moisés",
+   "i": 3.6,
+   "f": 4.074
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.074,
+   "f": 4.75
+  },
+  {
+   "p": "O",
+   "i": 5.34,
+   "f": 5.578
+  },
+  {
+   "p": "Senhor",
+   "i": 5.578,
+   "f": 5.992,
+   "t": "SENHOR"
+  },
+  {
+   "p": "te",
+   "i": 5.992,
+   "f": 6.23
+  },
+  {
+   "p": "abençoe,",
+   "i": 6.23,
+   "f": 6.82
+  },
+  {
+   "p": "e",
+   "i": 7.06,
+   "f": 7.269
+  },
+  {
+   "p": "te",
+   "i": 7.269,
+   "f": 7.477
+  },
+  {
+   "p": "guarde:",
+   "i": 7.477,
+   "f": 7.84
+  },
+  {
+   "p": "Faça",
+   "i": 8.45,
+   "f": 8.903
+  },
+  {
+   "p": "resplandecer",
+   "i": 8.903,
+   "f": 9.74
+  },
+  {
+   "p": "o",
+   "i": 9.74,
+   "f": 10.0
+  },
+  {
+   "p": "Senhor",
+   "i": 10.0,
+   "f": 10.453,
+   "t": "SENHOR"
+  },
+  {
+   "p": "seu",
+   "i": 10.453,
+   "f": 10.713
+  },
+  {
+   "p": "rosto",
+   "i": 10.713,
+   "f": 11.165
+  },
+  {
+   "p": "sobre",
+   "i": 11.165,
+   "f": 11.618
+  },
+  {
+   "p": "ti,",
+   "i": 11.618,
+   "f": 11.878
+  },
+  {
+   "p": "e",
+   "i": 11.878,
+   "f": 12.138
+  },
+  {
+   "p": "tenha",
+   "i": 12.138,
+   "f": 12.59
+  },
+  {
+   "p": "de",
+   "i": 12.59,
+   "f": 12.85
+  },
+  {
+   "p": "ti",
+   "i": 12.85,
+   "f": 13.11
+  },
+  {
+   "p": "misericórdia:",
+   "i": 13.27,
+   "f": 14.25
+  },
+  {
+   "p": "O",
+   "i": 14.88,
+   "f": 15.145
+  },
+  {
+   "p": "Senhor",
+   "i": 15.145,
+   "f": 15.606,
+   "t": "SENHOR"
+  },
+  {
+   "p": "levante",
+   "i": 15.606,
+   "f": 16.264
+  },
+  {
+   "p": "a",
+   "i": 16.264,
+   "f": 16.529
+  },
+  {
+   "p": "ti",
+   "i": 16.529,
+   "f": 16.794
+  },
+  {
+   "p": "seu",
+   "i": 16.794,
+   "f": 17.059
+  },
+  {
+   "p": "rosto,",
+   "i": 17.059,
+   "f": 17.52
+  },
+  {
+   "p": "e",
+   "i": 17.77,
+   "f": 17.84
+  },
+  {
+   "p": "ponha",
+   "i": 18.05,
+   "f": 18.609
+  },
+  {
+   "p": "em",
+   "i": 18.609,
+   "f": 18.93
+  },
+  {
+   "p": "ti",
+   "i": 19.17,
+   "f": 19.405
+  },
+  {
+   "p": "paz.",
+   "i": 19.405,
+   "f": 19.64
+  },
+  {
+   "p": "Essa",
+   "i": 20.36,
+   "f": 20.746
+  },
+  {
+   "p": "bênção",
+   "i": 20.746,
+   "f": 21.131
+  },
+  {
+   "p": "é",
+   "i": 21.131,
+   "f": 21.353
+  },
+  {
+   "p": "pra",
+   "i": 21.353,
+   "f": 21.574
+  },
+  {
+   "p": "você...",
+   "i": 21.574,
+   "f": 21.96
+  },
+  {
+   "p": "e",
+   "i": 22.55,
+   "f": 22.742
+  },
+  {
+   "p": "pra",
+   "i": 22.742,
+   "f": 22.934
+  },
+  {
+   "p": "sua",
+   "i": 22.934,
+   "f": 23.126,
+   "q": true
+  },
+  {
+   "p": "casa.",
+   "i": 23.126,
+   "f": 23.46
+  },
+  {
+   "p": "Senhor,",
+   "i": 24.28,
+   "f": 25.06
+  },
+  {
+   "p": "abençoa",
+   "i": 25.33,
+   "f": 25.9
+  },
+  {
+   "p": "cada",
+   "i": 26.1,
+   "f": 26.585
+  },
+  {
+   "p": "dia",
+   "i": 26.585,
+   "f": 26.864
+  },
+  {
+   "p": "desse",
+   "i": 26.864,
+   "f": 27.349
+  },
+  {
+   "p": "ano",
+   "i": 27.349,
+   "f": 27.835
+  },
+  {
+   "p": "novo.",
+   "i": 27.835,
+   "f": 28.32
+  },
+  {
+   "p": "Bom",
+   "i": 28.64,
+   "f": 28.98
+  },
+  {
+   "p": "dia.",
+   "i": 28.98,
+   "f": 29.32
+  },
+  {
+   "p": "Se",
+   "i": 30.09,
+   "f": 30.31
+  },
+  {
+   "p": "você",
+   "i": 30.31,
+   "f": 30.694
+  },
+  {
+   "p": "recebe,",
+   "i": 30.694,
+   "f": 31.24
+  },
+  {
+   "p": "escreve",
+   "i": 31.4,
+   "f": 31.86
+  },
+  {
+   "p": "amém.",
+   "i": 32.19,
+   "f": 32.62,
+   "j": true
+  },
+  {
+   "p": "E",
+   "i": 33.2,
+   "f": 33.373
+  },
+  {
+   "p": "manda",
+   "i": 33.373,
+   "f": 33.675
+  },
+  {
+   "p": "essa",
+   "i": 33.675,
+   "f": 33.977
+  },
+  {
+   "p": "bênção",
+   "i": 33.977,
+   "f": 34.278
+  },
+  {
+   "p": "pra",
+   "i": 34.278,
+   "f": 34.452
+  },
+  {
+   "p": "alguém",
+   "i": 34.452,
+   "f": 34.753
+  },
+  {
+   "p": "que",
+   "i": 34.753,
+   "f": 34.927
+  },
+  {
+   "p": "você",
+   "i": 34.927,
+   "f": 35.228
+  },
+  {
+   "p": "ama.",
+   "i": 35.228,
+   "f": 35.53
+  }
+ ],
+ "versiculo": {
+  "de": 9,
+  "ate": 41,
+  "referencia": "Números 6:24-26"
+ },
+ "fecho": {
+  "inicio": 36.15,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "O SENHOR te abençoe, e te guarde: Faça resplandecer o SENHOR seu rosto sobre ti, e tenha de ti misericórdia: O SENHOR levante a ti seu rosto, e ponha em ti paz.",
+   "referencia": "Números 6:24-26"
+  }
+ ],
+ "roteiro": "Já recebeu a primeira bênção do ano? Moisés escreveu: O Senhor te abençoe, e te guarde: Faça resplandecer o Senhor seu rosto sobre ti, e tenha de ti misericórdia: O Senhor levante a ti seu rosto, e ponha em ti paz. Essa bênção é pra você... e pra sua casa. Senhor, abençoa cada dia desse ano novo. Bom dia. Se você recebe, escreve amém. E manda essa bênção pra alguém que você ama.",
+ "gancho": {
+  "palavras": 7,
+  "quebras": [
+   3,
+   5
+  ],
+  "tamanho": 106
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "voz": "oracao/2026-12-31-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 31.77,
+ "clipes": [
+  "oracao/banco-manha/6693824.mp4",
+  "oracao/banco-manha/17062559.mp4",
+  "oracao/banco-manha/15365448.mp4",
+  "oracao/banco-manha/6503215.mp4",
+  "oracao/banco-manha/6860760.mp4",
+  "oracao/banco-manha/15499818.mp4",
+  "oracao/banco-manha/16840382.mp4"
+ ],
+ "trocas": [
+  0.0,
+  2.33,
+  7.59,
+  10.73,
+  16.77,
+  20.1,
+  24.2
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Quinta-feira, 31 de dezembro",
+ "palavras": [
+  {
+   "p": "Já",
+   "i": 0.0,
+   "f": 0.206
+  },
+  {
+   "p": "agradeceu",
+   "i": 0.206,
+   "f": 0.868
+  },
+  {
+   "p": "por",
+   "i": 0.868,
+   "f": 1.074
+  },
+  {
+   "p": "esse",
+   "i": 1.074,
+   "f": 1.432
+  },
+  {
+   "p": "ano?",
+   "i": 1.432,
+   "f": 1.79
+  },
+  {
+   "p": "Davi",
+   "i": 2.48,
+   "f": 3.201
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.201,
+   "f": 4.23
+  },
+  {
+   "p": "Coroas",
+   "i": 4.48,
+   "f": 4.958
+  },
+  {
+   "p": "o",
+   "i": 4.958,
+   "f": 5.232
+  },
+  {
+   "p": "ano",
+   "i": 5.232,
+   "f": 5.71
+  },
+  {
+   "p": "com",
+   "i": 5.92,
+   "f": 6.259
+  },
+  {
+   "p": "tua",
+   "i": 6.259,
+   "f": 6.598
+  },
+  {
+   "p": "bondade;",
+   "i": 6.598,
+   "f": 7.44
+  },
+  {
+   "p": "e",
+   "i": 7.69,
+   "f": 7.945,
+   "q": true
+  },
+  {
+   "p": "teus",
+   "i": 7.945,
+   "f": 8.2
+  },
+  {
+   "p": "caminhos",
+   "i": 8.2,
+   "f": 8.834
+  },
+  {
+   "p": "transbordam",
+   "i": 8.834,
+   "f": 9.467
+  },
+  {
+   "p": "fartura.",
+   "i": 9.467,
+   "f": 10.1
+  },
+  {
+   "p": "Teve",
+   "i": 10.88,
+   "f": 11.273
+  },
+  {
+   "p": "dia",
+   "i": 11.273,
+   "f": 11.499
+  },
+  {
+   "p": "difícil...",
+   "i": 11.499,
+   "f": 12.06
+  },
+  {
+   "p": "mas",
+   "i": 12.66,
+   "f": 12.908
+  },
+  {
+   "p": "teve",
+   "i": 12.908,
+   "f": 13.34
+  },
+  {
+   "p": "bondade",
+   "i": 13.34,
+   "f": 13.956
+  },
+  {
+   "p": "de",
+   "i": 13.956,
+   "f": 14.204
+  },
+  {
+   "p": "Deus",
+   "i": 14.204,
+   "f": 14.452
+  },
+  {
+   "p": "em",
+   "i": 14.452,
+   "f": 14.7
+  },
+  {
+   "p": "cada",
+   "i": 14.91,
+   "f": 15.539
+  },
+  {
+   "p": "um",
+   "i": 15.539,
+   "f": 15.901
+  },
+  {
+   "p": "deles.",
+   "i": 15.901,
+   "f": 16.53
+  },
+  {
+   "p": "Senhor,",
+   "i": 16.92,
+   "f": 17.56
+  },
+  {
+   "p": "obrigado",
+   "i": 18.04,
+   "f": 18.663
+  },
+  {
+   "p": "por",
+   "i": 18.663,
+   "f": 18.857,
+   "q": true
+  },
+  {
+   "p": "esse",
+   "i": 18.857,
+   "f": 19.193
+  },
+  {
+   "p": "ano.",
+   "i": 19.193,
+   "f": 19.53
+  },
+  {
+   "p": "Bom",
+   "i": 20.25,
+   "f": 20.555
+  },
+  {
+   "p": "dia.",
+   "i": 20.555,
+   "f": 20.86
+  },
+  {
+   "p": "Se",
+   "i": 21.43,
+   "f": 21.654
+  },
+  {
+   "p": "você",
+   "i": 21.654,
+   "f": 22.044
+  },
+  {
+   "p": "recebe,",
+   "i": 22.044,
+   "f": 22.6
+  },
+  {
+   "p": "escreve",
+   "i": 22.93,
+   "f": 23.5
+  },
+  {
+   "p": "amém.",
+   "i": 23.5,
+   "f": 23.9
+  },
+  {
+   "p": "E",
+   "i": 24.35,
+   "f": 24.554
+  },
+  {
+   "p": "manda",
+   "i": 24.554,
+   "f": 24.908
+  },
+  {
+   "p": "esse",
+   "i": 24.908,
+   "f": 25.262
+  },
+  {
+   "p": "bom",
+   "i": 25.262,
+   "f": 25.466
+  },
+  {
+   "p": "dia",
+   "i": 25.466,
+   "f": 25.669
+  },
+  {
+   "p": "pra",
+   "i": 25.669,
+   "f": 25.873
+  },
+  {
+   "p": "alguém",
+   "i": 25.873,
+   "f": 26.227
+  },
+  {
+   "p": "que",
+   "i": 26.227,
+   "f": 26.431
+  },
+  {
+   "p": "fez",
+   "i": 26.431,
+   "f": 26.634,
+   "q": true
+  },
+  {
+   "p": "parte",
+   "i": 26.634,
+   "f": 26.989
+  },
+  {
+   "p": "do",
+   "i": 26.989,
+   "f": 27.192,
+   "q": true
+  },
+  {
+   "p": "seu",
+   "i": 27.192,
+   "f": 27.396
+  },
+  {
+   "p": "ano.",
+   "i": 27.396,
+   "f": 27.75
+  }
+ ],
+ "versiculo": {
+  "de": 7,
+  "ate": 18,
+  "referencia": "Salmos 65:11"
+ },
+ "fecho": {
+  "inicio": 28.37,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Coroas o ano com tua bondade; e teus caminhos transbordam fartura.",
+   "referencia": "Salmos 65:11"
+  }
+ ],
+ "roteiro": "Já agradeceu por esse ano? Davi escreveu: Coroas o ano com tua bondade; e teus caminhos transbordam fartura. Teve dia difícil... mas teve bondade de Deus em cada um deles. Senhor, obrigado por esse ano. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que fez parte do seu ano.",
+ "gancho": {
+  "palavras": 5,
+  "quebras": [
+   2
+  ]
+ }
+}

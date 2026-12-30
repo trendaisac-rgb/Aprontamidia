@@ -1,0 +1,375 @@
+{
+ "voz": "oracao/2027-01-01-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 36.5,
+ "clipes": [
+  "oracao/banco-noite/6598883.mp4",
+  "oracao/banco-noite/10489477.mp4",
+  "oracao/banco-noite/16998437.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/20393311.mp4",
+  "oracao/banco-noite/6718232.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.24,
+  11.98,
+  16.12,
+  19.39,
+  23.76,
+  29.36
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Sexta-feira, 1º de janeiro",
+ "palavras": [
+  {
+   "p": "Como",
+   "i": 0.0,
+   "f": 0.346
+  },
+  {
+   "p": "foi",
+   "i": 0.346,
+   "f": 0.545
+  },
+  {
+   "p": "o",
+   "i": 0.545,
+   "f": 0.744
+  },
+  {
+   "p": "seu",
+   "i": 0.744,
+   "f": 0.943
+  },
+  {
+   "p": "primeiro",
+   "i": 0.943,
+   "f": 1.436
+  },
+  {
+   "p": "dia",
+   "i": 1.436,
+   "f": 1.635
+  },
+  {
+   "p": "do",
+   "i": 1.635,
+   "f": 1.834
+  },
+  {
+   "p": "ano?",
+   "i": 1.834,
+   "f": 2.18
+  },
+  {
+   "p": "Davi",
+   "i": 3.39,
+   "f": 3.848
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.848,
+   "f": 4.5
+  },
+  {
+   "p": "Tu",
+   "i": 5.11,
+   "f": 5.383
+  },
+  {
+   "p": "me",
+   "i": 5.383,
+   "f": 5.655
+  },
+  {
+   "p": "envolves",
+   "i": 5.655,
+   "f": 6.331
+  },
+  {
+   "p": "por",
+   "i": 6.331,
+   "f": 6.604
+  },
+  {
+   "p": "detrás",
+   "i": 6.604,
+   "f": 7.079
+  },
+  {
+   "p": "e",
+   "i": 7.079,
+   "f": 7.351
+  },
+  {
+   "p": "pela",
+   "i": 7.351,
+   "f": 7.826
+  },
+  {
+   "p": "frente,",
+   "i": 7.826,
+   "f": 8.3
+  },
+  {
+   "p": "e",
+   "i": 8.77,
+   "f": 9.006
+  },
+  {
+   "p": "pões",
+   "i": 9.006,
+   "f": 9.242
+  },
+  {
+   "p": "tua",
+   "i": 9.242,
+   "f": 9.478
+  },
+  {
+   "p": "mão",
+   "i": 9.478,
+   "f": 9.714
+  },
+  {
+   "p": "sobre",
+   "i": 9.714,
+   "f": 10.124
+  },
+  {
+   "p": "mim.",
+   "i": 10.124,
+   "f": 10.36
+  },
+  {
+   "p": "O",
+   "i": 12.13,
+   "f": 12.338
+  },
+  {
+   "p": "ano",
+   "i": 12.338,
+   "f": 12.7
+  },
+  {
+   "p": "que",
+   "i": 12.7,
+   "f": 12.908
+  },
+  {
+   "p": "passou...",
+   "i": 12.908,
+   "f": 13.27,
+   "j": true
+  },
+  {
+   "p": "e",
+   "i": 14.04,
+   "f": 14.201
+  },
+  {
+   "p": "o",
+   "i": 14.201,
+   "f": 14.361
+  },
+  {
+   "p": "ano",
+   "i": 14.361,
+   "f": 14.641
+  },
+  {
+   "p": "que",
+   "i": 14.641,
+   "f": 14.801
+  },
+  {
+   "p": "começou...",
+   "i": 14.801,
+   "f": 15.2
+  },
+  {
+   "p": "Deus",
+   "i": 16.27,
+   "f": 16.591
+  },
+  {
+   "p": "está",
+   "i": 16.591,
+   "f": 17.15
+  },
+  {
+   "p": "dos",
+   "i": 17.15,
+   "f": 17.47
+  },
+  {
+   "p": "dois",
+   "i": 17.47,
+   "f": 17.791
+  },
+  {
+   "p": "lados.",
+   "i": 17.791,
+   "f": 18.35
+  },
+  {
+   "p": "Senhor,",
+   "i": 19.54,
+   "f": 20.06
+  },
+  {
+   "p": "eu",
+   "i": 21.02,
+   "f": 21.228
+  },
+  {
+   "p": "descanso",
+   "i": 21.228,
+   "f": 21.745
+  },
+  {
+   "p": "na",
+   "i": 21.745,
+   "f": 21.953,
+   "q": true
+  },
+  {
+   "p": "tua",
+   "i": 21.953,
+   "f": 22.162
+  },
+  {
+   "p": "mão.",
+   "i": 22.162,
+   "f": 22.37
+  },
+  {
+   "p": "Boa",
+   "i": 23.91,
+   "f": 24.202
+  },
+  {
+   "p": "noite.",
+   "i": 24.202,
+   "f": 24.71
+  },
+  {
+   "p": "Se",
+   "i": 25.77,
+   "f": 25.958
+  },
+  {
+   "p": "você",
+   "i": 25.958,
+   "f": 26.284
+  },
+  {
+   "p": "recebe,",
+   "i": 26.284,
+   "f": 26.75
+  },
+  {
+   "p": "escreve",
+   "i": 27.74,
+   "f": 28.245
+  },
+  {
+   "p": "amém.",
+   "i": 28.245,
+   "f": 28.6
+  },
+  {
+   "p": "E",
+   "i": 29.51,
+   "f": 29.716
+  },
+  {
+   "p": "manda",
+   "i": 29.716,
+   "f": 30.074
+  },
+  {
+   "p": "pra",
+   "i": 30.074,
+   "f": 30.279
+  },
+  {
+   "p": "alguém",
+   "i": 30.279,
+   "f": 30.637
+  },
+  {
+   "p": "que",
+   "i": 30.637,
+   "f": 30.843
+  },
+  {
+   "p": "precisa",
+   "i": 30.843,
+   "f": 31.353,
+   "q": true
+  },
+  {
+   "p": "dormir",
+   "i": 31.353,
+   "f": 31.711
+  },
+  {
+   "p": "em",
+   "i": 31.711,
+   "f": 31.916,
+   "q": true
+  },
+  {
+   "p": "paz",
+   "i": 31.916,
+   "f": 32.122
+  },
+  {
+   "p": "hoje.",
+   "i": 32.122,
+   "f": 32.48
+  }
+ ],
+ "versiculo": {
+  "de": 10,
+  "ate": 24,
+  "referencia": "Salmos 139:5"
+ },
+ "fecho": {
+  "inicio": 33.1,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Tu me envolves por detrás e pela frente, e pões tua mão sobre mim.",
+   "referencia": "Salmos 139:5"
+  }
+ ],
+ "roteiro": "Como foi o seu primeiro dia do ano? Davi escreveu: Tu me envolves por detrás e pela frente, e pões tua mão sobre mim. O ano que passou... e o ano que começou... Deus está dos dois lados. Senhor, eu descanso na tua mão. Boa noite. Se você recebe, escreve amém. E manda pra alguém que precisa dormir em paz hoje.",
+ "gancho": {
+  "palavras": 8,
+  "quebras": [
+   4,
+   6
+  ]
+ }
+}
