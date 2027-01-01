@@ -1,0 +1,425 @@
+{
+ "voz": "oracao/2027-01-03-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 36.32,
+ "clipes": [
+  "oracao/banco-manha/5974539.mp4",
+  "oracao/banco-manha/18675414.mp4",
+  "oracao/banco-manha/15365448.mp4",
+  "oracao/banco-manha/15499818.mp4",
+  "oracao/banco-manha/6503215.mp4",
+  "oracao/banco-manha/6860760.mp4",
+  "oracao/banco-manha/5199836.mp4",
+  "oracao/banco-manha/6693824.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.29,
+  8.17,
+  11.69,
+  15.88,
+  21.53,
+  25.35,
+  29.32
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Domingo, 3 de janeiro",
+ "palavras": [
+  {
+   "p": "Onde",
+   "i": 0.0,
+   "f": 0.359
+  },
+  {
+   "p": "você",
+   "i": 0.359,
+   "f": 0.717
+  },
+  {
+   "p": "vai",
+   "i": 0.717,
+   "f": 0.923
+  },
+  {
+   "p": "buscar",
+   "i": 0.923,
+   "f": 1.282
+  },
+  {
+   "p": "alegria",
+   "i": 1.282,
+   "f": 1.793
+  },
+  {
+   "p": "esse",
+   "i": 1.793,
+   "f": 2.151
+  },
+  {
+   "p": "ano?",
+   "i": 2.151,
+   "f": 2.51
+  },
+  {
+   "p": "Davi",
+   "i": 3.44,
+   "f": 3.828
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.828,
+   "f": 4.38
+  },
+  {
+   "p": "Tu",
+   "i": 5.13,
+   "f": 5.337
+  },
+  {
+   "p": "me",
+   "i": 5.337,
+   "f": 5.545
+  },
+  {
+   "p": "farás",
+   "i": 5.545,
+   "f": 5.906
+  },
+  {
+   "p": "conhecer",
+   "i": 5.906,
+   "f": 6.42
+  },
+  {
+   "p": "o",
+   "i": 6.42,
+   "f": 6.627
+  },
+  {
+   "p": "caminho",
+   "i": 6.627,
+   "f": 7.142
+  },
+  {
+   "p": "da",
+   "i": 7.142,
+   "f": 7.349
+  },
+  {
+   "p": "vida;",
+   "i": 7.349,
+   "f": 7.71
+  },
+  {
+   "p": "fartura",
+   "i": 8.27,
+   "f": 8.977
+  },
+  {
+   "p": "de",
+   "i": 8.977,
+   "f": 9.262
+  },
+  {
+   "p": "alegrias",
+   "i": 9.262,
+   "f": 9.969
+  },
+  {
+   "p": "há",
+   "i": 9.969,
+   "f": 10.253
+  },
+  {
+   "p": "em",
+   "i": 10.253,
+   "f": 10.538
+  },
+  {
+   "p": "tua",
+   "i": 10.538,
+   "f": 10.823
+  },
+  {
+   "p": "presença;",
+   "i": 10.823,
+   "f": 11.53
+  },
+  {
+   "p": "agrados",
+   "i": 11.79,
+   "f": 12.383
+  },
+  {
+   "p": "estão",
+   "i": 12.383,
+   "f": 12.799
+  },
+  {
+   "p": "em",
+   "i": 12.799,
+   "f": 13.038
+  },
+  {
+   "p": "tua",
+   "i": 13.038,
+   "f": 13.277
+  },
+  {
+   "p": "mão",
+   "i": 13.277,
+   "f": 13.515
+  },
+  {
+   "p": "direita",
+   "i": 13.515,
+   "f": 14.108
+  },
+  {
+   "p": "para",
+   "i": 14.108,
+   "f": 14.524
+  },
+  {
+   "p": "sempre.",
+   "i": 14.524,
+   "f": 14.94
+  },
+  {
+   "p": "Alegria",
+   "i": 16.03,
+   "f": 16.61
+  },
+  {
+   "p": "que",
+   "i": 16.61,
+   "f": 16.843
+  },
+  {
+   "p": "dura...",
+   "i": 16.843,
+   "f": 17.25
+  },
+  {
+   "p": "não",
+   "i": 17.69,
+   "f": 18.013
+  },
+  {
+   "p": "vem",
+   "i": 18.013,
+   "f": 18.335
+  },
+  {
+   "p": "das",
+   "i": 18.335,
+   "f": 18.658
+  },
+  {
+   "p": "coisas.",
+   "i": 18.658,
+   "f": 19.22,
+   "j": true
+  },
+  {
+   "p": "Vem",
+   "i": 19.45,
+   "f": 19.644
+  },
+  {
+   "p": "de",
+   "i": 19.644,
+   "f": 19.838
+  },
+  {
+   "p": "estar",
+   "i": 19.838,
+   "f": 20.175
+  },
+  {
+   "p": "perto",
+   "i": 20.175,
+   "f": 20.513
+  },
+  {
+   "p": "dele.",
+   "i": 20.513,
+   "f": 20.85
+  },
+  {
+   "p": "Senhor,",
+   "i": 21.68,
+   "f": 22.26
+  },
+  {
+   "p": "eu",
+   "i": 22.42,
+   "f": 22.618
+  },
+  {
+   "p": "quero",
+   "i": 22.618,
+   "f": 22.963
+  },
+  {
+   "p": "ficar",
+   "i": 22.963,
+   "f": 23.308
+  },
+  {
+   "p": "perto",
+   "i": 23.308,
+   "f": 23.653
+  },
+  {
+   "p": "de",
+   "i": 23.653,
+   "f": 23.852
+  },
+  {
+   "p": "ti",
+   "i": 23.852,
+   "f": 24.05
+  },
+  {
+   "p": "esse",
+   "i": 24.05,
+   "f": 24.395
+  },
+  {
+   "p": "ano.",
+   "i": 24.395,
+   "f": 24.74
+  },
+  {
+   "p": "Bom",
+   "i": 25.5,
+   "f": 25.84
+  },
+  {
+   "p": "dia.",
+   "i": 25.84,
+   "f": 26.18
+  },
+  {
+   "p": "Se",
+   "i": 26.88,
+   "f": 27.071
+  },
+  {
+   "p": "você",
+   "i": 27.071,
+   "f": 27.405
+  },
+  {
+   "p": "recebe,",
+   "i": 27.405,
+   "f": 27.88
+  },
+  {
+   "p": "escreve",
+   "i": 28.03,
+   "f": 28.524
+  },
+  {
+   "p": "amém.",
+   "i": 28.524,
+   "f": 28.87
+  },
+  {
+   "p": "E",
+   "i": 29.47,
+   "f": 29.653
+  },
+  {
+   "p": "manda",
+   "i": 29.653,
+   "f": 29.972
+  },
+  {
+   "p": "esse",
+   "i": 29.972,
+   "f": 30.291
+  },
+  {
+   "p": "bom",
+   "i": 30.291,
+   "f": 30.474
+  },
+  {
+   "p": "dia",
+   "i": 30.474,
+   "f": 30.658
+  },
+  {
+   "p": "pra",
+   "i": 30.658,
+   "f": 30.841
+  },
+  {
+   "p": "alguém",
+   "i": 30.841,
+   "f": 31.16
+  },
+  {
+   "p": "que",
+   "i": 31.16,
+   "f": 31.343
+  },
+  {
+   "p": "anda",
+   "i": 31.343,
+   "f": 31.662
+  },
+  {
+   "p": "sem",
+   "i": 31.662,
+   "f": 31.845
+  },
+  {
+   "p": "alegria.",
+   "i": 31.845,
+   "f": 32.3
+  }
+ ],
+ "versiculo": {
+  "de": 9,
+  "ate": 32,
+  "referencia": "Salmos 16:11"
+ },
+ "fecho": {
+  "inicio": 32.92,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Tu me farás conhecer o caminho da vida; fartura de alegrias há em tua presença; agrados estão em tua mão direita para sempre.",
+   "referencia": "Salmos 16:11"
+  }
+ ],
+ "roteiro": "Onde você vai buscar alegria esse ano? Davi escreveu: Tu me farás conhecer o caminho da vida; fartura de alegrias há em tua presença; agrados estão em tua mão direita para sempre. Alegria que dura... não vem das coisas. Vem de estar perto dele. Senhor, eu quero ficar perto de ti esse ano. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que anda sem alegria.",
+ "gancho": {
+  "palavras": 7,
+  "quebras": [
+   3,
+   5
+  ]
+ }
+}

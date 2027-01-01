@@ -1,0 +1,386 @@
+{
+ "voz": "oracao/2027-01-03-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 33.77,
+ "clipes": [
+  "oracao/banco-noite/6297714.mp4",
+  "oracao/banco-noite/12335094.mp4",
+  "oracao/banco-noite/14209304.mp4",
+  "oracao/banco-noite/6624511.mp4",
+  "oracao/banco-noite/20393311.mp4",
+  "oracao/banco-noite/6718232.mp4",
+  "oracao/banco-noite/19675280.mp4"
+ ],
+ "trocas": [
+  0.0,
+  2.47,
+  9.77,
+  14.51,
+  19.11,
+  22.84,
+  27.57
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Domingo, 3 de janeiro",
+ "palavras": [
+  {
+   "p": "Já",
+   "i": 0.0,
+   "f": 0.173
+  },
+  {
+   "p": "está",
+   "i": 0.173,
+   "f": 0.475
+  },
+  {
+   "p": "ansioso",
+   "i": 0.475,
+   "f": 0.906
+  },
+  {
+   "p": "com",
+   "i": 0.906,
+   "f": 1.079
+  },
+  {
+   "p": "a",
+   "i": 1.079,
+   "f": 1.253
+  },
+  {
+   "p": "segunda-feira?",
+   "i": 1.253,
+   "f": 1.94
+  },
+  {
+   "p": "Isaías",
+   "i": 2.62,
+   "f": 3.115
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.115,
+   "f": 3.82
+  },
+  {
+   "p": "Porque",
+   "i": 4.68,
+   "f": 5.112
+  },
+  {
+   "p": "eu,",
+   "i": 5.112,
+   "f": 5.36
+  },
+  {
+   "p": "o",
+   "i": 5.74,
+   "f": 6.025
+  },
+  {
+   "p": "Senhor",
+   "i": 6.025,
+   "f": 6.52,
+   "t": "SENHOR"
+  },
+  {
+   "p": "teu",
+   "i": 6.52,
+   "f": 6.805
+  },
+  {
+   "p": "Deus,",
+   "i": 6.805,
+   "f": 7.09
+  },
+  {
+   "p": "te",
+   "i": 7.37,
+   "f": 7.567
+  },
+  {
+   "p": "seguro",
+   "i": 7.567,
+   "f": 8.055
+  },
+  {
+   "p": "pela",
+   "i": 8.055,
+   "f": 8.398
+  },
+  {
+   "p": "tua",
+   "i": 8.398,
+   "f": 8.595
+  },
+  {
+   "p": "mão",
+   "i": 8.595,
+   "f": 8.792
+  },
+  {
+   "p": "direita,",
+   "i": 8.792,
+   "f": 9.28
+  },
+  {
+   "p": "e",
+   "i": 9.87,
+   "f": 10.054
+  },
+  {
+   "p": "te",
+   "i": 10.054,
+   "f": 10.239
+  },
+  {
+   "p": "digo:",
+   "i": 10.239,
+   "f": 10.56
+  },
+  {
+   "p": "Não",
+   "i": 11.28,
+   "f": 11.59
+  },
+  {
+   "p": "temas;",
+   "i": 11.59,
+   "f": 12.13
+  },
+  {
+   "p": "eu",
+   "i": 12.69,
+   "f": 12.848
+  },
+  {
+   "p": "te",
+   "i": 12.848,
+   "f": 13.007
+  },
+  {
+   "p": "ajudo.",
+   "i": 13.007,
+   "f": 13.4
+  },
+  {
+   "p": "A",
+   "i": 14.66,
+   "f": 14.852
+  },
+  {
+   "p": "semana",
+   "i": 14.852,
+   "f": 15.33
+  },
+  {
+   "p": "nem",
+   "i": 15.33,
+   "f": 15.522
+  },
+  {
+   "p": "começou...",
+   "i": 15.522,
+   "f": 16.0,
+   "j": true
+  },
+  {
+   "p": "e",
+   "i": 16.61,
+   "f": 16.744
+  },
+  {
+   "p": "ele",
+   "i": 16.744,
+   "f": 16.978
+  },
+  {
+   "p": "já",
+   "i": 16.978,
+   "f": 17.112
+  },
+  {
+   "p": "está",
+   "i": 17.112,
+   "f": 17.345,
+   "j": true
+  },
+  {
+   "p": "segurando",
+   "i": 17.345,
+   "f": 17.778,
+   "q": true
+  },
+  {
+   "p": "a",
+   "i": 17.778,
+   "f": 17.912
+  },
+  {
+   "p": "sua",
+   "i": 17.912,
+   "f": 18.046
+  },
+  {
+   "p": "mão.",
+   "i": 18.046,
+   "f": 18.18,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 19.26,
+   "f": 20.15
+  },
+  {
+   "p": "segura",
+   "i": 20.34,
+   "f": 20.751
+  },
+  {
+   "p": "a",
+   "i": 20.751,
+   "f": 20.917
+  },
+  {
+   "p": "minha",
+   "i": 20.917,
+   "f": 21.205
+  },
+  {
+   "p": "mão",
+   "i": 21.205,
+   "f": 21.371
+  },
+  {
+   "p": "nessa",
+   "i": 21.371,
+   "f": 21.659
+  },
+  {
+   "p": "semana.",
+   "i": 21.659,
+   "f": 22.07
+  },
+  {
+   "p": "Boa",
+   "i": 22.99,
+   "f": 23.26
+  },
+  {
+   "p": "noite.",
+   "i": 23.26,
+   "f": 23.73
+  },
+  {
+   "p": "Se",
+   "i": 24.47,
+   "f": 24.667
+  },
+  {
+   "p": "você",
+   "i": 24.667,
+   "f": 25.011
+  },
+  {
+   "p": "recebe,",
+   "i": 25.011,
+   "f": 25.5
+  },
+  {
+   "p": "escreve",
+   "i": 25.94,
+   "f": 26.387
+  },
+  {
+   "p": "amém.",
+   "i": 26.387,
+   "f": 26.7
+  },
+  {
+   "p": "E",
+   "i": 27.72,
+   "f": 27.863
+  },
+  {
+   "p": "manda",
+   "i": 27.863,
+   "f": 28.112
+  },
+  {
+   "p": "pra",
+   "i": 28.112,
+   "f": 28.255
+  },
+  {
+   "p": "alguém",
+   "i": 28.255,
+   "f": 28.504
+  },
+  {
+   "p": "que",
+   "i": 28.504,
+   "f": 28.648
+  },
+  {
+   "p": "volta",
+   "i": 28.648,
+   "f": 28.897
+  },
+  {
+   "p": "ao",
+   "i": 28.897,
+   "f": 29.04
+  },
+  {
+   "p": "trabalho",
+   "i": 29.04,
+   "f": 29.395
+  },
+  {
+   "p": "amanhã.",
+   "i": 29.395,
+   "f": 29.75
+  }
+ ],
+ "versiculo": {
+  "de": 8,
+  "ate": 28,
+  "referencia": "Isaías 41:13"
+ },
+ "fecho": {
+  "inicio": 30.37,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Porque eu, o SENHOR teu Deus, te seguro pela tua mão direita, e te digo: Não temas; eu te ajudo.",
+   "referencia": "Isaías 41:13"
+  }
+ ],
+ "roteiro": "Já está ansioso com a segunda-feira? Isaías escreveu: Porque eu, o Senhor teu Deus, te seguro pela tua mão direita, e te digo: Não temas; eu te ajudo. A semana nem começou... e ele já está segurando a sua mão. Senhor, segura a minha mão nessa semana. Boa noite. Se você recebe, escreve amém. E manda pra alguém que volta ao trabalho amanhã.",
+ "gancho": {
+  "palavras": 6,
+  "quebras": [
+   2,
+   5
+  ]
+ }
+}

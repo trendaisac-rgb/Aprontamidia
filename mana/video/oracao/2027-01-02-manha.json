@@ -1,0 +1,408 @@
+{
+ "voz": "oracao/2027-01-02-manha/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 34.43,
+ "clipes": [
+  "oracao/banco-manha/6381035.mp4",
+  "oracao/banco-manha/16840382.mp4",
+  "oracao/banco-manha/15585401.mp4",
+  "oracao/banco-manha/6646056.mp4",
+  "oracao/banco-manha/7220097.mp4",
+  "oracao/banco-manha/6860999.mp4",
+  "oracao/banco-manha/7597968.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.46,
+  10.44,
+  14.76,
+  19.38,
+  23.36,
+  27.34
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Bom dia · Sábado, 2 de janeiro",
+ "palavras": [
+  {
+   "p": "Não",
+   "i": 0.0,
+   "f": 0.213
+  },
+  {
+   "p": "sabe",
+   "i": 0.213,
+   "f": 0.584
+  },
+  {
+   "p": "ainda",
+   "i": 0.584,
+   "f": 0.955
+  },
+  {
+   "p": "como",
+   "i": 0.955,
+   "f": 1.326
+  },
+  {
+   "p": "vai",
+   "i": 1.326,
+   "f": 1.539
+  },
+  {
+   "p": "ser",
+   "i": 1.539,
+   "f": 1.753
+  },
+  {
+   "p": "o",
+   "i": 1.753,
+   "f": 1.966
+  },
+  {
+   "p": "seu",
+   "i": 1.966,
+   "f": 2.179
+  },
+  {
+   "p": "ano?",
+   "i": 2.179,
+   "f": 2.55
+  },
+  {
+   "p": "Salomão",
+   "i": 3.61,
+   "f": 4.26
+  },
+  {
+   "p": "escreveu:",
+   "i": 4.26,
+   "f": 4.91
+  },
+  {
+   "p": "Mas",
+   "i": 5.58,
+   "f": 5.835
+  },
+  {
+   "p": "o",
+   "i": 5.835,
+   "f": 6.091
+  },
+  {
+   "p": "caminho",
+   "i": 6.091,
+   "f": 6.725
+  },
+  {
+   "p": "dos",
+   "i": 6.725,
+   "f": 6.98
+  },
+  {
+   "p": "justos",
+   "i": 6.98,
+   "f": 7.425
+  },
+  {
+   "p": "é",
+   "i": 7.425,
+   "f": 7.68
+  },
+  {
+   "p": "como",
+   "i": 7.68,
+   "f": 8.125
+  },
+  {
+   "p": "a",
+   "i": 8.125,
+   "f": 8.381
+  },
+  {
+   "p": "luz",
+   "i": 8.381,
+   "f": 8.636
+  },
+  {
+   "p": "brilhante,",
+   "i": 8.636,
+   "f": 9.27
+  },
+  {
+   "p": "que",
+   "i": 9.56,
+   "f": 9.905
+  },
+  {
+   "p": "vai,",
+   "i": 9.905,
+   "f": 10.25
+  },
+  {
+   "p": "e",
+   "i": 10.54,
+   "f": 10.755
+  },
+  {
+   "p": "ilumina",
+   "i": 10.755,
+   "f": 11.448
+  },
+  {
+   "p": "até",
+   "i": 11.448,
+   "f": 11.822
+  },
+  {
+   "p": "o",
+   "i": 11.822,
+   "f": 12.037
+  },
+  {
+   "p": "dia",
+   "i": 12.037,
+   "f": 12.253
+  },
+  {
+   "p": "ficar",
+   "i": 12.253,
+   "f": 12.627
+  },
+  {
+   "p": "claro",
+   "i": 12.627,
+   "f": 13.001
+  },
+  {
+   "p": "por",
+   "i": 13.001,
+   "f": 13.216
+  },
+  {
+   "p": "completo.",
+   "i": 13.216,
+   "f": 13.75
+  },
+  {
+   "p": "Você",
+   "i": 14.91,
+   "f": 15.17
+  },
+  {
+   "p": "não",
+   "i": 15.17,
+   "f": 15.32
+  },
+  {
+   "p": "precisa",
+   "i": 15.32,
+   "f": 15.69
+  },
+  {
+   "p": "ver",
+   "i": 15.69,
+   "f": 15.84
+  },
+  {
+   "p": "o",
+   "i": 15.84,
+   "f": 15.989
+  },
+  {
+   "p": "ano",
+   "i": 15.989,
+   "f": 16.249
+  },
+  {
+   "p": "inteiro...",
+   "i": 16.249,
+   "f": 16.62,
+   "j": true
+  },
+  {
+   "p": "só",
+   "i": 17.12,
+   "f": 17.334
+  },
+  {
+   "p": "o",
+   "i": 17.334,
+   "f": 17.548
+  },
+  {
+   "p": "próximo",
+   "i": 17.548,
+   "f": 18.078
+  },
+  {
+   "p": "passo.",
+   "i": 18.078,
+   "f": 18.45,
+   "j": true
+  },
+  {
+   "p": "Senhor,",
+   "i": 19.53,
+   "f": 20.07
+  },
+  {
+   "p": "clareia",
+   "i": 20.7,
+   "f": 21.052
+  },
+  {
+   "p": "o",
+   "i": 21.052,
+   "f": 21.254
+  },
+  {
+   "p": "meu",
+   "i": 21.254,
+   "f": 21.456
+  },
+  {
+   "p": "caminho",
+   "i": 21.456,
+   "f": 21.958
+  },
+  {
+   "p": "hoje.",
+   "i": 21.958,
+   "f": 22.31
+  },
+  {
+   "p": "Bom",
+   "i": 23.51,
+   "f": 23.835
+  },
+  {
+   "p": "dia.",
+   "i": 23.835,
+   "f": 24.16
+  },
+  {
+   "p": "Se",
+   "i": 24.7,
+   "f": 24.882
+  },
+  {
+   "p": "você",
+   "i": 24.882,
+   "f": 25.199
+  },
+  {
+   "p": "recebe,",
+   "i": 25.199,
+   "f": 25.65
+  },
+  {
+   "p": "escreve",
+   "i": 25.85,
+   "f": 26.538
+  },
+  {
+   "p": "amém.",
+   "i": 26.538,
+   "f": 27.02
+  },
+  {
+   "p": "E",
+   "i": 27.49,
+   "f": 27.668
+  },
+  {
+   "p": "manda",
+   "i": 27.668,
+   "f": 27.977
+  },
+  {
+   "p": "esse",
+   "i": 27.977,
+   "f": 28.286
+  },
+  {
+   "p": "bom",
+   "i": 28.286,
+   "f": 28.463
+  },
+  {
+   "p": "dia",
+   "i": 28.463,
+   "f": 28.641
+  },
+  {
+   "p": "pra",
+   "i": 28.641,
+   "f": 28.818
+  },
+  {
+   "p": "alguém",
+   "i": 28.818,
+   "f": 29.128
+  },
+  {
+   "p": "que",
+   "i": 29.128,
+   "f": 29.305
+  },
+  {
+   "p": "está",
+   "i": 29.305,
+   "f": 29.614
+  },
+  {
+   "p": "cheio",
+   "i": 29.614,
+   "f": 29.792
+  },
+  {
+   "p": "de",
+   "i": 29.792,
+   "f": 29.969
+  },
+  {
+   "p": "dúvidas.",
+   "i": 29.969,
+   "f": 30.41
+  }
+ ],
+ "versiculo": {
+  "de": 11,
+  "ate": 32,
+  "referencia": "Provérbios 4:18"
+ },
+ "fecho": {
+  "inicio": 31.03,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Mas o caminho dos justos é como a luz brilhante, que vai, e ilumina até o dia ficar claro por completo.",
+   "referencia": "Provérbios 4:18"
+  }
+ ],
+ "roteiro": "Não sabe ainda como vai ser o seu ano? Salomão escreveu: Mas o caminho dos justos é como a luz brilhante, que vai, e ilumina até o dia ficar claro por completo. Você não precisa ver o ano inteiro... só o próximo passo. Senhor, clareia o meu caminho hoje. Bom dia. Se você recebe, escreve amém. E manda esse bom dia pra alguém que está cheio de dúvidas.",
+ "gancho": {
+  "palavras": 9,
+  "quebras": [
+   3,
+   6
+  ]
+ }
+}

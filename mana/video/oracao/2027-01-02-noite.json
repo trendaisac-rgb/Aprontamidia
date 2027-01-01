@@ -1,0 +1,355 @@
+{
+ "voz": "oracao/2027-01-02-noite/voz.wav",
+ "trilha": "oracao/trilhas/148.mp3",
+ "volumeTrilha": 0.16,
+ "trilhaInicio": 20,
+ "duracao": 30.59,
+ "clipes": [
+  "oracao/banco-noite/6670423.mp4",
+  "oracao/banco-noite/10489477.mp4",
+  "oracao/banco-noite/8343577.mp4",
+  "oracao/banco-noite/19095583.mp4",
+  "oracao/banco-noite/11630917.mp4",
+  "oracao/banco-noite/6598883.mp4"
+ ],
+ "trocas": [
+  0.0,
+  3.33,
+  11.48,
+  16.35,
+  20.08,
+  23.95
+ ],
+ "filtros": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "abertura": {
+  "titulo": "",
+  "dia": "",
+  "ate": 0
+ },
+ "etiqueta": "Boa noite · Sábado, 2 de janeiro",
+ "palavras": [
+  {
+   "p": "A",
+   "i": 0.0,
+   "f": 0.199
+  },
+  {
+   "p": "cabeça",
+   "i": 0.199,
+   "f": 0.691
+  },
+  {
+   "p": "não",
+   "i": 0.691,
+   "f": 0.89
+  },
+  {
+   "p": "para",
+   "i": 0.89,
+   "f": 1.236
+  },
+  {
+   "p": "nem",
+   "i": 1.236,
+   "f": 1.434
+  },
+  {
+   "p": "no",
+   "i": 1.434,
+   "f": 1.633
+  },
+  {
+   "p": "sábado",
+   "i": 1.633,
+   "f": 2.126
+  },
+  {
+   "p": "à",
+   "i": 2.126,
+   "f": 2.324
+  },
+  {
+   "p": "noite?",
+   "i": 2.324,
+   "f": 2.67
+  },
+  {
+   "p": "Davi",
+   "i": 3.48,
+   "f": 3.901
+  },
+  {
+   "p": "escreveu:",
+   "i": 3.901,
+   "f": 4.5
+  },
+  {
+   "p": "Certamente",
+   "i": 5.12,
+   "f": 5.901
+  },
+  {
+   "p": "minha",
+   "i": 5.901,
+   "f": 6.324
+  },
+  {
+   "p": "alma",
+   "i": 6.324,
+   "f": 6.746
+  },
+  {
+   "p": "se",
+   "i": 6.746,
+   "f": 6.988
+  },
+  {
+   "p": "aquieta",
+   "i": 6.988,
+   "f": 7.59
+  },
+  {
+   "p": "por",
+   "i": 7.59,
+   "f": 7.833
+  },
+  {
+   "p": "causa",
+   "i": 7.833,
+   "f": 8.255
+  },
+  {
+   "p": "de",
+   "i": 8.255,
+   "f": 8.497
+  },
+  {
+   "p": "Deus;",
+   "i": 8.497,
+   "f": 8.74
+  },
+  {
+   "p": "dele",
+   "i": 9.15,
+   "f": 9.575
+  },
+  {
+   "p": "vem",
+   "i": 9.575,
+   "f": 9.819
+  },
+  {
+   "p": "minha",
+   "i": 9.819,
+   "f": 10.244
+  },
+  {
+   "p": "salvação.",
+   "i": 10.244,
+   "f": 10.85
+  },
+  {
+   "p": "Não",
+   "i": 11.63,
+   "f": 11.815
+  },
+  {
+   "p": "é",
+   "i": 11.815,
+   "f": 12.0
+  },
+  {
+   "p": "o",
+   "i": 12.0,
+   "f": 12.186
+  },
+  {
+   "p": "silêncio",
+   "i": 12.186,
+   "f": 12.645,
+   "j": true
+  },
+  {
+   "p": "que",
+   "i": 12.645,
+   "f": 12.83,
+   "q": true
+  },
+  {
+   "p": "acalma...",
+   "i": 12.83,
+   "f": 13.29
+  },
+  {
+   "p": "é",
+   "i": 13.47,
+   "f": 13.725
+  },
+  {
+   "p": "saber",
+   "i": 13.725,
+   "f": 14.17
+  },
+  {
+   "p": "quem",
+   "i": 14.17,
+   "f": 14.425
+  },
+  {
+   "p": "cuida",
+   "i": 14.425,
+   "f": 14.87
+  },
+  {
+   "p": "de",
+   "i": 14.87,
+   "f": 15.125
+  },
+  {
+   "p": "você.",
+   "i": 15.125,
+   "f": 15.57
+  },
+  {
+   "p": "Senhor,",
+   "i": 16.5,
+   "f": 17.0
+  },
+  {
+   "p": "aquieta",
+   "i": 17.48,
+   "f": 17.931
+  },
+  {
+   "p": "a",
+   "i": 17.931,
+   "f": 18.113
+  },
+  {
+   "p": "minha",
+   "i": 18.113,
+   "f": 18.43
+  },
+  {
+   "p": "alma",
+   "i": 18.43,
+   "f": 18.747
+  },
+  {
+   "p": "essa",
+   "i": 18.747,
+   "f": 19.063
+  },
+  {
+   "p": "noite.",
+   "i": 19.063,
+   "f": 19.38
+  },
+  {
+   "p": "Boa",
+   "i": 20.23,
+   "f": 20.474
+  },
+  {
+   "p": "noite.",
+   "i": 20.474,
+   "f": 20.9
+  },
+  {
+   "p": "Se",
+   "i": 21.49,
+   "f": 21.676
+  },
+  {
+   "p": "você",
+   "i": 21.676,
+   "f": 21.999
+  },
+  {
+   "p": "recebe,",
+   "i": 21.999,
+   "f": 22.46
+  },
+  {
+   "p": "escreve",
+   "i": 22.8,
+   "f": 23.211
+  },
+  {
+   "p": "amém.",
+   "i": 23.211,
+   "f": 23.5
+  },
+  {
+   "p": "E",
+   "i": 24.1,
+   "f": 24.298
+  },
+  {
+   "p": "manda",
+   "i": 24.298,
+   "f": 24.644
+  },
+  {
+   "p": "pra",
+   "i": 24.644,
+   "f": 24.842
+  },
+  {
+   "p": "alguém",
+   "i": 24.842,
+   "f": 25.188
+  },
+  {
+   "p": "que",
+   "i": 25.188,
+   "f": 25.386
+  },
+  {
+   "p": "não",
+   "i": 25.386,
+   "f": 25.585
+  },
+  {
+   "p": "consegue",
+   "i": 25.585,
+   "f": 26.077
+  },
+  {
+   "p": "desligar.",
+   "i": 26.077,
+   "f": 26.57
+  }
+ ],
+ "versiculo": {
+  "de": 11,
+  "ate": 24,
+  "referencia": "Salmos 62:1"
+ },
+ "fecho": {
+  "inicio": 27.19,
+  "sub": "A Bíblia no seu feed. Grátis para ler na App Store e no Google Play.",
+  "arroba": "@mana.biblia.app"
+ },
+ "conferir": [
+  {
+   "cita": "Certamente minha alma se aquieta por causa de Deus; dele vem minha salvação.",
+   "referencia": "Salmos 62:1"
+  }
+ ],
+ "roteiro": "A cabeça não para nem no sábado à noite? Davi escreveu: Certamente minha alma se aquieta por causa de Deus; dele vem minha salvação. Não é o silêncio que acalma... é saber quem cuida de você. Senhor, aquieta a minha alma essa noite. Boa noite. Se você recebe, escreve amém. E manda pra alguém que não consegue desligar.",
+ "gancho": {
+  "palavras": 9,
+  "quebras": [
+   4,
+   7
+  ]
+ }
+}
